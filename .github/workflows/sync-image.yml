@@ -56,7 +56,7 @@ jobs:
         echo "image=${IMAGE}" >> $GITHUB_OUTPUT
         GROUP="${IMAGE%%:*}"
         GROUP="${GROUP%%@*}"
-        LINK="https://queue.m.daocloud.io/status/#group:${GROUP}"
+        LINK="https://queue.m.daocloud.io/status/#id=group:${GROUP}"
         echo "link=${LINK}" >> $GITHUB_OUTPUT
 
         BODY="${ISSUE_BODY:-}"
