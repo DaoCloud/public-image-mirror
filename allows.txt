@@ -1366,7 +1366,7 @@ quay.io/openstack.kolla/*
 quay.io/operator-framework/*
 quay.io/operatorhubio/minio-operator
 quay.io/opstree/*
-quay.io/podman/stable
+quay.io/podman/*
 quay.io/prometheus-operator/*
 quay.io/prometheus/*
 quay.io/prometheuscommunity/*
