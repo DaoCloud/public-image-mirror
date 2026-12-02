@@ -1141,6 +1141,7 @@ ghcr.io/garethgeorge/backrest
 ghcr.io/gcwing/bitfun-relay-server
 ghcr.io/germondai/trawl
 ghcr.io/gethomepage/homepage
+ghcr.io/getpaseo/*
 ghcr.io/getsentry/*
 ghcr.io/ggerganov/llama.cpp
 ghcr.io/ggml-org/llama.cpp
