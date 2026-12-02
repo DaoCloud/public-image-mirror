@@ -161,6 +161,7 @@ docker.io/crossplane/*
 docker.io/crowdsecurity/crowdsec
 docker.io/csiplugin/*
 docker.io/cturra/ntp
+docker.io/cubejs/*
 docker.io/curlimages/*
 docker.io/cvat/server
 docker.io/cvat/ui
