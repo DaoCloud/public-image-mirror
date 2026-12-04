@@ -24,7 +24,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           wget -O pr.patch https://github.com/${{ github.repository }}/pull/${{ github.event.pull_request.number }}.patch && \
-            git am -3 pr.patch &&
+            git apply pr.patch &&
             rm -rf pr.patch
 
       - name: Verify allows.txt sort
