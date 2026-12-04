@@ -1066,6 +1066,7 @@ ghcr.io/abhigyanpatwari/gitnexus-web
 ghcr.io/actions/**
 ghcr.io/advplyr/audiobookshelf
 ghcr.io/agent-infra/**
+ghcr.io/agent-substrate/**
 ghcr.io/ai-dock/comfyui
 ghcr.io/ai-dynamo/**
 ghcr.io/ajnart/homarr
