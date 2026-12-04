@@ -19,8 +19,8 @@ on:
       - labeled
       - unlabeled
 
-  # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#pull_request_target
-  pull_request_target:
+  # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#pull_request
+  pull_request:
     types:
       - opened
       - synchronize
@@ -169,7 +169,7 @@ jobs:
 
       - name: PR Opened
         uses: wzshiming/gh-ci-bot@v1.6.1
-        if: ${{ github.event_name == 'pull_request_target' && github.event.action == 'opened' }}
+        if: ${{ github.event_name == 'pull_request' && github.event.action == 'opened' }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
@@ -185,7 +185,7 @@ jobs:
 
       - name: PR Synchronize
         uses: wzshiming/gh-ci-bot@v1.6.1
-        if: ${{ github.event_name == 'pull_request_target' && github.event.action == 'synchronize' }}
+        if: ${{ github.event_name == 'pull_request' && github.event.action == 'synchronize' }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
@@ -197,7 +197,7 @@ jobs:
 
       - name: PR Edited or Draft State Changed
         uses: wzshiming/gh-ci-bot@v1.6.1
-        if: ${{ github.event_name == 'pull_request_target' && (github.event.action == 'edited' || github.event.action == 'converted_to_draft' || github.event.action == 'ready_for_review') }}
+        if: ${{ github.event_name == 'pull_request' && (github.event.action == 'edited' || github.event.action == 'converted_to_draft' || github.event.action == 'ready_for_review') }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
@@ -221,7 +221,7 @@ jobs:
 
       - name: PR Labeled or Unlabeled
         uses: wzshiming/gh-ci-bot@v1.6.1
-        if: ${{ github.event_name == 'pull_request_target' && (github.event.action == 'labeled' || github.event.action == 'unlabeled') }}
+        if: ${{ github.event_name == 'pull_request' && (github.event.action == 'labeled' || github.event.action == 'unlabeled') }}
         env:
           LOGIN: ${{ github.event.sender.login }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
