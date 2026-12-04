@@ -19,6 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Check out the base commit instead of the default PR merge commit,
+          # so the PR patch downloaded below can be applied on top of it.
+          ref: ${{ github.event.pull_request.base.sha }}
       - name: Commit PR
         run: |
           git config --global user.name "github-actions[bot]"
