@@ -7,7 +7,6 @@ cr.kgateway.dev/kgateway-dev/*
 cr.l5d.io/**
 cr.weaviate.io/**
 dhi.io/**
-docker.com/kyantech/*
 docker.elastic.co/**
 docker.getcollate.io/openmetadata/*
 docker.io/*
@@ -446,6 +445,7 @@ docker.io/kubesphere/*
 docker.io/kubespheredev/ksv-installer
 docker.io/kubevirtbmc/*
 docker.io/kusionstack/*
+docker.io/kyantech/*
 docker.io/kylemanna/openvpn
 docker.io/labring/*
 docker.io/lachlanevenson/*
