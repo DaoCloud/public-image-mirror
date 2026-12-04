@@ -757,6 +757,7 @@ docker.io/openlistteam/openlist
 docker.io/openmetadata/*
 docker.io/openmined/syft-backend
 docker.io/openmmlab/*
+docker.io/openobserve/openobserve
 docker.io/openpolicyagent/gatekeeper
 docker.io/openpolicyagent/opa
 docker.io/openresty/openresty
