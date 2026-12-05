@@ -1066,6 +1066,7 @@ ghcr.io/abhigyanpatwari/gitnexus-web
 ghcr.io/actions/**
 ghcr.io/advplyr/audiobookshelf
 ghcr.io/agent-infra/**
+ghcr.io/agent-substrate/**
 ghcr.io/ai-dock/comfyui
 ghcr.io/ai-dynamo/**
 ghcr.io/ajnart/homarr
@@ -1184,9 +1185,7 @@ ghcr.io/joernio/joern
 ghcr.io/k3d-io/**
 ghcr.io/k3s-io/**
 ghcr.io/k8snetworkplumbingwg/**
-ghcr.io/kagent-dev/substrate/helm/substrate
-ghcr.io/kagent-dev/substrate/helm/substrate-atelet
-ghcr.io/kagent-dev/substrate/helm/substrate-podcert
+ghcr.io/kagent-dev/substrate/**
 ghcr.io/kagenti/**
 ghcr.io/karakeep-app/karakeep
 ghcr.io/kdoctor-io/**
