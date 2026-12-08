@@ -1107,6 +1107,9 @@ ghcr.io/cloudtty/cloudshell
 ghcr.io/coder/**
 ghcr.io/codex-team/codex.docs
 ghcr.io/containerd/**
+ghcr.io/controlplaneio-fluxcd/charts/flux-operator
+ghcr.io/controlplaneio-fluxcd/flux-operator
+ghcr.io/controlplaneio-fluxcd/flux-operator-manifests
 ghcr.io/coollabsio/coolify-helper
 ghcr.io/coqui-ai/tts
 ghcr.io/corentinth/it-tools
