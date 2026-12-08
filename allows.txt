@@ -1141,6 +1141,7 @@ ghcr.io/fission/**
 ghcr.io/flannel-io/*
 ghcr.io/flexget/flexget
 ghcr.io/fluent/**
+ghcr.io/fluxcd/**
 ghcr.io/freecodecamp/devdocs
 ghcr.io/fullstorydev/grpcui
 ghcr.io/garethgeorge/backrest
