@@ -1234,6 +1234,7 @@ ghcr.io/modelcontextprotocol/inspector
 ghcr.io/mosn/**
 ghcr.io/mostlygeek/llama-swap
 ghcr.io/music-assistant/server
+ghcr.io/nextcloud-releases/*
 ghcr.io/nicholas-fedor/watchtower
 ghcr.io/nousresearch/*
 ghcr.io/nvidia-ai-iot/vllm
