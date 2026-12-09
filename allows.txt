@@ -366,6 +366,7 @@ docker.io/innei/mx-server
 docker.io/instrumentisto/coturn
 docker.io/intel/*
 docker.io/intelanalytics/*
+docker.io/ipfs/*
 docker.io/islandora/code-server
 docker.io/istio/*
 docker.io/itzg/minecraft-server
