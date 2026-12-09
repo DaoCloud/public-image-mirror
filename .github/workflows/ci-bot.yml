@@ -104,12 +104,13 @@ env:
   BLUNDERBUSS_REVIEWER_COUNT: '0'
 
   # Rules for the require-matching-label check, one per line in the format:
-  #   <missing-label> <regexp> [comment...]
-  # When an issue or PR has no label matching the regexp, the missing label
-  # is applied with an explanatory comment, and removed once a matching
-  # label is added. Set to an empty string to disable.
-  REQUIRE_MATCHING_LABELS: |-
-
+  #   <missing-label> <regexp>
+  # When an issue (ISSUE_REQUIRE_MATCHING_LABELS) or PR
+  # (PR_REQUIRE_MATCHING_LABELS) has no label matching the regexp, the
+  # missing label is applied, and removed once a matching label is added.
+  # Set to an empty string to disable.
+  ISSUE_REQUIRE_MATCHING_LABELS: ""
+  PR_REQUIRE_MATCHING_LABELS: ""
 
   # Additional labels the bot is allowed to create, one entry per line.
   # Each entry is either an exact label name, or a prefix ending in a
@@ -152,7 +153,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Issue Opened
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'issues' && github.event.action == 'opened' }}
         env:
           LOGIN: ${{ github.event.issue.user.login }}
@@ -168,7 +169,7 @@ jobs:
             我们会尽快跟进.
 
       - name: PR Opened
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request' && github.event.action == 'opened' }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
@@ -184,7 +185,7 @@ jobs:
             如果 PR 已经准备就绪可以 `/auto-cc` ,我们会尽快跟进.
 
       - name: PR Synchronize
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request' && github.event.action == 'synchronize' }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
@@ -196,7 +197,7 @@ jobs:
           TYPE: synchronize
 
       - name: PR Edited or Draft State Changed
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request' && (github.event.action == 'edited' || github.event.action == 'converted_to_draft' || github.event.action == 'ready_for_review') }}
         env:
           LOGIN: ${{ github.event.pull_request.user.login }}
@@ -208,7 +209,7 @@ jobs:
           TYPE: edited
 
       - name: Issue Labeled or Unlabeled
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'issues' && (github.event.action == 'labeled' || github.event.action == 'unlabeled') }}
         env:
           LOGIN: ${{ github.event.sender.login }}
@@ -220,7 +221,7 @@ jobs:
           TYPE: ${{ github.event.action }}
 
       - name: PR Labeled or Unlabeled
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request' && (github.event.action == 'labeled' || github.event.action == 'unlabeled') }}
         env:
           LOGIN: ${{ github.event.sender.login }}
@@ -232,7 +233,7 @@ jobs:
           TYPE: ${{ github.event.action }}
 
       - name: Issue Commented
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'issue_comment' && !github.event.issue.pull_request }}
         env:
           LOGIN: ${{ github.event.comment.user.login }}
@@ -244,7 +245,7 @@ jobs:
           TYPE: comment
 
       - name: PR Review Commented
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request_review_comment' }}
         env:
           LOGIN: ${{ github.event.comment.user.login }}
@@ -256,7 +257,7 @@ jobs:
           TYPE: comment
 
       - name: PR Review Submitted
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'pull_request_review' && github.event.review.body != '' }}
         env:
           LOGIN: ${{ github.event.review.user.login }}
@@ -268,7 +269,7 @@ jobs:
           TYPE: comment
 
       - name: PR Commented
-        uses: wzshiming/gh-ci-bot@v1.6.1
+        uses: wzshiming/gh-ci-bot@v1.8.0
         if: ${{ github.event_name == 'issue_comment' && github.event.issue.pull_request }}
         env:
           LOGIN: ${{ github.event.comment.user.login }}
