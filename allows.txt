@@ -275,6 +275,7 @@ docker.io/freesurfer/synthmorph
 docker.io/frooodle/s-pdf
 docker.io/frrouting/*
 docker.io/funcman/115pc
+docker.io/fuqingxu/hmp
 docker.io/gaecfovdocker/pulsar-console
 docker.io/gchq/hdfs
 docker.io/gentoo/stage3
@@ -1409,4 +1410,3 @@ us-central1-docker.pkg.dev/k8s-staging-images/**
 us-central1-docker.pkg.dev/keephq/keep/keep-api
 us-central1-docker.pkg.dev/keephq/keep/keep-ui
 us.gcr.io/k8s-artifacts-prod/**
-docker.io/fuqingxu/hmp
