@@ -3,6 +3,7 @@ name: Verify PR
 on:
   # Not pull_request_target: GitHub blocks it by default, and the steps below
   # run scripts from the PR's patch, which must not get a write token.
+  # Replies to the PR are posted by the Verify PR Comment workflow.
   pull_request:
     branches: [main]
     paths:
@@ -10,11 +11,7 @@ on:
       - 'allows.txt'
 
 permissions:
-  issues: write
-  pull-requests: write
-
-env:
-  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  contents: read
 
 jobs:
   verify-pr:
@@ -37,6 +34,15 @@ jobs:
         run: |
           ./hack/verify-image-match.sh allows.txt || {
             echo "Please run './hack/fmt-image-match.sh allows.txt'"
-            gh pr comment "${{ github.event.pull_request.number }}" --body '请运行 `./hack/fmt-image-match.sh allows.txt` 对内容进行排序'
+            echo '{"number":${{ github.event.pull_request.number }}}' >"${RUNNER_TEMP}/verify-pr-result.json"
             exit 1
           }
+
+      - name: Record Failure
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: verify-pr-result
+          path: ${{ runner.temp }}/verify-pr-result.json
+          if-no-files-found: ignore
+          retention-days: 1
