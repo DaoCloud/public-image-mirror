@@ -1166,6 +1166,7 @@ ghcr.io/google/**
 ghcr.io/graalvm/*
 ghcr.io/grafana-operator/*
 ghcr.io/grafana/*
+ghcr.io/grafana/helm-charts/*
 ghcr.io/hassio-addons/**
 ghcr.io/headlamp-k8s/**
 ghcr.io/helm/**
@@ -1265,6 +1266,7 @@ ghcr.io/project-hami/**
 ghcr.io/project-zot/**
 ghcr.io/projectcontour/**
 ghcr.io/projecthami/**
+ghcr.io/prometheus-community/charts/*
 ghcr.io/ptbsare/home-assistant-addons/aarch64-addon-sherpa-onnx-tts-stt
 ghcr.io/pterodactyl/*
 ghcr.io/puppeteer/puppeteer
@@ -1300,6 +1302,8 @@ ghcr.io/toeverything/affine-graphql
 ghcr.io/umami-software/umami
 ghcr.io/unifabric-io/**
 ghcr.io/universaloj/**
+ghcr.io/vectordotdev/helm-charts/*
+ghcr.io/victoriametrics/helm-charts/*
 ghcr.io/vllm-project/**
 ghcr.io/voidzero-dev/vite-plus
 ghcr.io/volcengine/openviking
