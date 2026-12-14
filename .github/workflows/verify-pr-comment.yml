@@ -1,0 +1,56 @@
+name: Verify PR Comment
+
+# Verify PR runs on pull_request, whose token is read-only for fork PRs, so it
+# only records which PR failed. This workflow posts the reply to that PR.
+# https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run
+on:
+  workflow_run:
+    workflows:
+      - Verify PR
+    types:
+      - completed
+
+permissions:
+  actions: read
+  issues: write
+  pull-requests: write
+
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_REPOSITORY: ${{ github.repository }}
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'failure' }}
+    steps:
+      - name: Comment
+        env:
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          HEAD_REPOSITORY: ${{ github.event.workflow_run.head_repository.full_name }}
+        run: |
+          # The recorded result comes from the PR's own code: only take its
+          # number, check it, and post a fixed reply.
+          dir="${RUNNER_TEMP}/verify-pr-result"
+          if ! gh run download "${RUN_ID}" --repo "${GH_REPOSITORY}" --name verify-pr-result --dir "${dir}"; then
+            echo "::notice::No verify result recorded, nothing to reply"
+            exit 0
+          fi
+          number="$(jq -r '.number' "${dir}/verify-pr-result.json")"
+          if [[ ! "${number}" =~ ^[1-9][0-9]*$ ]]; then
+            echo "::error::Unexpected PR number: ${number}"
+            exit 1
+          fi
+
+          pr="$(gh api "repos/${GH_REPOSITORY}/pulls/${number}")"
+          if [[ "$(jq -r '.head.repo.full_name' <<<"${pr}")" != "${HEAD_REPOSITORY}" ]]; then
+            echo "::error::PR #${number} does not come from ${HEAD_REPOSITORY}"
+            exit 1
+          fi
+          if [[ "$(jq -r '.head.sha' <<<"${pr}")" != "${HEAD_SHA}" ]]; then
+            echo "::notice::PR #${number} is no longer at ${HEAD_SHA}, skipping the stale result"
+            exit 0
+          fi
+
+          gh pr comment "${number}" --repo "${GH_REPOSITORY}" --body '请运行 `./hack/fmt-image-match.sh allows.txt` 对内容进行排序'
