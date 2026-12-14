@@ -1,0 +1,36 @@
+name: CI Bot PR
+
+# GitHub blocks pull_request_target by default, and pull_request runs for PRs
+# from forks only get a read-only token, so this workflow just records the
+# event; the CI Bot workflow picks it up through workflow_run with a write
+# token. It runs the PR's version of this file, so CI Bot treats the record as
+# untrusted.
+# https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target
+on:
+  pull_request:
+    types:
+      - opened
+      - synchronize
+      - edited
+      - converted_to_draft
+      - ready_for_review
+      - labeled
+      - unlabeled
+
+permissions: {}
+
+jobs:
+  event:
+    name: Event
+    runs-on: ubuntu-latest
+    steps:
+      - name: Save Event
+        run: |
+          jq '{action: .action, number: .pull_request.number}' "${GITHUB_EVENT_PATH}" >event.json
+
+      - name: Upload Event
+        uses: actions/upload-artifact@v7
+        with:
+          name: ci-bot-pr-event
+          path: event.json
+          retention-days: 1

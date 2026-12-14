@@ -1,7 +1,9 @@
 name: Verify PR
 
 on:
-  pull_request_target:
+  # Not pull_request_target: GitHub blocks it by default, and the steps below
+  # run scripts from the PR's patch, which must not get a write token.
+  pull_request:
     branches: [main]
     paths:
       - 'mirror.txt'
