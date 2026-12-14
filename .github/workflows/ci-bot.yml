@@ -161,6 +161,8 @@ jobs:
         run: |
           # The recorded event comes from the PR's own code: only take its
           # action and number, check them, and load the rest from the API.
+          # A PR can only fake or drop its events by changing a workflow
+          # file, and GH_TOKEN (the GITHUB_TOKEN) cannot merge such a PR.
           dir="${RUNNER_TEMP}/ci-bot-pr-event"
           gh run download "${RUN_ID}" --repo "${GH_REPOSITORY}" --name ci-bot-pr-event --dir "${dir}"
           action="$(jq -r '.action' "${dir}/event.json")"
@@ -183,7 +185,9 @@ jobs:
             echo "::error::PR #${number} does not come from ${HEAD_REPOSITORY}"
             exit 1
           fi
-          if [[ "$(jq -r '.head.sha' <<<"${pr}")" != "${HEAD_SHA}" ]]; then
+          # A later push runs the synchronize handling, but only the opened
+          # event greets the author, so it is never skipped as stale.
+          if [[ "${action}" != "opened" && "$(jq -r '.head.sha' <<<"${pr}")" != "${HEAD_SHA}" ]]; then
             echo "::notice::PR #${number} is no longer at ${HEAD_SHA}, skipping the stale event"
             exit 0
           fi
