@@ -1276,6 +1276,7 @@ ghcr.io/rjmalagon/ollama-linux-amd-apu
 ghcr.io/rtsp/**
 ghcr.io/run-ai/**
 ghcr.io/scaleapi/drugdiscoverybench
+ghcr.io/selvakn/gsm-sip-bridge
 ghcr.io/seriousm4x/upsnap
 ghcr.io/shipwright-io/**
 ghcr.io/siderolabs/*
