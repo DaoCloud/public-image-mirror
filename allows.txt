@@ -1195,8 +1195,7 @@ ghcr.io/joernio/joern
 ghcr.io/k3d-io/**
 ghcr.io/k3s-io/**
 ghcr.io/k8snetworkplumbingwg/**
-ghcr.io/kagent-dev/kagent/**
-ghcr.io/kagent-dev/substrate/**
+ghcr.io/kagent-dev/**
 ghcr.io/kagenti/**
 ghcr.io/karakeep-app/karakeep
 ghcr.io/kdoctor-io/**
