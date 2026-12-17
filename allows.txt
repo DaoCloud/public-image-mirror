@@ -27,6 +27,7 @@ docker.io/advplyr/audiobookshelf
 docker.io/agentaai/*
 docker.io/ai/*
 docker.io/aibrix/*
+docker.io/akiralereal/iptv
 docker.io/alexxit/go2rtc
 docker.io/alexzhc/*
 docker.io/allanpk716/chinesesubfinder
@@ -265,6 +266,7 @@ docker.io/floryn90/hugo
 docker.io/flowiseai/flowise
 docker.io/fluent/*
 docker.io/flyway/flyway
+docker.io/fnsys/dockhand
 docker.io/forceless/pptagent
 docker.io/fortio/*
 docker.io/fosrl/*
@@ -1044,6 +1046,7 @@ docker.io/yuzutech/kroki
 docker.io/yuzutech/kroki-bpmn
 docker.io/yuzutech/kroki-excalidraw
 docker.io/yuzutech/kroki-mermaid
+docker.io/yyhuni/lunafox-agent
 docker.io/zabbix/*
 docker.io/zadam/trilium
 docker.io/zendesk/maxwell
@@ -1241,6 +1244,7 @@ ghcr.io/modelcontextprotocol/inspector
 ghcr.io/mosn/**
 ghcr.io/mostlygeek/llama-swap
 ghcr.io/music-assistant/server
+ghcr.io/neptunehub/audiomuse-ai
 ghcr.io/nextcloud-releases/*
 ghcr.io/nicholas-fedor/watchtower
 ghcr.io/nousresearch/*
