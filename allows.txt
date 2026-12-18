@@ -668,6 +668,7 @@ docker.io/manticoresearch/manticore
 docker.io/maptiler/*
 docker.io/mariadb/*
 docker.io/martialblog/limesurvey
+docker.io/matrixdotorg/synapse
 docker.io/mattermost/focalboard
 docker.io/mattermost/mattermost-team-edition
 docker.io/mauricenino/dashdot
