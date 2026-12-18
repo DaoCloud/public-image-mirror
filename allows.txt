@@ -1111,6 +1111,7 @@ ghcr.io/cinnamon/kotaemon
 ghcr.io/cirruslabs/**
 ghcr.io/cloudnative-pg/**
 ghcr.io/cloudtty/cloudshell
+ghcr.io/clusterpedia-io/clusterpedia/*
 ghcr.io/coder/**
 ghcr.io/codex-team/codex.docs
 ghcr.io/containerd/**
