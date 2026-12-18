@@ -652,6 +652,7 @@ docker.io/lmcache/*
 docker.io/lmsysorg/*
 docker.io/lobehub/*
 docker.io/localai/localai
+docker.io/localai/localai-backends
 docker.io/localstack/localstack
 docker.io/loggieio/loggie
 docker.io/logvar/danmu-api
@@ -1360,6 +1361,8 @@ quay.io/csiaddons/k8s-sidecar
 quay.io/external_storage/*
 quay.io/frrouting/frr
 quay.io/go-skynet/local-ai
+quay.io/go-skynet/local-ai-addons
+quay.io/go-skynet/local-ai-backends
 quay.io/goswagger/*
 quay.io/grafana-operator/*
 quay.io/ibm-spectrum-scale/*
