@@ -223,6 +223,7 @@ docker.io/dxflrs/*
 docker.io/e2bdev/code-interpreter
 docker.io/easytier/easytier
 docker.io/eceasy/cli-proxy-api
+docker.io/edoburu/*
 docker.io/elastic/*
 docker.io/electronuserland/builder
 docker.io/elestio/neko
