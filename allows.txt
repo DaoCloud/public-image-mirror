@@ -60,6 +60,7 @@ docker.io/approachingai/*
 docker.io/appsmith/appsmith-ce
 docker.io/appsmith/appsmith-ee
 docker.io/aquasec/*
+docker.io/arcreel/arcreel
 docker.io/arexadmin01/*
 docker.io/arey/*
 docker.io/argoproj/*
@@ -1086,6 +1087,7 @@ ghcr.io/ansible/**
 ghcr.io/apache/**
 ghcr.io/apple/**
 ghcr.io/aquasecurity/**
+ghcr.io/arcreel/arcreel
 ghcr.io/argoproj/argo-helm/**
 ghcr.io/armbian/**
 ghcr.io/astral-sh/**
