@@ -1261,7 +1261,6 @@ ghcr.io/zitadel/**
 k8s.gcr.io/**
 lscr.io/linuxserver/**
 mcr.microsoft.com/**
-nvcr.io/**
 ollama.ai/**
 public.ecr.aws/amazonlinux/**
 public.ecr.aws/appmesh/**
