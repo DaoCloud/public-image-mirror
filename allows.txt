@@ -1346,7 +1346,13 @@ registry.gitlab.com/purelb/purelb/purelb
 registry.heroiclabs.com/heroiclabs/nakama
 registry.jujucharms.com/**
 registry.k8s.io/**
-registry.librechat.ai/**
+registry.librechat.ai/danny-avila/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/danny-avila/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/danny-avila/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-admin-panel # AGPL-3.0 | https://github.com/LibreChat-AI/admin-panel/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
 registry.opensource.zalan.do/**
 registry.rocket.chat/**
 registry.supertokens.io/**
