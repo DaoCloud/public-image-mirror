@@ -53,4 +53,4 @@ jobs:
             exit 0
           fi
 
-          gh pr comment "${number}" --repo "${GH_REPOSITORY}" --body '请运行 `./hack/fmt-image-match.sh allows.txt` 对内容进行排序'
+          gh pr comment "${number}" --repo "${GH_REPOSITORY}" --body '请对改动的文件运行 `./hack/fmt-image-match.sh allows.txt` 或 `./hack/fmt-image-match.sh blocks.txt` 进行排序'

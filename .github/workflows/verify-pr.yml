@@ -9,6 +9,7 @@ on:
     paths:
       - 'mirror.txt'
       - 'allows.txt'
+      - 'blocks.txt'
 
 permissions:
   contents: read
@@ -30,13 +31,21 @@ jobs:
             git apply pr.patch &&
             rm -rf pr.patch
 
-      - name: Verify allows.txt sort
+      - name: Verify list sort
         run: |
-          ./hack/verify-image-match.sh allows.txt || {
-            echo "Please run './hack/fmt-image-match.sh allows.txt'"
+          failed=0
+          for file in allows.txt blocks.txt; do
+            # blocks.txt is optional.
+            [[ -f "${file}" ]] || continue
+            ./hack/verify-image-match.sh "${file}" || {
+              echo "Please run './hack/fmt-image-match.sh ${file}'"
+              failed=1
+            }
+          done
+          if [[ "${failed}" != 0 ]]; then
             echo '{"number":${{ github.event.pull_request.number }}}' >"${RUNNER_TEMP}/verify-pr-result.json"
             exit 1
-          }
+          fi
 
       - name: Record Failure
         if: ${{ failure() }}

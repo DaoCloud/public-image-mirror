@@ -16,7 +16,7 @@ cd public-image-mirror
 
 ```bash
 git checkout -b allows/<分支名>
-echo "<镜像地址>" >> allows.txt
+echo "<镜像地址> # <许可名称> | <许可链接>" >> allows.txt
 ./hack/fmt-image-match.sh allows.txt
 ```
 
