@@ -1,75 +1,302 @@
+dhi.io/antigravity # 禁止：内含厂商专有 CLI 无再分发授权 | https://antigravity.google/terms
+dhi.io/antigravity-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://antigravity.google/terms
+dhi.io/azure-functions-node # 禁止：内含 msodbcsql18 与 mssql-tools18 微软条款禁止发布供他人复制 | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
+dhi.io/azure-functions-python # 禁止：内含 msodbcsql18 与 mssql-tools18 微软条款禁止发布供他人复制 | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
+dhi.io/build # 找不到源码仓库或许可证：内含 frontend 与 cli-plugins 私有仓库代码 许可无法查看 | https://github.com/docker-hardened-images/catalog/blob/main/package/main/build/alpine-3.23/2.yaml
+dhi.io/claude # 禁止：内含 Claude Code 专有二进制 版权保留且无再分发授权 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+dhi.io/claude-acp # 禁止：只删除了平台子包 仍打包专有的 claude-agent-sdk 主包 | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
+dhi.io/claude-mixin # 禁止：内含 Claude Code 专有二进制 版权保留且无再分发授权 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+dhi.io/copilot # 禁止：Copilot CLI 许可禁止单独分发或作为主要产品分发 | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
+dhi.io/copilot-mixin # 禁止：Copilot CLI 许可禁止单独分发或作为主要产品分发 | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
+dhi.io/cursor # 禁止：内含厂商专有 CLI 无再分发授权 | https://cursor.com/terms-of-service
+dhi.io/cursor-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cursor.com/terms-of-service
+dhi.io/datadog-agent # 禁止：内含 msodbcsql18 无可分发清单 微软条款禁止分发该软件 | https://packages.microsoft.com/debian/13/prod/pool/main/m/msodbcsql18/msodbcsql18_18.7.1.1-1_amd64.deb
+dhi.io/dcgm-exporter # 禁止：内含 datacenter-gpu-manager-4-proprietary 其许可禁止分发 | https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/datacenter-gpu-manager-4-proprietary_4.8.0-2_amd64.deb
+dhi.io/devin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cognition.ai/terms-of-service
+dhi.io/devin-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cognition.ai/terms-of-service
+dhi.io/droid # 禁止：内含厂商专有 CLI 无再分发授权 | https://factory.ai/legal/terms-of-service
+dhi.io/droid-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://factory.ai/legal/terms-of-service
+dhi.io/kiro # 禁止：内含厂商专有 CLI 无再分发授权 | https://kiro.dev/license/
+dhi.io/kiro-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://kiro.dev/license/
+dhi.io/langfuse # 禁止：构建未剔除 ee 目录 EE 许可禁止复制和分发 | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
+dhi.io/langfuse-worker # 禁止：构建未剔除 ee 目录 EE 许可禁止复制和分发 | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
+dhi.io/litellm # 禁止：含 litellm-enterprise 企业代码 其许可禁止复制和分发 | https://pypi.org/project/litellm-enterprise/0.1.97/
+dhi.io/litellm-database # 禁止：含 litellm-enterprise 企业代码 其许可禁止复制和分发 | https://pypi.org/project/litellm-enterprise/0.1.97/
+dhi.io/nvidia-cuda # 禁止：纯 CUDA 与 cuDNN 基础镜像 EULA 禁止单独分发 SDK | https://docs.nvidia.com/cuda/eula/index.html
+dhi.io/offload-mixin # 禁止：内含 docker-offload 专有插件 受 Docker 订阅协议约束 无再分发授权 | https://github.com/docker-hardened-images/catalog/blob/main/image/offload-mixin/debian-13/offload-mixin.yaml
+dhi.io/sbx-templates # 禁止：标签含 copilot cursor droid kiro 等专有 CLI | https://github.com/docker-hardened-images/catalog/blob/main/package/main/sbx-templates/debian-13/1.yaml
+dhi.io/scout-cli # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+dhi.io/scout-cli-mixin # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+dhi.io/scout-sbom-indexer # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+docker.elastic.co/** # 旧版默认镜像为 Elastic License 1.0，禁止向第三方分发（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/amazon/* # 禁止：amazon/dynamodb-local 的 LICENSE.txt 写明 You may not ... sell, rent, lease, lend, loan, distribute ... the Software | https://d1ni2b6xgvw0s0.cloudfront.net/v2.x/dynamodb_local_latest.tar.gz
+docker.io/amd64/* # 禁止：含 amd64/websphere-liberty 与 amd64/ibmjava（IBM ILAN，除协议明示外不得分发） | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
 docker.io/andrejorsula/space_robotics_bench # 禁止：镜像内构建并包含 Isaac Sim 及 Omniverse Kit；附加许可禁止 Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
+docker.io/arm64v8/* # 禁止：含 arm64v8/websphere-liberty（IBM ILAN，除协议明示外不得分发） | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
 docker.io/automatischio/automatisch # 禁止：镜像 COPY 全仓库，含 .ee. 企业版文件；其许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/automatisch/automatisch/blob/HEAD/LICENSE.enterprise
 docker.io/autumn27/scopesentry-scan # 禁止：镜像 COPY msyh.ttc（微软雅黑）；微软 FAQ 称 redistribution of fonts supplied with Windows is generally not allowed | https://learn.microsoft.com/en-us/typography/fonts/font-faq
 docker.io/baserow/baserow # 禁止：镜像含 premium 与 enterprise 目录；PE 许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/baserow/baserow/blob/HEAD/premium/LICENSE
 docker.io/budibase/budibase # 禁止：镜像内置 Structured Query Server；其许可 shall not permit sub-licensing, resale or transfer of the Product to third parties | https://github.com/Budibase/budibase/blob/HEAD/SQS_LICENSE
 docker.io/budtmo/docker-android # 禁止：emulator 镜像内置 Android SDK 与系统镜像；条款 you may not copy ... redistribute ... the SDK or any part of the SDK | https://developer.android.com/studio/terms
 docker.io/bytebase/bytebase # 禁止：二进制编入 backend/enterprise 代码；企业许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/bytebase/bytebase/blob/HEAD/LICENSE.enterprise
+docker.io/calico/* # 禁止：calico/cni-windows、node-windows、windows 含 Windows 基础镜像层，微软补充许可仅允许 distribute the Container Image only as part of your Consolidated Image，不授权第三方原样再分发；Linux 组件为 Apache-2.0 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
 docker.io/canal/canal-server # 禁止：镜像内置 Oracle JDK 8u361（构建历史 COPY jdk-8u361-linux-x64.rpm），OTN 许可不授权第三方再分发 | https://github.com/alibaba/canal/blob/HEAD/docker/base/amd64/Dockerfile
 docker.io/casdoor/* # 失效：Docker Hub 上该命名空间没有任何仓库 | https://hub.docker.com/u/casdoor
 docker.io/chrstnhntschl/gpu_burn # 禁止：镜像含完整 CUDA 8.0 工具包（配置 CUDA_VERSION=8.0），CUDA EULA 规定 you may not distribute or sublicense the SDK as a stand-alone product | https://docs.nvidia.com/cuda/eula/index.html
+docker.io/clickhouse/* # 禁止：clickhouse/pvs-test 安装了专有商业软件 PVS-Studio（需 LICENCE_KEY 的 pvs-studio deb 包），无再分发授权 | https://github.com/ClickHouse/ClickHouse/blob/v21.8.15.7-lts/docker/test/pvs/Dockerfile
+docker.io/cloudflare/* # 禁止：cloudflare/mesh 是运行专有 Cloudflare One Client 的节点镜像，应用条款仅授予 personal, revocable, non-transferable license | https://www.cloudflare.com/application/terms/
 docker.io/cloudnas/clouddrive2-unstable # 禁止：闭源软件，EULA 规定 The user shall not ... copy, or distribute CloudDrive in any way | https://www.clouddrive2.com/eula.html
+docker.io/conduktor/* # 禁止：conduktor-console、conduktor-gateway 为商业软件，EULA 规定不得 sublicense, sell, distribute | https://www.conduktor.io/legal/eula
+docker.io/confluentinc/* # 禁止：cp-server、cp-enterprise-* 为商业组件，Confluent 许可协议仅授予 non-sublicensable, non-transferable 的使用权，未授予分发权；社区版镜像可以 | https://www.confluent.io/legal/confluent-license-agreement/
+docker.io/cubejs/* # 禁止：cubejs/mongobi 内置 MongoDB BI Connector，其 Technology Evaluation Agreement 仅授予 personal, non-transferable 的评估许可 | https://github.com/cube-js/cube/blob/HEAD/packages/cubejs-mongobi-driver/test/Dockerfile
 docker.io/dani-garcia/vaultwarden # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/dani-garcia/vaultwarden/
 docker.io/dataiku/dss # 禁止：商业软件，许可条款禁止 provide access to, distribute, sell or sublicense the Software to a third party | https://downloads.dataiku.com/publicdocs/Dataiku_License_Terms.pdf
+docker.io/datastax/* # 禁止：dse-server、dse-studio、dse-opscenter 许可写明 without the right to re-distribute to any third party | https://github.com/datastax/docker-images/blob/HEAD/LICENSE
 docker.io/daytonaio/sandbox # 禁止：latest 等标签 npm 安装了 @anthropic-ai/claude-code，其许可为 All rights reserved，受 Anthropic 条款约束 | https://unpkg.com/@anthropic-ai/claude-code@2.1.310/LICENSE.md
+docker.io/determinedai/* # 禁止：pytorch-ngc、tensorflow-ngc、environments 基于 NVIDIA NGC/CUDA 镜像，NGC 许可规定 may not distribute or sublicense the CONTAINER as a stand-alone product | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+docker.io/docker/* # 禁止：含 Windows 基础镜像,如 docker/ucp-agent-win:3.3.1.win2019;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
 docker.io/dorowu/ubuntu-desktop-lxde-vnc # 禁止：镜像层安装 google-chrome-stable;Google 条款:You may not copy, modify, distribute, sell, or lease any part of our services or software | https://hub.docker.com/v2/repositories/dorowu/ubuntu-desktop-lxde-vnc/tags/latest/images
 docker.io/emby/* # 禁止：Emby Server 为专有软件;条款:you may not ... copy, modify, distribute, sell, or lease any part of the Software | https://emby.media/terms.html
+docker.io/emqx/* # 禁止：emqx/emqx-ee:4.4.39 下载并安装 Microsoft ODBC Driver 17,其许可仅允许安装使用,分发限 REDIST 清单代码且须用于自己开发的应用 | https://aka.ms/odbc17eula
 docker.io/enable/nessus # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/enable/nessus/
+docker.io/envoyproxy/* # 禁止：envoyproxy/envoy-windows 基于 Windows Server Core;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
 docker.io/ffdfgdfg/npc # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/npc/
 docker.io/ffdfgdfg/nps # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/nps/
 docker.io/fffaraz/fakessh # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/fffaraz/fakessh/
+docker.io/flashcatcloud/* # 禁止：含专有软件:atrust、corplink、securelink 镜像安装 Google Chrome 与专有 VPN 客户端,dm8 打包达梦数据库;Google 条款禁止 distribute | https://hub.docker.com/v2/repositories/flashcatcloud/atrust/tags/v2.4.10.50/images
 docker.io/flowiseai/flowise # 禁止：镜像整库构建,含 enterprise 目录;其商业许可:it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell | https://github.com/FlowiseAI/Flowise/blob/HEAD/packages/server/src/enterprise/LICENSE.md
+docker.io/fluent/* # 禁止：fluent/fluent-bit 的 windows 标签与 fluent/fluentd 的 windows 标签含 Windows 基础层;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image(非 Windows 标签为 Apache-2.0) | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/fosrl/* # 禁止：fosrl/pangolin 的 ee 标签为 Fossorial Commercial 构建;商业许可文件:Unauthorized use, copying, modification, or distribution is strictly prohibited | https://github.com/fosrl/pangolin/blob/HEAD/LICENSE
 docker.io/frooodle/s-pdf # 禁止：默认构建含 app/proprietary;其许可禁止 Copy, merge, distribute, sublicense, or sell the Software | https://github.com/Stirling-Tools/Stirling-PDF/blob/HEAD/app/proprietary/LICENSE
 docker.io/funcman/115pc # 禁止：镜像安装 115 官方专有客户端;115 协议:仅可为非商业目的使用,未经书面许可任何人不得分发、复制 | https://115.com/agreement.html
+docker.io/gitea/* # 禁止：gitea/runner-images 的 full 标签基于 GitHub runner 快照,内含 Android SDK(条款 3.4: you may not copy, modify, adapt, redistribute the SDK)和 Google Chrome | https://developer.android.com/studio/terms
+docker.io/gitlab/* # 禁止：gitlab/gitlab-ee 为企业版,EE License: it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://gitlab.com/gitlab-org/gitlab/-/raw/master/ee/LICENSE
+docker.io/goharbor/* # 禁止：goharbor/harbor-e2e-engine 的 ui 标签安装了 google-chrome-stable;Google 条款: You may not copy, modify, distribute, sell, or lease any part of our services or software | https://raw.githubusercontent.com/goharbor/harbor/HEAD/tests/test-engine-image/Dockerfile.ui_test
+docker.io/google/* # 禁止：google/alloydbomni 条款 3.2: you will not sell, resell, sublicense, transfer, or distribute any or all of the Software | https://cloud.google.com/terms/alloydb-omni-marketplace-terms
+docker.io/grafana/* # 禁止：grafana/grafana-enterprise 适用 Grafana Labs License,1.2 禁止 transfer, sell, rent, lease, distribute, sublicense | https://grafana.com/legal/grafana-labs-license/
+docker.io/harness/* # 禁止：含 *-signed 自托管专有服务镜像(订阅条款 1.3: will not resell or sublicense)及基于 Oracle Server JRE 的 java-docker-base(BCL 仅允许与自有程序捆绑分发) | https://www.harness.io/legal/subscription-terms
+docker.io/hashicorp/* # 禁止：vault-enterprise consul-enterprise 等企业版;评估条款: not sublicense, sell, rent, lease, transfer, assign, or distribute the Software to third parties | https://hashicorp.com/en/terms-of-evaluation
 docker.io/hectorqin/reader # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/hectorqin/reader/
+docker.io/hivemq/* # 禁止：hivemq4 为专有企业版;订阅协议 5.3: Customer may only access, use, download and make copies in accordance with this Agreement and an Order | https://www.hivemq.com/static/legal/2w3VvUUbs2/enterprise-subscription-agreement-inc.pdf
+docker.io/intel/* # 禁止：intel/oneapi-basekit 含 VTune 与 DPC++ 编译器等, Intel 开发工具 EULA 只允许把 Redistributables 作为自有产品的一部分分发 (must only be as part of Your Product), 不允许原样转发整套工具 | https://raw.githubusercontent.com/intel/oneapi-containers/HEAD/licensing/basekit-2024.1.0-devel-ubuntu22.04/license.htm
+docker.io/jitsi/* # 禁止：jitsi/jibri 旧标签安装 google-chrome-stable, 适用的 Google 条款写明 You may not copy, modify, distribute ... our services or software | https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/stable-5142/jibri/Dockerfile
+docker.io/juicedata/* # 禁止：juicedata/mount 的 ee 标签含 JuiceFS 企业版专有客户端, 服务条款写明不得 reproduce, duplicate, copy, sell, resell any portion of the Service | https://juicefs.com/term/service
 docker.io/keking/kkfileview # 禁止：源码内打包 simsun/simhei/simkai 字体 (ofd/css/fonts), 微软字体 FAQ 写明 you may not redistribute the Windows fonts | https://github.com/kekingcn/kkFileView/tree/master/server/src/main/resources/static/ofd/css/fonts
+docker.io/kong/* # 禁止：kong/kong-gateway 为 Kong 企业版, 协议 4(v) 禁止 distribute, sell, or license the Software to third parties | https://konghq.com/legal/enterprise-software-license
+docker.io/labring/* # 禁止：labring/mssql-server 集群镜像打包 mcr.microsoft.com/mssql/server, SQL Server 许可禁止 publish the software ... for others to copy | https://download.microsoft.com/download/4/F/7/4F7E81B0-7CEB-401D-BCFA-BF8BF73D868C/EULAs/License_Dev_Linux.rtf
+docker.io/langgenius/* # 禁止：langgenius/dify-ee-api 等为 Dify 企业版, EULA 禁止未经书面同意 lease, license ... sublicense, distribute | https://dify.ai/legal/end-user-license-agreement
 docker.io/library/arangodb # 禁止：3.12 官方二进制适用社区许可: 禁止 sell, license, sublicense, distribute ... the Community Software on a standalone basis | https://arango.ai/wp-content/uploads/2025/11/ADB-Community-License_31OCT2023.pdf
 docker.io/library/ibmjava # 禁止：IBM SDK 适用 ILAN: Licensee does not use, copy, modify, or distribute the Program except as expressly permitted, 且不得 sublicense | http://www14.software.ibm.com/cgi-bin/weblap/lap.pl?li_formnum=L-SMKR-AVSEUH
 docker.io/library/lightstreamer # 禁止：包内许可协议 2.4: 仅可为备份复制, Licensee shall not make any other copies; 1.5 不可转让或再许可 | https://lightstreamer.com/distros/ls-server/7.4.9/Lightstreamer-7.4.9.tar.gz
 docker.io/library/php-zendserver # 禁止：镜像含完整专有 Zend Server；EULA 仅许可分发的前提是 does not distribute the entire Zend Server Software program | https://www.zend.com/system/files?file=2025-05/zend-eula.pdf
 docker.io/library/rocket.chat # 禁止：官方镜像的发行包含 ee/packages 代码（如 presence）；EE 许可写明 forbidden to copy, merge, publish, distribute | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
 docker.io/library/websphere-liberty # 禁止：内含专有 WebSphere Liberty（IBM ILAN，见包内 lafiles/LA_en）：仅限被许可人及其员工承包商使用，may not sublicense, assign, or transfer the license | https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.6/wlp-kernel-26.0.0.6.zip
+docker.io/lindesvard/* # 禁止：openpanel-api 镜像内置 GeoLite2 mmdb 数据库；MaxMind EULA：you will not disclose the Services to any third party ... without prior written consent | https://github.com/Openpanel-dev/openpanel/blob/main/docs/DOCKER_IMAGES.md
 docker.io/linkease/desktop-ubuntu-standard-amd64 # 禁止：构建历史执行 install_chrome.sh 预装 Google Chrome；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
+docker.io/linuxserver/* # 禁止：linuxserver/plex 内置 Plex Media Server，条款明文：no right to distribute further the PMS Software；unifi 与 emby 镜像同样内置专有软件 | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+docker.io/livekit/* # 禁止：livekit/chrome-installer 与 livekit/egress 内置 google-chrome-stable.deb；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://github.com/livekit/egress/blob/HEAD/build/chrome/Dockerfile
 docker.io/localstack/localstack # 禁止：现行统一镜像为需 auth token 的专有版；条款禁止未经书面许可 make copies, store, or archive, any portion of the LocalStack Assets | https://www.localstack.cloud/legal/tos
+docker.io/m1k1o/* # 禁止：neko 的 google-chrome 变体安装 google-chrome-stable（另有 edge 等专有浏览器）；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://github.com/m1k1o/neko/blob/HEAD/apps/google-chrome/Dockerfile
+docker.io/maptiler/* # 禁止：maptiler/server 与 maptiler/engine 为专有软件；条款：You may not resell or redistribute, rent, lease, lend, sell or sublicense our Products | https://www.maptiler.com/terms/
+docker.io/mariadb/* # 禁止：mariadb/mariadb-enterprise-operator-* 镜像：条款禁止 distribute, redistribute, rent, lease, lend or sublicense | https://legal.mariadb.com/agreements/enterprise/MariaDB_Enterprise_Operator_License_Terms_2025-02-13.pdf
 docker.io/mauricenino/dashdot # 禁止：镜像内置 Ookla speedtest CLI；Ookla EULA 禁止 distribute, publish, transfer, or otherwise make available the Software to any third party | https://www.speedtest.net/about/eula
 docker.io/meetwq/meme-generator-rs # 禁止：镜像 COPY 了专有字体：consola.ttf 标注 Microsoft Corporation All rights reserved，另含方正、汉仪、Hiragino 字体 | https://github.com/MemeCrafters/meme-generator-rs/tree/HEAD/resources/fonts
 docker.io/messense/cargo-zigbuild # 禁止：镜像内置 MacOSX11.3.sdk；Apple 协议禁止 redistribute or sublicense the Apple Software | https://github.com/rust-cross/cargo-zigbuild/blob/HEAD/Dockerfile
+docker.io/metabase/* # 禁止：metabase/metabase-enterprise 二进制按 Metabase Commercial License 发布 | https://github.com/metabase/metabase/blob/HEAD/LICENSE.txt
 docker.io/mineru/sglang # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mineru/sglang/
+docker.io/mirantis/* # 禁止：mirantis/ucp 与 dtr 系列为商业版 Docker Enterprise；协议禁止 distribute, license, sublicense, lease, rent, loan, or otherwise transfer the Licensed Software to any third party | https://a.storyblok.com/f/189401/x/f949e7cfc0/docker-software-end-user-agreement_april-2019.pdf
 docker.io/mlikiowa/napcat-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mlikiowa/napcat-docker/
 docker.io/motricseven7/snowluma # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/motricseven7/snowluma/
 docker.io/mtphotos/mt-photos # 禁止：专有软件；用户协议：不得对本软件进行任何形式的复制、出租、出售、分发、再许可 | https://mtmt.tech/docs/guide/user_agreement/
+docker.io/multiarch/* # 禁止：multiarch/crossbuild 内置下载的 MacOSX SDK；Apple 协议禁止 redistribute or sublicense the Apple Software | https://github.com/multiarch/crossbuild/blob/HEAD/Dockerfile
 docker.io/myscale/myscaledb # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/myscale/myscaledb/
 docker.io/ncbi/pgap # 禁止：镜像内置 GeneMarkS+；许可规定 Users may not Sublicense or otherwise transfer the Product | https://github.com/ncbi/pgap/blob/HEAD/GeneMarkS_Software_License.txt
 docker.io/netbox-community/netbox # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/netbox-community/netbox/
+docker.io/nginxinc/* # 禁止：nginxinc/ingress-demo 镜像层从 pkgs.nginx.com/plus 安装 nginx-plus; 官方文档写明 Never upload your NGINX Plus images to a public repository such as Docker Hub. Doing so violates your license agreement | https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
 docker.io/nicholas-fedor/watchtower # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/nicholas-fedor/watchtower/
+docker.io/openebs/* # 禁止：openebs/rhel7 是 Red Hat 官方 RHEL 7.5 基础镜像(标签 vendor=Red Hat); Red Hat UBI FAQ: It does not comply with the UBI EULA and is not redistributable | https://developers.redhat.com/articles/ubi-faq
+docker.io/openkruise/* # 禁止：openkruise/minecraft-demo 内置官方 minecraft_server.jar; Mojang EULA: you must not distribute anything we have made unless we specifically agree to it | https://www.minecraft.net/en-us/eula
+docker.io/opensandbox/** # 禁止：opensandbox/playwright 执行 playwright install chromium, amd64 下载 Chrome for Testing; Google 条款: You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
 docker.io/openvpn/openvpn # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/openvpn/openvpn/
+docker.io/pingcap/* # 禁止：pingcap/tidb-enterprise 等企业版镜像; 订阅条款禁止 providing Subscription services (in whole or in part) to third parties 及 any redistribution of software | https://www.pingcap.com/legal/online-transactional-pingcap-master-agreement-schedule-a-tidb-enterprise-subscription/
 docker.io/plexinc/pms-docker # 禁止：Plex Media Server 为专有软件: there is no right to distribute further the PMS Software to the public | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+docker.io/projecthami/* # 禁止：projecthami/hami 打包了 datacenter-gpu-manager-4-proprietary；其许可写明 you may not sell, rent, sublicense, transfer or distribute the SOFTWARE | https://github.com/Project-HAMi/HAMi/blob/HEAD/docker/Dockerfile
+docker.io/prom/* # 禁止：prom/golang-builder 用 osxcross 打入 MacOSX10.11 SDK；Apple 协议写明 not to sell, redistribute, or sublicense the Apple Software | https://github.com/prometheus/golang-builder/blob/ddc50777c7732e1b1c7216e01bb22a4868f61d59/1.6/main/Dockerfile
 docker.io/qemux/qemu-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/qemux/qemu-docker/
+docker.io/rancher/* # 禁止：rancher/vm-rhel 内含 rhel-7.6-x86_64.qcow2；RHEL EULA 不允许带 Red Hat 商标再分发，商业再分发须另签协议 | https://www.redhat.com/licenses/Red_Hat_GPLv2-Based_EULA_20191118.pdf
+docker.io/rclone/* # 禁止：rclone/xgo-cgofuse 基于 karalabe/xgo-latest，内含 MacOSX10.11 SDK；Apple 协议禁止 sell, redistribute, or sublicense | https://github.com/karalabe/xgo/blob/HEAD/docker/base/Dockerfile
+docker.io/redash/* # 禁止：redash/redash 和 preview 装有 msodbcsql18；其许可写明不得 share, publish, distribute, or lend the software（可分发代码除外，驱动不在其列） | https://github.com/getredash/redash/blob/HEAD/Dockerfile
+docker.io/redis/* # 禁止：redis/rdi-* 按 Redis Software 协议授权，禁止 sell, sublicense, rent, lease, distribute | https://redis.io/legal/software-agreement/
+docker.io/redislabs/* # 禁止：redislabs/redis 为 Redis Enterprise，协议禁止 sell, sublicense, rent, lease, distribute | https://redis.io/legal/software-agreement/
 docker.io/rustdesk/rustdesk-server-pro # 禁止：专有软件，条款写明 You are not allowed to rent, lease, lend, sell, redistribute, or sublicense the Software | https://rustdesk.com/terms
+docker.io/sameersbn/** # 禁止：sameersbn/browser-box 装有 google-chrome-stable 和 nvidia-346；Google 条款写明 You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
 docker.io/savatar101/omniparse # 禁止：镜像装有 google-chrome-stable；Google 条款写明 You may not copy, modify, distribute, sell, or lease 其软件 | https://github.com/adithya-s-k/omniparse/blob/HEAD/Dockerfile
+docker.io/selenium/* # 禁止：selenium/node-chrome 装有 google-chrome-stable；Google 条款写明 You may not copy, modify, distribute, sell, or lease 其软件 | https://policies.google.com/terms
+docker.io/semitechnologies/* # 禁止：semitechnologies/weaviate 新版把 wl 目录企业代码编入服务端; 许可原文 all rights reserved, only available under a separate enterprise license | https://github.com/weaviate/weaviate/blob/HEAD/wl/LICENSE-WEAVIATE
 docker.io/signoz/signoz # 禁止：Makefile 指定 signoz/signoz 为企业版构建; ee 许可原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/SigNoz/signoz/blob/HEAD/ee/LICENSE
 docker.io/solace/solace-pubsub-standard # 禁止：专有软件; 原文 Licensee will not: assign, sublicense, sell, rent, lease or distribute the Software | https://solace.com/wp-content/uploads/2025/08/Solace-Non-Production-Software-License-v1.0-21Aug2025.pdf
 docker.io/stanfordvl/behavior # 禁止：镜像构建时安装 NVIDIA Isaac Sim; 许可原文 You may not: Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
 docker.io/stirlingtools/stirling-pdf # 禁止：默认以 proprietary 风味构建; 原文 you may not Copy, merge, distribute, sublicense, or sell the Software | https://github.com/Stirling-Tools/Stirling-PDF/blob/HEAD/app/proprietary/LICENSE
+docker.io/streamnative/* # 禁止：sn-platform 与 StreamNative operator 镜像为商业产品; 原文 will require a valid StreamNative subscription | https://hub.docker.com/r/streamnative/sn-platform
 docker.io/tabbyml/tabby # 禁止：默认 feature 含 ee (tabby-webserver); 原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/TabbyML/tabby/blob/HEAD/ee/LICENSE
+docker.io/tdengine/* # 禁止：idmp-ee 与 tsdb-ee 等为企业版; 原文 TDengine IDMP Enterprise Edition is proprietary software | https://hub.docker.com/r/tdengine/idmp-ee
 docker.io/tinymediamanager/tinymediamanager # 禁止：专有软件; EULA 原文 not to lease, rent, loan, redistribute, sublease, sublicense the Software | https://www.tinymediamanager.org/eula/
+docker.io/ubuntu/* # 禁止：ubuntu/authentik-server 打包了整个 authentik/ 目录含 enterprise 代码；其 EE 许可写明 it is forbidden to copy, merge, publish, distribute | https://github.com/goauthentik/authentik/blob/HEAD/authentik/enterprise/LICENSE
 docker.io/unityci/editor # 禁止：镜像内是专有的 Unity Editor；条款授权 non-sublicensable 且仅限 Authorized Users，You may not make available all or any part of the Unity Editor to End Users | https://unity.com/legal/editor-terms-of-service/software
 docker.io/vdsm/virtual-dsm # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/vdsm/virtual-dsm/
+docker.io/victoriametrics/* # 禁止：vmanomaly、vmgateway、vmbackupmanager 及各仓库 -enterprise 标签为企业版；ESA 仅允许订阅客户为使用功能而分发 | https://victoriametrics.com/legal/esa/
+docker.io/vllm/* # 禁止：vllm/vllm-tpu 内含 libtpu(PyPI 标注 Google Cloud Platform Terms of Service)；其软件条款仅授予 non-sublicensable, non-transferable 的 reproduce and use 许可 | https://cloud.google.com/terms/service-terms
+docker.io/wandb/* # 禁止：wandb/local 等为 W&B 专有服务端；条款禁止 resell, distribute, sub-license or rent the W&B Assets | https://site.wandb.ai/terms/
+docker.io/wechatopenai/* # 禁止：weknora-sandbox 的 desktop 标签安装 google-chrome-stable；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
 docker.io/yyhuni/lunafox-agent # 禁止：闭源 Agent；声明不授予 public/third-party redistribution, external registry forwarding | https://github.com/yyhuni/lunafox/blob/HEAD/NOTICE-CLOSED-ARTIFACTS.md
+docker.io/zabbix/* # 禁止：zabbix/zabbix-bridge-adapter 为专有软件；EULA：you shall not copy, reproduce, distribute, sell, lease, rent, sublicense | https://www.zabbix.com/mobile_app_eula
+docker.io/zilliz/* # 禁止：zilliz/attu 2.6.0 起为专有许可，仅允许 Use the official binaries，未授予再分发 | https://github.com/zilliztech/attu/blob/HEAD/LICENSE
 docker.stirlingpdf.com/stirlingtools/stirling-pdf # 禁止：默认构建含专有许可代码 | https://github.com/Stirling-Tools/Stirling-PDF/blob/main/app/proprietary/LICENSE
+gcr.io/** # 无法判断：多租户仓库，任何 GCP 项目都可发布，无法枚举（已改为下方白名单中的具体仓库） | https://gcr.io/v2/deeplearning-platform-release/tags/list
+gcr.io/kaniko-project/* # 构建来源或许可未能确认 | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
 ghcr.io/666ghj/bettafish # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/666ghj/packages/container/package/bettafish
 ghcr.io/ai-dock/comfyui # 禁止：分发镜像需作者明确授权 | https://github.com/ai-dock/comfyui/blob/main/LICENSE.md
+ghcr.io/apache/** # airflow 镜像含 msodbcsql18（其中核实过的仓库仍在 allows.txt） | https://www.chainguard.dev/legal/software-license-agreement-msodbc
+ghcr.io/apache/skywalking-banyandb # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://github.com/apache/skywalking-banyandb/blob/HEAD/bydbctl/Dockerfile
+ghcr.io/apache/skywalking/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/apache/skywalking/blob/HEAD/LICENSE
 ghcr.io/berriai/litellm # 禁止：镜像含企业版代码 | https://github.com/BerriAI/litellm/blob/main/litellm/enterprise/LICENSE.md
 ghcr.io/binary-husky/gpt_academic_with_latex # 禁止：内置微软 Windows 字体和方正字体 | https://ghcr.io/binary-husky/gpt_academic_with_latex:master ; https://learn.microsoft.com/en-us/typography/fonts/font-faq
+ghcr.io/containerd/** # 含裸 Windows 基础镜像（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+ghcr.io/containerd/nri/plugins/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/containerd/nri/blob/HEAD/LICENSE
 ghcr.io/deepflowio/rust-build # 禁止：内含 Android NDK，SDK 许可禁止再分发 | https://developer.android.com/ndk/downloads ; https://ghcr.io/v2/deepflowio/rust-build/manifests/latest (config history)
 ghcr.io/devmachine-fr/cert-manager-alidns-webhook # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/devmachine-fr/packages/container/package/cert-manager-alidns-webhook
+ghcr.io/getpaseo/* # 内置 Anthropic claude-agent-sdk（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
+ghcr.io/getsentry/* # unity-docker 含 Unity Editor 和 Android SDK（其中核实过的仓库仍在 allows.txt） | https://unity.com/legal/editor-terms-of-service/software
+ghcr.io/google/** # xnnpack/android 含 Android NDK（其中核实过的仓库仍在 allows.txt） | https://developer.android.com/studio/terms
+ghcr.io/immich-app/** # -rknn tag 含 Rockchip 运行库（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
+ghcr.io/jd-opensource/** # 内置专有的 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/** # claude-harness 内置 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/khook/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kmcp/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
+ghcr.io/ksmartdata/** # 含专有的 MongoDB Agent（其中核实过的仓库仍在 allows.txt） | https://github.com/mongodb/mongodb-kubernetes-operator/blob/master/scripts/dev/templates/agent/LICENSE
 ghcr.io/labring/calico # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/labring/packages/container/package/calico
 ghcr.io/lunatechlab/moontv # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/lunatechlab/packages/container/package/moontv
 ghcr.io/mendableai/firecrawl # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/mendableai/packages/container/package/firecrawl
+ghcr.io/open-telemetry/** # 含基于 IBM WebSphere 的测试镜像（其中核实过的仓库仍在 allows.txt） | https://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/licenses/WSFPInstall/en.html
+ghcr.io/open-telemetry/opentelemetry-collector-releases/* # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://ghcr.io/v2/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib/manifests/latest-windows-2022-amd64
+ghcr.io/open-webui/** # terminals 使用企业许可，禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/open-webui/terminals/blob/HEAD/LICENSE
+ghcr.io/open-webui/open-terminal # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/open-terminal/blob/main/Dockerfile
+ghcr.io/open-webui/pipelines # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/pipelines/blob/main/Dockerfile
+ghcr.io/openfaas/** # OpenFaaS CE EULA 禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/openfaas/faas/blob/master/EULA.md
 ghcr.io/openhands/agent-canvas # 禁止：内置 Anthropic 专有二进制 | https://ghcr.io/v2/openhands/agent-canvas/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
 ghcr.io/phioranex/openclaw-docker # 禁止：内置 Anthropic claude 二进制和 Chrome | https://ghcr.io/v2/phioranex/openclaw-docker/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
 ghcr.io/scaleapi/drugdiscoverybench # 禁止：内置专有的 Claude Code | https://ghcr.io/v2/scaleapi/drugdiscoverybench/manifests/1.0.2-lightweight ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+ghcr.io/siemens/** # developer-portal-partners 限定用途（其中核实过的仓库仍在 allows.txt） | https://github.com/siemens/developer-portal-partners/blob/HEAD/LICENSE.md
+ghcr.io/spidernet-io/** # rdma-tools 含 NVIDIA HPC-X，仅限内部分发（其中核实过的仓库仍在 allows.txt） | https://developer.nvidia.com/networking/hpc-x/eula
+ghcr.io/timeplus-io/** # 构建镜像内含 Apple macOS SDK（其中核实过的仓库仍在 allows.txt） | https://www.apple.com/legal/sla/docs/xcode.pdf
 ghcr.io/toeverything/affine-graphql # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/toeverything/packages/container/package/affine-graphql
+lscr.io/linuxserver/** # 内含 plex、emby、unifi、chrome、vscode 等禁止再分发的专有软件 | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
+mcr.microsoft.com/aks/** # 禁止：含 Windows GPU 驱动等 Windows 及 GPU 专有内容 | https://mcr.microsoft.com/v2/aks/aks-windows-gpu-device-plugin/tags/list
+mcr.microsoft.com/containernetworking/azure-cni # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/azure-cni/tags/list
+mcr.microsoft.com/containernetworking/azure-cns # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/azure-cns/tags/list
+mcr.microsoft.com/containernetworking/azure-ipam # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/azure-ipam/tags/list
+mcr.microsoft.com/containernetworking/azure-npm # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/azure-npm/tags/list
+mcr.microsoft.com/containernetworking/cni-dropgz # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/cni-dropgz/tags/list
+mcr.microsoft.com/containernetworking/kubectl-shell-retina # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/kubectl-shell-retina/tags/list
+mcr.microsoft.com/containernetworking/retina-agent # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/containernetworking/retina-agent/tags/list
+mcr.microsoft.com/daprio/dapr # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/dapr/tags/list
+mcr.microsoft.com/daprio/daprd # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/daprd/tags/list
+mcr.microsoft.com/daprio/dashboard # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/dashboard/tags/list
+mcr.microsoft.com/daprio/injector # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/injector/tags/list
+mcr.microsoft.com/daprio/operator # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/operator/tags/list
+mcr.microsoft.com/daprio/placement # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/placement/tags/list
+mcr.microsoft.com/daprio/scheduler # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/scheduler/tags/list
+mcr.microsoft.com/daprio/sentry # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/daprio/sentry/tags/list
+mcr.microsoft.com/dotnet/framework/aspnet # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/aspnet/tags/list
+mcr.microsoft.com/dotnet/framework/runtime # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/runtime/tags/list
+mcr.microsoft.com/dotnet/framework/samples # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/samples/tags/list
+mcr.microsoft.com/dotnet/framework/sdk # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/sdk/tags/list
+mcr.microsoft.com/dotnet/framework/wcf # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/wcf/tags/list
+mcr.microsoft.com/dotnet/nightly/aspnet # 禁止：同仓库含 nanoserver 或 windowsservercore 标签 Linux 标签本身为 MIT | https://mcr.microsoft.com/v2/dotnet/nightly/aspnet/tags/list
+mcr.microsoft.com/dotnet/nightly/runtime # 禁止：同仓库含 nanoserver 或 windowsservercore 标签 Linux 标签本身为 MIT | https://mcr.microsoft.com/v2/dotnet/nightly/runtime/tags/list
+mcr.microsoft.com/dotnet/nightly/sdk # 禁止：同仓库含 nanoserver 或 windowsservercore 标签 Linux 标签本身为 MIT | https://mcr.microsoft.com/v2/dotnet/nightly/sdk/tags/list
+mcr.microsoft.com/dotnet/samples # 禁止：同仓库含 nanoserver 或 windowsservercore 标签 Linux 标签本身为 MIT | https://mcr.microsoft.com/v2/dotnet/samples/tags/list
+mcr.microsoft.com/k8s/core/pause # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/k8s/core/pause/tags/list
+mcr.microsoft.com/k8s/csi/azuredisk-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/k8s/csi/azuredisk-csi/tags/list
+mcr.microsoft.com/k8s/csi/azurefile-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/k8s/csi/azurefile-csi/tags/list
+mcr.microsoft.com/k8s/csi/smb-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/k8s/csi/smb-csi/tags/list
+mcr.microsoft.com/msedge/** # 禁止：Edge 浏览器专有 | https://mcr.microsoft.com/v2/_catalog
+mcr.microsoft.com/mssql/** # 禁止：SQL Server 专有软件 | https://mcr.microsoft.com/v2/_catalog
+mcr.microsoft.com/oss/** # 禁止：含 Windows 基础层仓库及未核实内容 不可整体放行 | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
+mcr.microsoft.com/oss/azcu/go-dev # 找不到源码仓库或许可证：内部开发镜像 内容未知 | https://mcr.microsoft.com/v2/oss/azcu/go-dev/tags/list
+mcr.microsoft.com/oss/azure/secrets-store/provider-azure # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/provider-azure/tags/list
+mcr.microsoft.com/oss/azure/throttled # 找不到源码仓库或许可证：未找到公开源码 | https://mcr.microsoft.com/v2/oss/azure/throttled/tags/list
+mcr.microsoft.com/oss/fluent/fluent-bit # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/fluent/fluent-bit/tags/list
+mcr.microsoft.com/oss/go/microsoft/golang # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/go/microsoft/golang/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/azuredisk-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/azuredisk-csi/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/azurefile-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/azurefile-csi/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/csi-driver-smb # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/csi-driver-smb/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/csi-node-driver-registrar # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/csi-node-driver-registrar/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/livenessprobe # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/livenessprobe/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/secrets-store/driver # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/secrets-store/driver/tags/list
+mcr.microsoft.com/oss/kubernetes/azure-cloud-node-manager # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/azure-cloud-node-manager/tags/list
+mcr.microsoft.com/oss/kubernetes/azure-health-probe-proxy # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/azure-health-probe-proxy/tags/list
+mcr.microsoft.com/oss/kubernetes/kubectl # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/kubectl/tags/list
+mcr.microsoft.com/oss/kubernetes/pause # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/pause/tags/list
+mcr.microsoft.com/oss/kubernetes/windows-host-process-containers-base-image # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/windows-host-process-containers-base-image/tags/list
+mcr.microsoft.com/oss/kubernetes/windows-pause-image-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/windows-pause-image-base/tags/list
+mcr.microsoft.com/oss/prometheus/windows-exporter # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/prometheus/windows-exporter/tags/list
+mcr.microsoft.com/oss/v2/azure/kubelogin # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/azure/kubelogin/tags/list
+mcr.microsoft.com/oss/v2/azure/secrets-store/provider-azure # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/azure/secrets-store/provider-azure/tags/list
+mcr.microsoft.com/oss/v2/calico/cni # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/cni/tags/list
+mcr.microsoft.com/oss/v2/calico/cni-windows # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/cni-windows/tags/list
+mcr.microsoft.com/oss/v2/calico/node # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/node/tags/list
+mcr.microsoft.com/oss/v2/calico/node-windows # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/node-windows/tags/list
+mcr.microsoft.com/oss/v2/eraser/collector # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/eraser/collector/tags/list
+mcr.microsoft.com/oss/v2/eraser/remover # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/eraser/remover/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/azuredisk-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/azuredisk-csi/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/azurefile-csi # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/azurefile-csi/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/csi-driver-smb # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/csi-driver-smb/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/csi-node-driver-registrar # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/csi-node-driver-registrar/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/livenessprobe # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/livenessprobe/tags/list
+mcr.microsoft.com/oss/v2/kubernetes-csi/secrets-store/driver # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes-csi/secrets-store/driver/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/azure-cloud-node-manager # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/azure-cloud-node-manager/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/azure-health-probe-proxy # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/azure-health-probe-proxy/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/kube-proxy # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/kube-proxy/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/node-problem-detector # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/node-problem-detector/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/pause # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/pause/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/windows-pause-image-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/windows-pause-image-base/tags/list
+mcr.microsoft.com/oss/v2/prometheus-community/windows-exporter # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/prometheus-community/windows-exporter/tags/list
+mcr.microsoft.com/oss/v2/windows/nanoserver-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
+mcr.microsoft.com/playwright # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/playwright/dotnet # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/playwright/java # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/playwright/mcp # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/playwright/python # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/powershell # 禁止：含 nanoserver 与 windowsservercore 标签 | https://mcr.microsoft.com/v2/powershell/tags/list
+mcr.microsoft.com/windows/** # 禁止：Windows 基础镜像 | https://mcr.microsoft.com/v2/_catalog
 nvcr.io/** # NVIDIA 软件许可未明示授权不得分发 | https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/
+ollama.ai/** # 含非商业许可模型（如 command-r）（其中核实过的仓库仍在 allows.txt） | https://registry.ollama.ai/v2/library/command-r/blobs/sha256:945eaa8b14280408800a409b7db5d18dbb266a21610d85cb8eb32c93c3243f90
+public.ecr.aws/datadog/** # 部分镜像受 Datadog EULA 限制，禁止分发 | https://datadoghq.com/legal/eula
+public.ecr.aws/dynatrace/** # Dynatrace 订阅条款禁止分发 | https://assets.dynatrace.com/global/legal/Online-SA-April-2023-English.pdf
+public.ecr.aws/dynatrace/dynatrace-bindplane-otel-collector # 仓库没有任何 tag，无法核实 | https://public.ecr.aws/v2/dynatrace/dynatrace-bindplane-otel-collector/tags/list
+public.ecr.aws/ubuntu/** # authentik-server 含企业版代码（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/goauthentik/authentik/version/2026.5.8/authentik/enterprise/LICENSE
+quay.io/brancz/* # 无法判断：个人测试仓库，许可未确认（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=brancz&public=true
+quay.io/kubespray/* # 含 RHEL 虚拟机磁盘，再分发须移除红帽商标（其中核实过的仓库仍在 allows.txt） | https://www.redhat.com/licenses/Red-Hat-EndUserLicenseAgreement_Global-English_202611.pdf
+quay.io/kubespray/cephfs-provisioner # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/cephfs-provisioner
+quay.io/kubespray/e2e-conformance # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/e2e-conformance
+quay.io/kubespray/flannel # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel
+quay.io/kubespray/flannel-cni-plugin # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel-cni-plugin
+quay.io/kubespray/gitlab-kubevirt # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/gitlab-kubevirt
+quay.io/kubespray/haproxy # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/haproxy
+quay.io/kubespray/hello-world # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/hello-world
+quay.io/kubespray/k8s-netchecker-agent # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-agent
+quay.io/kubespray/k8s-netchecker-server # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-server
+quay.io/kubespray/kpm # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm
+quay.io/kubespray/kpm-api # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-api
+quay.io/kubespray/kpm-backend # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-backend
+quay.io/kubespray/kpm-ui # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-ui
+quay.io/kubespray/kubectl # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/kubectl
+quay.io/kubespray/kubernetes-dashboard # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/kubernetes-dashboard
+quay.io/kubespray/nginx # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/nginx
+quay.io/minio/* # aistor 为商业软件，禁止再分发（其中核实过的仓库仍在 allows.txt） | https://www.min.io/legal/aistor-free-agreement
+quay.io/nuclio/* # cuda-python 为 CUDA 开发工具包（其中核实过的仓库仍在 allows.txt） | https://docs.nvidia.com/cuda/eula/index.html
+quay.io/nuclio/prebaked-registry-nuclio # 转存或重打包的第三方镜像，条款不明 | https://github.com/nuclio/prebaked-registry/blob/HEAD/build.sh
+quay.io/tigera/* # calico-enterprise 为商业软件，禁止分发（其中核实过的仓库仍在 allows.txt） | https://www.tigera.io/legal/subscription-agreement/
 registry.librechat.ai/** # 会跳转到 ghcr.io 并可拉取任意仓库（其中核实过的仓库仍在 allows.txt） | https://registry.librechat.ai/v2/_catalog
 us-central1-docker.pkg.dev/keephq/keep/keep-api # 禁止：含 ee/ 代码，EE 许可禁止分发 | https://github.com/keephq/keep/blob/HEAD/ee/LICENSE
