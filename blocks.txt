@@ -1,0 +1,73 @@
+docker.io/andrejorsula/space_robotics_bench # 禁止：镜像内构建并包含 Isaac Sim 及 Omniverse Kit；附加许可禁止 Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
+docker.io/automatischio/automatisch # 禁止：镜像 COPY 全仓库，含 .ee. 企业版文件；其许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/automatisch/automatisch/blob/HEAD/LICENSE.enterprise
+docker.io/autumn27/scopesentry-scan # 禁止：镜像 COPY msyh.ttc（微软雅黑）；微软 FAQ 称 redistribution of fonts supplied with Windows is generally not allowed | https://learn.microsoft.com/en-us/typography/fonts/font-faq
+docker.io/baserow/baserow # 禁止：镜像含 premium 与 enterprise 目录；PE 许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/baserow/baserow/blob/HEAD/premium/LICENSE
+docker.io/budibase/budibase # 禁止：镜像内置 Structured Query Server；其许可 shall not permit sub-licensing, resale or transfer of the Product to third parties | https://github.com/Budibase/budibase/blob/HEAD/SQS_LICENSE
+docker.io/budtmo/docker-android # 禁止：emulator 镜像内置 Android SDK 与系统镜像；条款 you may not copy ... redistribute ... the SDK or any part of the SDK | https://developer.android.com/studio/terms
+docker.io/bytebase/bytebase # 禁止：二进制编入 backend/enterprise 代码；企业许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/bytebase/bytebase/blob/HEAD/LICENSE.enterprise
+docker.io/canal/canal-server # 禁止：镜像内置 Oracle JDK 8u361（构建历史 COPY jdk-8u361-linux-x64.rpm），OTN 许可不授权第三方再分发 | https://github.com/alibaba/canal/blob/HEAD/docker/base/amd64/Dockerfile
+docker.io/casdoor/* # 失效：Docker Hub 上该命名空间没有任何仓库 | https://hub.docker.com/u/casdoor
+docker.io/chrstnhntschl/gpu_burn # 禁止：镜像含完整 CUDA 8.0 工具包（配置 CUDA_VERSION=8.0），CUDA EULA 规定 you may not distribute or sublicense the SDK as a stand-alone product | https://docs.nvidia.com/cuda/eula/index.html
+docker.io/cloudnas/clouddrive2-unstable # 禁止：闭源软件，EULA 规定 The user shall not ... copy, or distribute CloudDrive in any way | https://www.clouddrive2.com/eula.html
+docker.io/dani-garcia/vaultwarden # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/dani-garcia/vaultwarden/
+docker.io/dataiku/dss # 禁止：商业软件，许可条款禁止 provide access to, distribute, sell or sublicense the Software to a third party | https://downloads.dataiku.com/publicdocs/Dataiku_License_Terms.pdf
+docker.io/daytonaio/sandbox # 禁止：latest 等标签 npm 安装了 @anthropic-ai/claude-code，其许可为 All rights reserved，受 Anthropic 条款约束 | https://unpkg.com/@anthropic-ai/claude-code@2.1.310/LICENSE.md
+docker.io/dorowu/ubuntu-desktop-lxde-vnc # 禁止：镜像层安装 google-chrome-stable;Google 条款:You may not copy, modify, distribute, sell, or lease any part of our services or software | https://hub.docker.com/v2/repositories/dorowu/ubuntu-desktop-lxde-vnc/tags/latest/images
+docker.io/emby/* # 禁止：Emby Server 为专有软件;条款:you may not ... copy, modify, distribute, sell, or lease any part of the Software | https://emby.media/terms.html
+docker.io/enable/nessus # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/enable/nessus/
+docker.io/ffdfgdfg/npc # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/npc/
+docker.io/ffdfgdfg/nps # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/nps/
+docker.io/fffaraz/fakessh # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/fffaraz/fakessh/
+docker.io/flowiseai/flowise # 禁止：镜像整库构建,含 enterprise 目录;其商业许可:it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell | https://github.com/FlowiseAI/Flowise/blob/HEAD/packages/server/src/enterprise/LICENSE.md
+docker.io/frooodle/s-pdf # 禁止：默认构建含 app/proprietary;其许可禁止 Copy, merge, distribute, sublicense, or sell the Software | https://github.com/Stirling-Tools/Stirling-PDF/blob/HEAD/app/proprietary/LICENSE
+docker.io/funcman/115pc # 禁止：镜像安装 115 官方专有客户端;115 协议:仅可为非商业目的使用,未经书面许可任何人不得分发、复制 | https://115.com/agreement.html
+docker.io/hectorqin/reader # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/hectorqin/reader/
+docker.io/keking/kkfileview # 禁止：源码内打包 simsun/simhei/simkai 字体 (ofd/css/fonts), 微软字体 FAQ 写明 you may not redistribute the Windows fonts | https://github.com/kekingcn/kkFileView/tree/master/server/src/main/resources/static/ofd/css/fonts
+docker.io/library/arangodb # 禁止：3.12 官方二进制适用社区许可: 禁止 sell, license, sublicense, distribute ... the Community Software on a standalone basis | https://arango.ai/wp-content/uploads/2025/11/ADB-Community-License_31OCT2023.pdf
+docker.io/library/ibmjava # 禁止：IBM SDK 适用 ILAN: Licensee does not use, copy, modify, or distribute the Program except as expressly permitted, 且不得 sublicense | http://www14.software.ibm.com/cgi-bin/weblap/lap.pl?li_formnum=L-SMKR-AVSEUH
+docker.io/library/lightstreamer # 禁止：包内许可协议 2.4: 仅可为备份复制, Licensee shall not make any other copies; 1.5 不可转让或再许可 | https://lightstreamer.com/distros/ls-server/7.4.9/Lightstreamer-7.4.9.tar.gz
+docker.io/library/php-zendserver # 禁止：镜像含完整专有 Zend Server；EULA 仅许可分发的前提是 does not distribute the entire Zend Server Software program | https://www.zend.com/system/files?file=2025-05/zend-eula.pdf
+docker.io/library/rocket.chat # 禁止：官方镜像的发行包含 ee/packages 代码（如 presence）；EE 许可写明 forbidden to copy, merge, publish, distribute | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
+docker.io/library/websphere-liberty # 禁止：内含专有 WebSphere Liberty（IBM ILAN，见包内 lafiles/LA_en）：仅限被许可人及其员工承包商使用，may not sublicense, assign, or transfer the license | https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.6/wlp-kernel-26.0.0.6.zip
+docker.io/linkease/desktop-ubuntu-standard-amd64 # 禁止：构建历史执行 install_chrome.sh 预装 Google Chrome；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
+docker.io/localstack/localstack # 禁止：现行统一镜像为需 auth token 的专有版；条款禁止未经书面许可 make copies, store, or archive, any portion of the LocalStack Assets | https://www.localstack.cloud/legal/tos
+docker.io/mauricenino/dashdot # 禁止：镜像内置 Ookla speedtest CLI；Ookla EULA 禁止 distribute, publish, transfer, or otherwise make available the Software to any third party | https://www.speedtest.net/about/eula
+docker.io/meetwq/meme-generator-rs # 禁止：镜像 COPY 了专有字体：consola.ttf 标注 Microsoft Corporation All rights reserved，另含方正、汉仪、Hiragino 字体 | https://github.com/MemeCrafters/meme-generator-rs/tree/HEAD/resources/fonts
+docker.io/messense/cargo-zigbuild # 禁止：镜像内置 MacOSX11.3.sdk；Apple 协议禁止 redistribute or sublicense the Apple Software | https://github.com/rust-cross/cargo-zigbuild/blob/HEAD/Dockerfile
+docker.io/mineru/sglang # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mineru/sglang/
+docker.io/mlikiowa/napcat-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mlikiowa/napcat-docker/
+docker.io/motricseven7/snowluma # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/motricseven7/snowluma/
+docker.io/mtphotos/mt-photos # 禁止：专有软件；用户协议：不得对本软件进行任何形式的复制、出租、出售、分发、再许可 | https://mtmt.tech/docs/guide/user_agreement/
+docker.io/myscale/myscaledb # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/myscale/myscaledb/
+docker.io/ncbi/pgap # 禁止：镜像内置 GeneMarkS+；许可规定 Users may not Sublicense or otherwise transfer the Product | https://github.com/ncbi/pgap/blob/HEAD/GeneMarkS_Software_License.txt
+docker.io/netbox-community/netbox # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/netbox-community/netbox/
+docker.io/nicholas-fedor/watchtower # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/nicholas-fedor/watchtower/
+docker.io/openvpn/openvpn # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/openvpn/openvpn/
+docker.io/plexinc/pms-docker # 禁止：Plex Media Server 为专有软件: there is no right to distribute further the PMS Software to the public | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+docker.io/qemux/qemu-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/qemux/qemu-docker/
+docker.io/rustdesk/rustdesk-server-pro # 禁止：专有软件，条款写明 You are not allowed to rent, lease, lend, sell, redistribute, or sublicense the Software | https://rustdesk.com/terms
+docker.io/savatar101/omniparse # 禁止：镜像装有 google-chrome-stable；Google 条款写明 You may not copy, modify, distribute, sell, or lease 其软件 | https://github.com/adithya-s-k/omniparse/blob/HEAD/Dockerfile
+docker.io/signoz/signoz # 禁止：Makefile 指定 signoz/signoz 为企业版构建; ee 许可原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/SigNoz/signoz/blob/HEAD/ee/LICENSE
+docker.io/solace/solace-pubsub-standard # 禁止：专有软件; 原文 Licensee will not: assign, sublicense, sell, rent, lease or distribute the Software | https://solace.com/wp-content/uploads/2025/08/Solace-Non-Production-Software-License-v1.0-21Aug2025.pdf
+docker.io/stanfordvl/behavior # 禁止：镜像构建时安装 NVIDIA Isaac Sim; 许可原文 You may not: Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
+docker.io/stirlingtools/stirling-pdf # 禁止：默认以 proprietary 风味构建; 原文 you may not Copy, merge, distribute, sublicense, or sell the Software | https://github.com/Stirling-Tools/Stirling-PDF/blob/HEAD/app/proprietary/LICENSE
+docker.io/tabbyml/tabby # 禁止：默认 feature 含 ee (tabby-webserver); 原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/TabbyML/tabby/blob/HEAD/ee/LICENSE
+docker.io/tinymediamanager/tinymediamanager # 禁止：专有软件; EULA 原文 not to lease, rent, loan, redistribute, sublease, sublicense the Software | https://www.tinymediamanager.org/eula/
+docker.io/unityci/editor # 禁止：镜像内是专有的 Unity Editor；条款授权 non-sublicensable 且仅限 Authorized Users，You may not make available all or any part of the Unity Editor to End Users | https://unity.com/legal/editor-terms-of-service/software
+docker.io/vdsm/virtual-dsm # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/vdsm/virtual-dsm/
+docker.io/yyhuni/lunafox-agent # 禁止：闭源 Agent；声明不授予 public/third-party redistribution, external registry forwarding | https://github.com/yyhuni/lunafox/blob/HEAD/NOTICE-CLOSED-ARTIFACTS.md
+docker.stirlingpdf.com/stirlingtools/stirling-pdf # 禁止：默认构建含专有许可代码 | https://github.com/Stirling-Tools/Stirling-PDF/blob/main/app/proprietary/LICENSE
+ghcr.io/666ghj/bettafish # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/666ghj/packages/container/package/bettafish
+ghcr.io/ai-dock/comfyui # 禁止：分发镜像需作者明确授权 | https://github.com/ai-dock/comfyui/blob/main/LICENSE.md
+ghcr.io/berriai/litellm # 禁止：镜像含企业版代码 | https://github.com/BerriAI/litellm/blob/main/litellm/enterprise/LICENSE.md
+ghcr.io/binary-husky/gpt_academic_with_latex # 禁止：内置微软 Windows 字体和方正字体 | https://ghcr.io/binary-husky/gpt_academic_with_latex:master ; https://learn.microsoft.com/en-us/typography/fonts/font-faq
+ghcr.io/deepflowio/rust-build # 禁止：内含 Android NDK，SDK 许可禁止再分发 | https://developer.android.com/ndk/downloads ; https://ghcr.io/v2/deepflowio/rust-build/manifests/latest (config history)
+ghcr.io/devmachine-fr/cert-manager-alidns-webhook # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/devmachine-fr/packages/container/package/cert-manager-alidns-webhook
+ghcr.io/labring/calico # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/labring/packages/container/package/calico
+ghcr.io/lunatechlab/moontv # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/lunatechlab/packages/container/package/moontv
+ghcr.io/mendableai/firecrawl # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/mendableai/packages/container/package/firecrawl
+ghcr.io/openhands/agent-canvas # 禁止：内置 Anthropic 专有二进制 | https://ghcr.io/v2/openhands/agent-canvas/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/phioranex/openclaw-docker # 禁止：内置 Anthropic claude 二进制和 Chrome | https://ghcr.io/v2/phioranex/openclaw-docker/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/scaleapi/drugdiscoverybench # 禁止：内置专有的 Claude Code | https://ghcr.io/v2/scaleapi/drugdiscoverybench/manifests/1.0.2-lightweight ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+ghcr.io/toeverything/affine-graphql # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/toeverything/packages/container/package/affine-graphql
+us-central1-docker.pkg.dev/keephq/keep/keep-api # 禁止：含 ee/ 代码，EE 许可禁止分发 | https://github.com/keephq/keep/blob/HEAD/ee/LICENSE
