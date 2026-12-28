@@ -67,7 +67,6 @@ docker.m.daocloud.io/library/busybox
 | k8s.gcr.io         | k8s-gcr.m.daocloud.io | k8s.gcr.io 已被迁移到 registry.k8s.io          |
 | registry.k8s.io    | k8s.m.daocloud.io     |                                                |
 | mcr.microsoft.com  | mcr.m.daocloud.io     |                                                |
-| nvcr.io            | nvcr.m.daocloud.io    |                                                |
 | quay.io            | quay.m.daocloud.io    |                                                |
 | registry.ollama.ai | ollama.m.daocloud.io  | 实验内测中，[使用方法](#加速-ollama--deepseek) |
 
