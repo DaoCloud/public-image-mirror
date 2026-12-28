@@ -10,7 +10,8 @@ function check_allows() {
     if [[ "${image}" == *":" ]]; then
         return 1
     fi
-    while read line; do
+    # Each line is an entry, optionally followed by a "# ..." comment.
+    while read -r line _; do
         if [[ "${line}" == *"**" ]]; then
             if [[ "${image}" == "${line%\*\*}"* ]]; then
                 return 0
