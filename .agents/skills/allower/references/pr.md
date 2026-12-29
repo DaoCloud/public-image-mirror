@@ -17,7 +17,7 @@ cd public-image-mirror
 先查看是否有禁止记录。如果该镜像或覆盖它的通配符在结果中，除非能证明记录的原因不适用于该镜像，否则不要提交：
 
 ```bash
-grep -F "<registry>/<namespace>/" blocks.txt
+grep -F -e "<镜像地址>" -e "<registry>/<namespace>/*" -e "<registry>/*" blocks.txt
 ```
 
 条目行尾需注明许可证和链接，格式见[许可证要求](license.md#在-allowstxt-中注明)：
