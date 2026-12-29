@@ -5531,6 +5531,8 @@ ghcr.io/project-zot/zot-minimal-linux-amd64 # Apache-2.0（未逐层核对） | 
 ghcr.io/project-zot/zot-minimal-linux-arm64 # Apache-2.0（未逐层核对） | https://github.com/project-zot/zot/blob/HEAD/LICENSE
 ghcr.io/projectcontour/** # Apache-2.0 | https://github.com/orgs/projectcontour/packages
 ghcr.io/prometheus-community/charts/* # Apache-2.0 | https://github.com/prometheus-community/helm-charts/blob/HEAD/LICENSE
+ghcr.io/prometheus-operator/prometheus-config-reloader # Apache-2.0 | https://github.com/prometheus-operator/prometheus-operator/blob/HEAD/LICENSE
+ghcr.io/prometheus-operator/prometheus-operator # Apache-2.0 | https://github.com/prometheus-operator/prometheus-operator/blob/HEAD/LICENSE
 ghcr.io/pterodactyl/games # MIT（未逐层核对） | https://github.com/pterodactyl/yolks/blob/HEAD/LICENSE.md
 ghcr.io/pterodactyl/installers # MIT（未逐层核对） | https://github.com/pterodactyl/yolks/blob/HEAD/LICENSE.md
 ghcr.io/pterodactyl/panel # MIT（未逐层核对） | https://github.com/pterodactyl/panel/blob/HEAD/LICENSE.md
@@ -6560,6 +6562,7 @@ quay.io/buildah/* # Apache-2.0 | https://raw.githubusercontent.com/containers/bu
 quay.io/calico/* # Apache-2.0（有条件：仅限 Linux 平台；未逐层核对） | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
 quay.io/ceph/ceph # LGPL-2.1 / GPL | https://github.com/ceph/ceph/blob/HEAD/container/Containerfile
 quay.io/ceph/cosi # Apache-2.0 | https://github.com/ceph/ceph-cosi/blob/HEAD/Dockerfile
+quay.io/cephcsi/ceph-csi-operator # Apache-2.0 | https://github.com/ceph/ceph-csi-operator/blob/HEAD/LICENSE
 quay.io/cephcsi/cephcsi # Apache-2.0 | https://github.com/ceph/ceph-csi/blob/HEAD/deploy/cephcsi/image/Dockerfile
 quay.io/cilium/* # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
 quay.io/coreos/airlock # Apache-2.0（未逐层核对） | https://github.com/coreos/airlock/blob/HEAD/LICENSE
@@ -6684,7 +6687,9 @@ quay.io/soketi/soketi # AGPL-3.0 | https://github.com/soketi/soketi/blob/HEAD/LI
 quay.io/spotahome/* # Apache-2.0 | https://github.com/spotahome/redis-operator/blob/HEAD/LICENSE
 quay.io/strimzi/* # Apache-2.0 | https://raw.githubusercontent.com/strimzi/strimzi-kafka-operator/main/LICENSE
 quay.io/submariner/* # Apache-2.0 | https://raw.githubusercontent.com/submariner-io/submariner/master/LICENSE
+quay.io/thanos/thanos # Apache-2.0 | https://github.com/thanos-io/thanos/blob/HEAD/LICENSE
 quay.io/tigera/operator # Apache-2.0 | https://github.com/tigera/operator/blob/HEAD/LICENSE
+quay.io/vaultwarden/server # AGPL-3.0-only / GPL-3.0-only | https://github.com/dani-garcia/vaultwarden/blob/HEAD/LICENSE.txt
 registry.developers.crunchydata.com/crunchydata/pgo-deployer # Apache-2.0 | https://raw.githubusercontent.com/CrunchyData/postgres-operator/v4.7.10/LICENSE.md
 registry.gitlab.com/gitlab-org/build/cng/certificates # MIT（未逐层核对） | https://gitlab.com/gitlab-org/build/CNG/-/blob/HEAD/LICENSE
 registry.gitlab.com/gitlab-org/build/cng/cfssl-self-sign # MIT（未逐层核对） | https://gitlab.com/gitlab-org/build/CNG/-/blob/HEAD/LICENSE
