@@ -35,7 +35,7 @@ gh search code "<image name>" --repo <owner>/<repo> -L 10
 # 识别结果仅供参考，仍需打开链接阅读原文
 gh api repos/<owner>/<repo>/license --jq '.license.spdx_id + " " + .html_url'
 # 该镜像或覆盖它的通配符是否已有禁止记录
-grep -F "<registry>/<namespace>/" blocks.txt
+grep -F -e "<镜像地址>" -e "<registry>/<namespace>/*" -e "<registry>/*" blocks.txt
 ```
 
 ## 审批流程
