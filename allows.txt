@@ -2613,6 +2613,7 @@ docker.io/ihmily/douyin-live-recorder # MIT | https://raw.githubusercontent.com/
 docker.io/ihmily/streamcap # Apache-2.0 | https://raw.githubusercontent.com/ihmily/StreamCap/HEAD/LICENSE
 docker.io/imaegoo/twikoo # MIT | https://raw.githubusercontent.com/twikoojs/twikoo/HEAD/LICENSE
 docker.io/infiniflow/* # Apache-2.0 / LicenseRef-Microsoft-ODBC（有条件：旧版 ragflow 标签内置 Microsoft ODBC Driver(msodbcsql17/18, ACCEPT_EULA=Y)和 Chrome for Testing,只能作为应用的一部分原样分发） | https://raw.githubusercontent.com/infiniflow/ragflow/v0.20.0/Dockerfile
+docker.io/infisical/cli # MIT（有条件：仅限 Linux 标签；windows 标签含微软 Windows 基础层，不可再分发） | https://github.com/Infisical/cli/blob/HEAD/LICENSE
 docker.io/innei/mx-server # MIT | https://raw.githubusercontent.com/mx-space/core/HEAD/LICENSE
 docker.io/instrumentisto/coturn # BSD-3-Clause / BlueOak-1.0.0 | https://raw.githubusercontent.com/coturn/coturn/HEAD/LICENSE
 docker.io/intel/intel-deviceplugin-operator # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/intel/intel-deviceplugin-operator/
@@ -4683,6 +4684,11 @@ docker.io/yuzutech/kroki # MIT | https://github.com/yuzutech/kroki/blob/HEAD/LIC
 docker.io/yuzutech/kroki-bpmn # MIT | https://github.com/yuzutech/kroki/blob/HEAD/LICENSE
 docker.io/yuzutech/kroki-excalidraw # MIT | https://github.com/yuzutech/kroki/blob/HEAD/LICENSE
 docker.io/yuzutech/kroki-mermaid # MIT | https://github.com/yuzutech/kroki/blob/HEAD/LICENSE
+docker.io/yyhuni/xingrin-agent # MIT（未逐层核对） | https://github.com/yyhuni/xingrin/blob/HEAD/LICENSE
+docker.io/yyhuni/xingrin-frontend # MIT（未逐层核对） | https://github.com/yyhuni/xingrin/blob/HEAD/LICENSE
+docker.io/yyhuni/xingrin-nginx # MIT（未逐层核对） | https://github.com/yyhuni/xingrin/blob/HEAD/LICENSE
+docker.io/yyhuni/xingrin-postgres # MIT（未逐层核对） | https://github.com/yyhuni/xingrin/blob/HEAD/LICENSE
+docker.io/yyhuni/xingrin-server # MIT（未逐层核对） | https://github.com/yyhuni/xingrin/blob/HEAD/LICENSE
 docker.io/zabbix/zabbix-agent # AGPL-3.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/zabbix/zabbix-docker/blob/HEAD/LICENSE
 docker.io/zabbix/zabbix-agent2 # AGPL-3.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/zabbix/zabbix-docker/blob/HEAD/LICENSE
 docker.io/zabbix/zabbix-appliance # AGPL-3.0（未逐层核对） | https://github.com/zabbix/zabbix-docker/blob/HEAD/LICENSE
@@ -5490,6 +5496,7 @@ ghcr.io/open-webui/open-terminal # MIT（有条件：仅限 -slim、-alpine 标�
 ghcr.io/open-webui/open-webui # LicenseRef-Open-WebUI（有条件：不得移除品牌标识；CUDA 标签含 NVIDIA 组件，须满足其附带条件；未逐层核对） | https://github.com/open-webui/open-webui/blob/HEAD/LICENSE
 ghcr.io/open-webui/pipelines # MIT（有条件：不含 -cuda 标签；未逐层核对） | https://github.com/open-webui/pipelines/blob/HEAD/LICENSE
 ghcr.io/openai/** # Apache-2.0 / MIT | https://github.com/orgs/openai/packages
+ghcr.io/openchamber/openchamber # MIT（未逐层核对） | https://github.com/openchamber/openchamber/blob/HEAD/LICENSE
 ghcr.io/opencidn/** # Apache-2.0 / MIT | https://github.com/orgs/opencidn/packages
 ghcr.io/openclaw/openclaw # MIT（有条件：不含 -browser 标签；docker.io 同名镜像已按此放行；未逐层核对） | https://github.com/openclaw/openclaw/blob/HEAD/LICENSE
 ghcr.io/openfaas/classic-watchdog # MIT | https://github.com/openfaas/classic-watchdog/blob/master/LICENSE
