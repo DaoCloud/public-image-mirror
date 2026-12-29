@@ -14,9 +14,17 @@ cd public-image-mirror
 
 ## 编辑 allows.txt
 
+先查看是否有禁止记录。如果该镜像或覆盖它的通配符在结果中，除非能证明记录的原因不适用于该镜像，否则不要提交：
+
+```bash
+grep -F "<registry>/<namespace>/" blocks.txt
+```
+
+条目行尾需注明许可证和链接，格式见[许可证要求](license.md#在-allowstxt-中注明)：
+
 ```bash
 git checkout -b allows/<分支名>
-echo "<镜像地址> # <许可名称> | <许可链接>" >> allows.txt
+echo "<镜像地址> # <许可证> | <许可证链接>" >> allows.txt
 ./hack/fmt-image-match.sh allows.txt
 ```
 
@@ -49,7 +57,10 @@ gh pr create \
 2. GitHub star > 10
 3. 镜像与源码有实际关联（文档/官方推荐）
 4. 无违规内容（禁止盗版/魔法/科学上网）
+5. 镜像内软件的许可证允许再分发，见[许可证要求](license.md)
 
 ### ⚠️ Docker Hub 免除源码关联
 
 Docker Hub Verified Publisher / Sponsored OSS / Official Image
+
+仅免除源码关联，许可证要求不免除。
