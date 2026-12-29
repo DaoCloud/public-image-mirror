@@ -265,6 +265,7 @@ ghcr.io/deepflowio/rust-build # 禁止：内含 Android NDK，SDK 许可禁止�
 ghcr.io/devmachine-fr/cert-manager-alidns-webhook # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/devmachine-fr/packages/container/package/cert-manager-alidns-webhook
 ghcr.io/fish2018/pansou-web # 无法判断：前端仓库没有许可证 | https://github.com/fish2018/pansou-web ; https://ghcr.io/v2/fish2018/pansou-web/manifests/latest
 ghcr.io/freecodecamp/devdocs # 打包了非开源许可的文档（如 Tailwind CSS） | https://github.com/tailwindlabs/tailwindcss.com#license ; https://github.com/freeCodeCamp/devdocs/blob/HEAD/Dockerfile ; https://devdocs.io/docs/docs.json
+ghcr.io/germondai/trawl # 内置 GeoLite2 数据库，EULA 要求署名并按期删除旧版本，镜像站长期保留旧标签无法满足 | https://www.maxmind.com/en/geolite2/eula ; https://github.com/daijro/geoip-all-in-one#licenses ; https://github.com/germondai/trawl/blob/HEAD/apps/api/Dockerfile
 ghcr.io/getpaseo/* # 内置 Anthropic claude-agent-sdk（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
 ghcr.io/getsentry/* # unity-docker 含 Unity Editor 和 Android SDK（其中核实过的仓库仍在 allows.txt） | https://unity.com/legal/editor-terms-of-service/software
 ghcr.io/gnzsnz/ib-gateway # 内含 IB Gateway；依据 IB 客户协议（安装时的 EULA 未取到） | https://www.lynxbroker.com/media/doc/ib_clientagreement.pdf
@@ -280,6 +281,7 @@ ghcr.io/kagent-dev/kmcp/** # 子通配的包列表无法枚举，可按具体仓
 ghcr.io/koodo-reader/koodo-reader # 无法判断：含无许可头、无源码的压缩代码 | https://github.com/koodo-reader/koodo-reader/blob/HEAD/LICENSE ; https://github.com/koodo-reader/koodo-reader/blob/HEAD/.gitignore ; https://github.com/koodo-reader/koodo-reader/tree/HEAD/src/assets/lib
 ghcr.io/ksmartdata/** # 含专有的 MongoDB Agent（其中核实过的仓库仍在 allows.txt） | https://github.com/mongodb/mongodb-kubernetes-operator/blob/master/scripts/dev/templates/agent/LICENSE
 ghcr.io/labring/calico # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/labring/packages/container/package/calico
+ghcr.io/labring/fastgpt # 内置 GeoLite2 数据库，EULA 要求署名并按期删除旧版本，镜像站长期保留旧标签无法满足 | https://github.com/labring/FastGPT/blob/HEAD/projects/app/Dockerfile ; https://github.com/labring/FastGPT/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/lemker/unifi-os-server # 内含 Ubiquiti 专有软件 | https://www.ui.com/eula/
 ghcr.io/lunatechlab/moontv # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/lunatechlab/packages/container/package/moontv
 ghcr.io/macbre/nginx-http3 # 无法判断：打包仓库没有许可证 | https://github.com/macbre/docker-nginx-http3 ; https://github.com/macbre/docker-nginx-http3/blob/HEAD/Dockerfile
@@ -307,6 +309,7 @@ ghcr.io/siemens/** # developer-portal-partners 限定用途（其中核实过的
 ghcr.io/spidernet-io/** # rdma-tools 含 NVIDIA HPC-X，仅限内部分发（其中核实过的仓库仍在 allows.txt） | https://developer.nvidia.com/networking/hpc-x/eula
 ghcr.io/timeplus-io/** # 构建镜像内含 Apple macOS SDK（其中核实过的仓库仍在 allows.txt） | https://www.apple.com/legal/sla/docs/xcode.pdf
 ghcr.io/toeverything/affine-graphql # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/toeverything/packages/container/package/affine-graphql
+ghcr.io/umami-software/umami # 内置 GeoLite2 数据库，EULA 要求署名并按期删除旧版本，镜像站长期保留旧标签无法满足 | https://www.maxmind.com/en/geolite2/eula
 lscr.io/linuxserver/** # 内含 plex、emby、unifi、chrome、vscode 等禁止再分发的专有软件（其中核实过的仓库仍在 allows.txt） | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
 mcr.microsoft.com/aks/** # 禁止：含 Windows GPU 驱动等 Windows 及 GPU 专有内容 | https://mcr.microsoft.com/v2/aks/aks-windows-gpu-device-plugin/tags/list
 mcr.microsoft.com/dotnet/framework/aspnet # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/aspnet/tags/list

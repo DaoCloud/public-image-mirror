@@ -3671,7 +3671,6 @@ ghcr.io/fluxcd/** # Apache-2.0 | https://github.com/orgs/fluxcd/packages?visibil
 ghcr.io/fullstorydev/grpcui # MIT | https://github.com/fullstorydev/grpcui/blob/HEAD/LICENSE
 ghcr.io/garethgeorge/backrest # GPL-3.0 | https://github.com/garethgeorge/backrest/blob/HEAD/LICENSE
 ghcr.io/gcwing/bitfun-relay-server # MIT | https://github.com/GCWing/BitFun/blob/HEAD/LICENSE
-ghcr.io/germondai/trawl # AGPL-3.0（有条件：内置 GeoLite2 数据库，须满足其分发条件） | https://github.com/germondai/trawl/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/gethomepage/homepage # GPL-3.0 | https://github.com/gethomepage/homepage/blob/HEAD/LICENSE
 ghcr.io/getpaseo/hub # Apache-2.0 | https://github.com/getpaseo/hub/blob/HEAD/LICENSE
 ghcr.io/getpaseo/paseo-relay # Apache-2.0 | https://github.com/getpaseo/paseo-relay/blob/HEAD/LICENSE
@@ -3919,7 +3918,6 @@ ghcr.io/kube-vip/** # Apache-2.0 | https://github.com/orgs/kube-vip/packages
 ghcr.io/kubean-io/** # Apache-2.0 | https://github.com/orgs/kubean-io/packages
 ghcr.io/kubeflow/** # 组织级放行，未逐一核实：CUDA/Gaudi notebook 的厂商 SDK 条款未核 | https://github.com/orgs/kubeflow/packages?page=4
 ghcr.io/kyverno/** # Apache-2.0 | https://github.com/orgs/kyverno/packages
-ghcr.io/labring/fastgpt # LicenseRef-FastGPT-Open-Source（有条件：内置 GeoLite2 数据库，EULA 限制向第三方披露；FastGPT 附加条件禁止多租户 SaaS） | https://github.com/labring/FastGPT/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/labring/fastgpt-sandbox # FastGPT License（基于 Apache-2.0，附加条件不限制再分发） | https://github.com/labring/FastGPT/blob/v4.14.0/LICENSE
 ghcr.io/labring/lvscare # LicenseRef-Sealos-Sustainable-Use-1.0（有条件：仅限免费的非商业分发，并须附许可条款） | https://github.com/labring/sealos/blob/HEAD/LICENSE.md
 ghcr.io/libredb/libredb-studio # MIT / EPL-2.0 | https://github.com/libredb/libredb-studio/blob/HEAD/LICENSE
@@ -4033,7 +4031,6 @@ ghcr.io/telepresenceio/* # Apache-2.0 | https://github.com/orgs/telepresenceio/p
 ghcr.io/thomiceli/opengist # AGPL-3.0 | https://github.com/thomiceli/opengist/blob/HEAD/LICENSE
 ghcr.io/timeplus-io/proton # Apache-2.0 | https://github.com/timeplus-io/proton/blob/develop/LICENSE
 ghcr.io/tiryoh/ros2-desktop-vnc # Apache-2.0 | https://github.com/Tiryoh/docker-ros2-desktop-vnc/blob/HEAD/jazzy/Dockerfile
-ghcr.io/umami-software/umami # MIT（有条件：内置 GeoLite2 数据库，须署名并按期删除旧版本） | https://github.com/umami-software/umami/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/unifabric-io/** # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/unifabric-io/packages
 ghcr.io/universaloj/uoj-db # MIT（按 GitHub 使用记录缩小） | https://github.com/orgs/universaloj/packages
 ghcr.io/universaloj/uoj-judger # MIT（按 GitHub 使用记录缩小） | https://github.com/orgs/universaloj/packages
