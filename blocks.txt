@@ -583,7 +583,7 @@ ghcr.io/toeverything/affine-graphql # 失效：匿名拉取被拒，不存在或
 ghcr.io/vllm-project/** # 部分仓库不合规或未核实：其余含厂商 SDK 的镜像未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/vllm-project/packages
 ghcr.io/vllm-project/semantic-router/* # 附条件通配：部分镜像含 CUDA 或 ROCm 库，须按对应厂商条款分发 | https://github.com/vllm-project/semantic-router/blob/HEAD/LICENSE
 ghcr.io/vllm-project/vllm-ascend # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-k8s.gcr.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件 | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+k8s.gcr.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
 lscr.io/linuxserver/** # 内含 plex、emby、unifi、chrome、vscode 等禁止再分发的专有软件（其中核实过的仓库仍在 allows.txt） | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
 mcr.microsoft.com/aks/** # 禁止：含 Windows GPU 驱动等 Windows 及 GPU 专有内容 | https://mcr.microsoft.com/v2/aks/aks-windows-gpu-device-plugin/tags/list
 mcr.microsoft.com/azure-powershell # 未确认：仓库根 LICENSE.txt 为微软软件许可条款 与镜像内模块许可关系未核实 | https://raw.githubusercontent.com/Azure/azure-powershell/HEAD/LICENSE.txt
@@ -700,7 +700,7 @@ quay.io/redhat-developer/* # 部分仓库不合规或未核实：部分镜像基
 quay.io/tigera/* # calico-enterprise 为商业软件，禁止分发（其中核实过的仓库仍在 allows.txt） | https://www.tigera.io/legal/subscription-agreement/
 registry.gitlab.com/gitlab-org/** # 含 EE 镜像，EE 许可禁止分发（其中核实过的仓库仍在 allows.txt） | https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/LICENSE
 registry.jujucharms.com/** # 无法判断：需认证无法枚举，任意发布者可发布 | https://registry.jujucharms.com/v2/_catalog
-registry.k8s.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件 | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+registry.k8s.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
 registry.librechat.ai/** # 会跳转到 ghcr.io 并可拉取任意仓库（其中核实过的仓库仍在 allows.txt） | https://registry.librechat.ai/v2/_catalog
 registry.rocket.chat/** # 含企业版代码，EE 许可禁止分发 | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
 registry.supertokens.io/** # 镜像含 ee/ 代码，EE 许可禁止分发 | https://github.com/supertokens/supertokens-core/blob/master/ee/LICENSE.md
