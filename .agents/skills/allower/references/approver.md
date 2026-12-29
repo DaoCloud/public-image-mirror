@@ -6,6 +6,7 @@
 
 - **必须验证**：不能仅依赖申请人声明
 - **不要主动帮申请人"找"证明材料**：没提供 → 要求补充
+- **必须核查许可证**：按[许可证要求](license.md)阅读许可证原文，Badge 不免除
 - **以 GitHub star 为准**：Docker Hub star 仅辅助参考
 - **通过的 Issue 不要关闭**：由 PR 合并后自动关闭
 
@@ -26,6 +27,15 @@ check_dockerhub_badge() {
 
 ```bash
 gh search code "<image name>" --repo <owner>/<repo> -L 10
+```
+
+### 许可证验证
+
+```bash
+# 识别结果仅供参考，仍需打开链接阅读原文
+gh api repos/<owner>/<repo>/license --jq '.license.spdx_id + " " + .html_url'
+# 该镜像或覆盖它的通配符是否已有禁止记录
+grep -F "<registry>/<namespace>/" blocks.txt
 ```
 
 ## 审批流程
@@ -50,7 +60,8 @@ check_dockerhub_badge "<namespace>/<repo>"
 | --- | --- |
 | 符合标准 | ✅ 通过 → 提交 PR |
 | 已在白名单 | ⚠️ 回复已存在 |
-| 信息缺失 | ⚠️ 要求补充 |
+| 信息缺失（含未提供许可证，且源码仓库中也找不到） | ⚠️ 要求补充 |
+| 许可证不允许再分发，或 `blocks.txt` 中的禁止原因适用于该镜像 | ❌ 驳回 |
 | 不符合标准 | ❌ 驳回 |
 
 ## PR 正文模板
@@ -69,7 +80,7 @@ Fixed #<issue_number>
 ## 审批结果：通过
 
 **镜像**: *docker.io/<namespace>/<repo>*
-**验证通过**: ✅ 开源项目, ✅ GitHub star > 10, ✅ 镜像与源码有关联
+**验证通过**: ✅ 开源项目, ✅ GitHub star > 10, ✅ 镜像与源码有关联, ✅ 许可证允许再分发（[<许可证>](<许可证链接>)）
 已提交 PR: <PR链接>
 ```
 
@@ -79,7 +90,7 @@ Fixed #<issue_number>
 ## 审批结果：通过
 
 **镜像**: *docker.io/<namespace>/<repo>*
-**验证通过**: ✅ Docker Hub <badge类型>, ✅ GitHub star > 10
+**验证通过**: ✅ Docker Hub <badge类型>, ✅ GitHub star > 10, ✅ 许可证允许再分发（[<许可证>](<许可证链接>)）
 已提交 PR: <PR链接>
 ```
 
@@ -98,8 +109,8 @@ Fixed #<issue_number>
 ```markdown
 ## 审批结果：需补充信息
 
-**缺少**: ❌ 项目源码地址 / ❌ 镜像关联证明
-**请补充**: 提供源码地址及文档链接，再新开 Issue
+**缺少**: ❌ 项目源码地址 / ❌ 镜像关联证明 / ❌ 许可证
+**请补充**: 提供源码地址、文档链接及许可证链接，再新开 Issue
 /close
 ```
 
@@ -111,3 +122,5 @@ Fixed #<issue_number>
 **驳回原因**: ❌ <具体原因>
 /close
 ```
+
+许可证原因写明条款和链接，例如：`❌ 许可证不允许再分发：<条款摘要>（<许可证链接>）`
