@@ -9,6 +9,7 @@ cr.agentgateway.dev/** # Apache-2.0 | https://github.com/orgs/agentgateway/packa
 cr.kgateway.dev/kgateway-dev/* # Apache-2.0 | https://github.com/kgateway-dev/kgateway
 cr.l5d.io/** # Apache-2.0 | https://github.com/orgs/linkerd/packages?visibility=public
 cr.weaviate.io/semitechnologies/contextionary # BSD-3-Clause（未逐层核对） | https://github.com/weaviate/contextionary/blob/HEAD/LICENSE
+cr.weaviate.io/semitechnologies/weaviate # BSD-3-Clause（有条件：仅限 1.40 之前的标签；1.40 起含企业许可目录；未逐层核对） | https://github.com/weaviate/weaviate/blob/v1.39.0/LICENSE
 dhi.io/access-log-exporter # Apache-2.0 | https://github.com/docker-hardened-images/catalog/blob/main/image/access-log-exporter/debian-13/1.yaml
 dhi.io/actions-runner # MIT | https://github.com/docker-hardened-images/catalog/blob/main/image/actions-runner/debian-13/2.yaml
 dhi.io/activemq-artemis # Apache-2.0 | https://github.com/docker-hardened-images/catalog/blob/main/image/activemq-artemis/debian-13/2.57.yaml
@@ -987,40 +988,148 @@ docker.io/amazon/aws-xray-daemon # Apache-2.0（未逐层核对） | https://git
 docker.io/amazon/cloudwatch-agent # MIT（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/amazon/cloudwatch-agent
 docker.io/amazon/opendistro-for-elasticsearch # Apache-2.0（未逐层核对） | https://github.com/opendistro-for-elasticsearch/opendistro-build/blob/HEAD/LICENSE
 docker.io/amazon/opendistro-for-elasticsearch-kibana # Apache-2.0（未逐层核对） | https://github.com/opendistro-for-elasticsearch/opendistro-build/blob/HEAD/LICENSE
+docker.io/amd64/adminer # Apache-2.0 / GPL-2.0-only | https://raw.githubusercontent.com/vrana/adminer/master/LICENSE
+docker.io/amd64/aerospike # AGPL-3.0（有条件：仅限 ce- 标签；未逐层核对） | https://github.com/aerospike/aerospike-server/blob/HEAD/LICENSE
+docker.io/amd64/almalinux # GPL-2.0-only | https://almalinux.org/p/the-almalinux-os-licensing-policy/
 docker.io/amd64/alpine # MIT | https://raw.githubusercontent.com/alpinelinux/docker-alpine/master/LICENSE
+docker.io/amd64/alt # GPL-2.0-only | https://raw.githubusercontent.com/alt-cloud/docker-brew-alt/master/LICENSE
+docker.io/amd64/amazoncorretto # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/amazoncorretto/license.md
+docker.io/amd64/amazonlinux # GPL-2.0-only | https://raw.githubusercontent.com/amazonlinux/container-images/master/LICENSE
+docker.io/amd64/api-firewall # MPL-2.0 | https://raw.githubusercontent.com/wallarm/api-firewall/main/LICENSE
+docker.io/amd64/arangodb # Apache-2.0（有条件：仅限 3.11 及更早；3.12 起改用社区许可；未逐层核对） | https://github.com/arangodb/arangodb/blob/v3.11.8/LICENSE
+docker.io/amd64/archlinux # GPL-3.0-only | https://gitlab.archlinux.org/archlinux/archlinux-docker/-/raw/master/LICENSE
+docker.io/amd64/azul-zulu # GPL-2.0-only WITH Classpath-exception-2.0 / BSD-3-Clause | https://raw.githubusercontent.com/AzulSystems/azul-zulu-images/master/LICENSE.txt
+docker.io/amd64/backdrop # GPL-2.0-or-later | https://raw.githubusercontent.com/backdrop/backdrop/1.x/LICENSE.txt
+docker.io/amd64/bash # GPL-3.0-or-later | https://raw.githubusercontent.com/tianon/docker-bash/master/LICENSE
+docker.io/amd64/bonita # LGPL-2.1-only / GPL-2.0-only | https://raw.githubusercontent.com/bonitasoft/bonita-distrib/master/LICENSE
 docker.io/amd64/buildpack-deps # MIT | https://raw.githubusercontent.com/docker-library/buildpack-deps/master/LICENSE
 docker.io/amd64/busybox # GPL-2.0-only | http://www.busybox.net/license.html
+docker.io/amd64/caddy # Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/caddyserver/caddy/master/LICENSE
+docker.io/amd64/cassandra # Apache-2.0 | https://raw.githubusercontent.com/apache/cassandra/trunk/LICENSE.txt
 docker.io/amd64/centos # GPL-2.0-only | https://www.centos.org/legal/licensing-policy/
+docker.io/amd64/chronograf # AGPL-3.0-only | https://raw.githubusercontent.com/influxdata/chronograf/master/LICENSE
+docker.io/amd64/cirros # GPL-2.0-only | https://raw.githubusercontent.com/docker-library/docs/master/cirros/license.md
+docker.io/amd64/clearlinux # 未确认：官方许可清单页 download.clearlinux.org/current/licenses 本次无法打开, 源仓库无 LICENSE | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
+docker.io/amd64/clickhouse # Apache-2.0 | https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/LICENSE
 docker.io/amd64/clojure # EPL-1.0 | https://raw.githubusercontent.com/clojure/clojure/master/epl-v10.html
+docker.io/amd64/composer # MIT | https://raw.githubusercontent.com/composer/composer/main/LICENSE
+docker.io/amd64/consul # MPL-2.0 | https://raw.githubusercontent.com/hashicorp/consul/v1.15.4/LICENSE
+docker.io/amd64/convertigo # AGPL-3.0-only | https://raw.githubusercontent.com/convertigo/convertigo/develop/LICENSE
+docker.io/amd64/couchdb # Apache-2.0 | https://raw.githubusercontent.com/apache/couchdb/main/LICENSE
+docker.io/amd64/crate # Apache-2.0 / LicenseRef-Crate-Enterprise（有条件：仅限 4.5 及以后 (全 Apache-2.0); 旧 4.x 标签含专有企业模块, 声明 Unauthorized copying ... strictly prohibited） | https://raw.githubusercontent.com/crate/crate/4.4.3/enterprise/LICENSE
+docker.io/amd64/dart # BSD-3-Clause | https://raw.githubusercontent.com/dart-lang/sdk/main/LICENSE
 docker.io/amd64/debian # LicenseRef-DFSG | https://www.debian.org/social_contract
 docker.io/amd64/docker # Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/moby/moby/master/LICENSE
 docker.io/amd64/drupal # GPL-2.0-or-later | https://raw.githubusercontent.com/drupal/core/HEAD/LICENSE.txt
+docker.io/amd64/eclipse-mosquitto # EPL-2.0 / BSD-3-Clause | https://raw.githubusercontent.com/eclipse-mosquitto/mosquitto/master/LICENSE.txt
 docker.io/amd64/eclipse-temurin # GPL-2.0-only WITH Classpath-exception-2.0 / Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/amd64/eggdrop # GPL-2.0-or-later | https://raw.githubusercontent.com/eggheads/eggdrop/develop/COPYING
 docker.io/amd64/elasticsearch # Elastic-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/amd64/elixir # Apache-2.0 | https://raw.githubusercontent.com/elixir-lang/elixir/main/LICENSE
+docker.io/amd64/emqx # Apache-2.0 | https://raw.githubusercontent.com/emqx/emqx/v5.8.8/LICENSE
+docker.io/amd64/erlang # Apache-2.0 | https://raw.githubusercontent.com/erlang/otp/master/LICENSE.txt
+docker.io/amd64/express-gateway # Apache-2.0 | https://raw.githubusercontent.com/ExpressGateway/express-gateway/master/LICENSE
+docker.io/amd64/fedora # LicenseRef-Fedora | https://docs.fedoraproject.org/en-US/legal/
+docker.io/amd64/flink # Apache-2.0 | https://raw.githubusercontent.com/apache/flink/master/LICENSE
+docker.io/amd64/fluentd # Apache-2.0 | https://raw.githubusercontent.com/fluent/fluentd/master/LICENSE
+docker.io/amd64/friendica # AGPL-3.0-or-later | https://raw.githubusercontent.com/friendica/friendica/stable/LICENSE
+docker.io/amd64/gazebo # Apache-2.0 | https://raw.githubusercontent.com/gazebosim/gz-sim/main/LICENSE
+docker.io/amd64/gcc # GPL-3.0-or-later | https://raw.githubusercontent.com/gcc-mirror/gcc/master/COPYING
+docker.io/amd64/geonetwork # GPL-2.0-or-later | https://raw.githubusercontent.com/geonetwork/core-geonetwork/main/LICENSE.md
+docker.io/amd64/ghost # MIT | https://raw.githubusercontent.com/TryGhost/Ghost/main/LICENSE
 docker.io/amd64/golang # BSD-3-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/amd64/golang/tags
 docker.io/amd64/gradle # Apache-2.0 | https://raw.githubusercontent.com/gradle/gradle/master/LICENSE
+docker.io/amd64/groovy # Apache-2.0 | https://raw.githubusercontent.com/apache/groovy/master/LICENSE
+docker.io/amd64/haproxy # GPL-2.0-or-later | https://raw.githubusercontent.com/haproxy/haproxy/master/LICENSE
+docker.io/amd64/haskell # MIT / BSD-3-Clause | https://raw.githubusercontent.com/haskell/docker-haskell/master/LICENSE
 docker.io/amd64/haxe # GPL-2.0-or-later / MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/HaxeFoundation/haxe/development/LICENSE
+docker.io/amd64/hello-world # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/docker-library/hello-world/master/LICENSE
+docker.io/amd64/hitch # BSD-2-Clause | https://raw.githubusercontent.com/varnish/hitch/master/LICENSE
 docker.io/amd64/httpd # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/amd64/httpd
 docker.io/amd64/hylang # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/hylang/hy/master/LICENSE
+docker.io/amd64/ibm-semeru-runtimes # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/ibm-semeru-runtimes/license.md
+docker.io/amd64/influxdb # MIT / Apache-2.0（有条件：不含 data、meta、enterprise 标签；未逐层核对） | https://github.com/influxdata/influxdb/blob/HEAD/LICENSE-MIT
+docker.io/amd64/irssi # GPL-2.0-or-later | https://raw.githubusercontent.com/irssi/irssi/master/COPYING
+docker.io/amd64/jetty # EPL-2.0 / Apache-2.0 | https://raw.githubusercontent.com/jetty/jetty.project/jetty-12.1.x/LICENSE
+docker.io/amd64/jobber # MIT | https://raw.githubusercontent.com/dshearer/jobber/master/LICENSE
+docker.io/amd64/joomla # GPL-2.0-or-later | https://raw.githubusercontent.com/joomla/joomla-cms/5.4-dev/LICENSE.txt
+docker.io/amd64/jruby # EPL-2.0 / GPL-2.0-only / LGPL-2.1-only | https://raw.githubusercontent.com/jruby/jruby/master/COPYING
+docker.io/amd64/julia # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/JuliaLang/julia/master/LICENSE.md
+docker.io/amd64/kapacitor # MIT | https://raw.githubusercontent.com/influxdata/kapacitor/master/LICENSE
+docker.io/amd64/kibana # Elastic-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/amd64/kong # Apache-2.0 | https://raw.githubusercontent.com/Kong/kong/master/LICENSE
+docker.io/amd64/liquibase # FSL-1.1-ALv2 / LicenseRef-Liquibase-Pro-EULA（有条件：仅限 5.x 标签且非竞争用途 (FSL); 4.x 标签内含 liquibase-commercial.jar, 其 Pro EULA 禁止转让和再许可） | https://raw.githubusercontent.com/liquibase/liquibase/master/LICENSE.txt
+docker.io/amd64/logstash # Elastic-2.0 / Apache-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/amd64/mageia # GPL-2.0-or-later | https://www.mageia.org/en/about/license/
 docker.io/amd64/mariadb # GPL-2.0-only | https://raw.githubusercontent.com/MariaDB/server/main/COPYING
+docker.io/amd64/matomo # GPL-3.0-or-later | https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/LEGALNOTICE
+docker.io/amd64/maven # Apache-2.0（有条件：不含 ibmjava 标签；未逐层核对） | https://github.com/carlossg/docker-maven/blob/HEAD/LICENSE
 docker.io/amd64/mediawiki # GPL-2.0-or-later | https://raw.githubusercontent.com/wikimedia/mediawiki/master/COPYING
+docker.io/amd64/memcached # BSD-3-Clause | https://github.com/memcached/memcached/blob/master/LICENSE
 docker.io/amd64/mongo # SSPL-1.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt
+docker.io/amd64/mongo-express # MIT | https://github.com/mongo-express/mongo-express/blob/master/package.json
+docker.io/amd64/monica # AGPL-3.0 | https://github.com/monicahq/monica/blob/main/LICENSE.md
+docker.io/amd64/mono # MIT / BSD-3-Clause | https://github.com/mono/mono/blob/main/LICENSE
 docker.io/amd64/mysql # GPL-2.0 | https://github.com/mysql/mysql-server/blob/trunk/LICENSE
+docker.io/amd64/nats # Apache-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/nats-io/nats-server/blob/main/LICENSE
+docker.io/amd64/nats-streaming # Apache-2.0 | https://github.com/nats-io/nats-streaming-server/blob/main/LICENSE
+docker.io/amd64/neo4j # GPL-3.0 / LicenseRef-Neo4j-Commercial（有条件：仅限 community 标签；enterprise 标签为商业软件，协议禁止 distribute 或 make available 给第三方） | https://neo4j.com/legal-terms/software-agreement/
+docker.io/amd64/neurodebian # LicenseRef-Debian-DFSG | https://github.com/docker-library/docs/blob/master/neurodebian/license.md
+docker.io/amd64/nextcloud # AGPL-3.0 | https://github.com/nextcloud/server/blob/master/COPYING-README
 docker.io/amd64/nginx # BSD-2-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/amd64/nginx/
 docker.io/amd64/node # MIT（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/amd64/node/
+docker.io/amd64/notary # Apache-2.0 | https://github.com/notaryproject/notary/blob/master/LICENSE
+docker.io/amd64/odoo # LGPL-3.0 | https://github.com/odoo/odoo/blob/master/LICENSE
+docker.io/amd64/open-liberty # EPL-2.0 / GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/OpenLiberty/open-liberty/blob/integration/LICENSE
 docker.io/amd64/openjdk # GPL-2.0 WITH Classpath-exception-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/openjdk/jdk/blob/master/LICENSE
+docker.io/amd64/oraclelinux # LicenseRef-Oracle-Linux-EULA | https://oss.oracle.com/ol/EULA
+docker.io/amd64/orientdb # Apache-2.0 | https://github.com/orientechnologies/orientdb/blob/HEAD/license.txt
+docker.io/amd64/owncloud # AGPL-3.0 | https://github.com/owncloud/core/blob/master/COPYING
+docker.io/amd64/percona # GPL-2.0 | https://github.com/percona/percona-server/blob/HEAD/LICENSE
 docker.io/amd64/perl # Artistic-1.0-Perl / GPL-1.0-or-later | https://github.com/Perl/perl5/blob/blead/Artistic
+docker.io/amd64/photon # Apache-2.0 / GPL-2.0 | https://github.com/vmware/photon/blob/5.0/LICENSE.md
 docker.io/amd64/php # PHP-3.01 / BSD-3-Clause | https://github.com/php/php-src/blob/master/LICENSE
+docker.io/amd64/phpmyadmin # GPL-2.0 | https://github.com/phpmyadmin/phpmyadmin/blob/master/LICENSE
+docker.io/amd64/plone # GPL-2.0 | https://github.com/plone/Products.CMFPlone/blob/master/LICENSE
+docker.io/amd64/postfixadmin # GPL-2.0 | https://github.com/postfixadmin/postfixadmin/blob/master/LICENSE.TXT
 docker.io/amd64/postgres # PostgreSQL（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/amd64/postgres/tags
+docker.io/amd64/pypy # MIT（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/pypy/pypy/blob/main/LICENSE
 docker.io/amd64/python # PSF-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/amd64/python
+docker.io/amd64/r-base # GPL-2.0 | https://github.com/wch/r-source/blob/trunk/COPYING
+docker.io/amd64/rabbitmq # MPL-2.0 / Apache-2.0 | https://github.com/rabbitmq/rabbitmq-server/blob/main/LICENSE
+docker.io/amd64/rakudo-star # Artistic-2.0 | https://github.com/rakudo/star/blob/master/LICENSE
 docker.io/amd64/redis # RSAL-2.0 / SSPL-1.0 / AGPL-3.0 | https://github.com/redis/redis/blob/unstable/LICENSE.txt
+docker.io/amd64/redmine # GPL-2.0 | https://github.com/redmine/redmine/blob/master/doc/COPYING
+docker.io/amd64/registry # Apache-2.0 | https://github.com/distribution/distribution/blob/main/LICENSE
+docker.io/amd64/rethinkdb # Apache-2.0 | https://github.com/rethinkdb/rethinkdb/blob/next/LICENSE
+docker.io/amd64/rockylinux # BSD-3-Clause | https://rockylinux.org/legal/licensing
+docker.io/amd64/ros # Apache-2.0 | https://github.com/ros2/rclcpp/blob/rolling/LICENSE
 docker.io/amd64/ruby # Ruby / BSD-2-Clause | https://github.com/ruby/ruby/blob/master/COPYING
 docker.io/amd64/rust # Apache-2.0 / MIT | https://github.com/rust-lang/rust/blob/master/LICENSE-APACHE
+docker.io/amd64/sapmachine # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/SAP/SapMachine/blob/sapmachine/LICENSE
+docker.io/amd64/satosa # Apache-2.0 | https://github.com/IdentityPython/SATOSA/blob/master/LICENSE
+docker.io/amd64/sentry # BSD-3-Clause | https://github.com/getsentry/sentry/blob/9.1.2/LICENSE
+docker.io/amd64/silverpeas # AGPL-3.0 | https://www.silverpeas.org/legal/licensing_gnu_affero.html
+docker.io/amd64/solr # Apache-2.0 | https://github.com/apache/solr/blob/main/LICENSE.txt
+docker.io/amd64/sonarqube # LGPL-3.0 / SSAL-1.0 / LicenseRef-SonarSource-Terms（有条件：仅限 community 标签（含 SSAL 分析器，限非竞争用途）；developer/enterprise/datacenter 标签为商业版，条款为 non-sublicensable） | https://github.com/SonarSource/sonarqube/blob/master/LICENSE.txt
+docker.io/amd64/spark # Apache-2.0 | https://github.com/apache/spark/blob/master/LICENSE
+docker.io/amd64/spiped # BSD-2-Clause | https://github.com/Tarsnap/spiped/blob/master/COPYRIGHT
+docker.io/amd64/storm # Apache-2.0 | https://github.com/apache/storm/blob/master/LICENSE
+docker.io/amd64/swift # Apache-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/swiftlang/swift/blob/main/LICENSE.txt
+docker.io/amd64/swipl # BSD-2-Clause | https://github.com/SWI-Prolog/swipl-devel/blob/master/LICENSE
 docker.io/amd64/telegraf # MIT | https://github.com/influxdata/telegraf/blob/master/LICENSE
 docker.io/amd64/tomcat # Apache-2.0 | https://github.com/apache/tomcat/blob/main/LICENSE
+docker.io/amd64/tomee # Apache-2.0 | https://github.com/apache/tomee/blob/main/LICENSE
 docker.io/amd64/traefik # MIT（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/traefik/traefik/blob/master/LICENSE.md
 docker.io/amd64/ubuntu # LicenseRef-Ubuntu-IPRights | https://ubuntu.com/legal/intellectual-property-policy
+docker.io/amd64/unit # Apache-2.0 | https://github.com/nginx/unit/blob/master/LICENSE
+docker.io/amd64/varnish # BSD-2-Clause | https://github.com/varnishcache/varnish-cache/blob/master/LICENSE
+docker.io/amd64/vault # MPL-2.0 | https://github.com/hashicorp/vault/blob/v1.13.3/LICENSE
 docker.io/amd64/wordpress # GPL-2.0-or-later | https://github.com/WordPress/WordPress/blob/master/license.txt
+docker.io/amd64/xwiki # LGPL-2.1 | https://github.com/xwiki/xwiki-docker/blob/master/LICENSE
+docker.io/amd64/yourls # MIT | https://github.com/YOURLS/YOURLS/blob/master/LICENSE
+docker.io/amd64/znc # Apache-2.0 | https://github.com/znc/znc/blob/master/LICENSE
+docker.io/amd64/zookeeper # Apache-2.0 | https://github.com/apache/zookeeper/blob/master/LICENSE.txt
 docker.io/amdih/zendnn_zentorch # Apache-2.0 / LicenseRef-RedHat-UBI | https://github.com/amd/ZenDNN-pytorch-plugin/blob/HEAD/LICENSE
 docker.io/amir20/* # 未确认：dozzle 为 MIT，其余个人项目镜像未逐一核实 | https://github.com/amir20/dozzle/blob/HEAD/LICENSE
 docker.io/amtoaer/bili-sync-rs # MIT | https://github.com/amtoaer/bili-sync/blob/HEAD/License
@@ -1057,33 +1166,143 @@ docker.io/arey/springboot-petclinic # 未确认：个人演示镜像，未能逐
 docker.io/argoproj/* # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/HEAD/LICENSE
 docker.io/arigaio/* # 未确认：官方 atlas 标准版按 Atlas EULA 发布（非 Apache 社区版），EULA 文本未能取得 | https://atlasgo.io/community-edition
 docker.io/arizephoenix/phoenix # Elastic-2.0 | https://github.com/Arize-ai/phoenix/blob/HEAD/LICENSE
+docker.io/arm64v8/adminer # Apache-2.0 / GPL-2.0-only | https://raw.githubusercontent.com/vrana/adminer/master/LICENSE
+docker.io/arm64v8/aerospike # AGPL-3.0（有条件：仅限 ce- 标签；未逐层核对） | https://github.com/aerospike/aerospike-server/blob/HEAD/LICENSE
+docker.io/arm64v8/almalinux # GPL-2.0-only | https://almalinux.org/p/the-almalinux-os-licensing-policy/
 docker.io/arm64v8/alpine # MIT | https://raw.githubusercontent.com/alpinelinux/docker-alpine/master/LICENSE
+docker.io/arm64v8/alt # GPL-2.0-only | https://raw.githubusercontent.com/alt-cloud/docker-brew-alt/master/LICENSE
+docker.io/arm64v8/amazoncorretto # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/amazoncorretto/license.md
+docker.io/arm64v8/amazonlinux # GPL-2.0-only | https://raw.githubusercontent.com/amazonlinux/container-images/master/LICENSE
+docker.io/arm64v8/api-firewall # MPL-2.0 | https://raw.githubusercontent.com/wallarm/api-firewall/main/LICENSE
+docker.io/arm64v8/arangodb # Apache-2.0（有条件：仅限 3.11 及更早；3.12 起改用社区许可；未逐层核对） | https://github.com/arangodb/arangodb/blob/v3.11.8/LICENSE
+docker.io/arm64v8/azul-zulu # GPL-2.0-only WITH Classpath-exception-2.0 / BSD-3-Clause | https://raw.githubusercontent.com/AzulSystems/azul-zulu-images/master/LICENSE.txt
+docker.io/arm64v8/backdrop # GPL-2.0-or-later | https://raw.githubusercontent.com/backdrop/backdrop/1.x/LICENSE.txt
+docker.io/arm64v8/bash # GPL-3.0-or-later | https://raw.githubusercontent.com/tianon/docker-bash/master/LICENSE
+docker.io/arm64v8/bonita # LGPL-2.1-only / GPL-2.0-only | https://raw.githubusercontent.com/bonitasoft/bonita-distrib/master/LICENSE
 docker.io/arm64v8/buildpack-deps # MIT | https://raw.githubusercontent.com/docker-library/buildpack-deps/master/LICENSE
 docker.io/arm64v8/busybox # GPL-2.0-only | http://www.busybox.net/license.html
+docker.io/arm64v8/caddy # Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/caddyserver/caddy/master/LICENSE
+docker.io/arm64v8/cassandra # Apache-2.0 | https://raw.githubusercontent.com/apache/cassandra/trunk/LICENSE.txt
+docker.io/arm64v8/centos # GPL-2.0-only | https://www.centos.org/legal/licensing-policy/
+docker.io/arm64v8/chronograf # AGPL-3.0-only | https://raw.githubusercontent.com/influxdata/chronograf/master/LICENSE
+docker.io/arm64v8/cirros # GPL-2.0-only | https://raw.githubusercontent.com/docker-library/docs/master/cirros/license.md
+docker.io/arm64v8/clickhouse # Apache-2.0 | https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/LICENSE
 docker.io/arm64v8/clojure # EPL-1.0 | https://raw.githubusercontent.com/clojure/clojure/master/epl-v10.html
+docker.io/arm64v8/composer # MIT | https://raw.githubusercontent.com/composer/composer/main/LICENSE
+docker.io/arm64v8/consul # MPL-2.0 | https://raw.githubusercontent.com/hashicorp/consul/v1.15.4/LICENSE
+docker.io/arm64v8/convertigo # AGPL-3.0-only | https://raw.githubusercontent.com/convertigo/convertigo/develop/LICENSE
+docker.io/arm64v8/couchdb # Apache-2.0 | https://raw.githubusercontent.com/apache/couchdb/main/LICENSE
+docker.io/arm64v8/crate # Apache-2.0 / LicenseRef-Crate-Enterprise（有条件：仅限 4.5 及以后 (全 Apache-2.0); 旧 4.x 标签含专有企业模块, 声明 Unauthorized copying ... strictly prohibited） | https://raw.githubusercontent.com/crate/crate/4.4.3/enterprise/LICENSE
+docker.io/arm64v8/dart # BSD-3-Clause | https://raw.githubusercontent.com/dart-lang/sdk/main/LICENSE
 docker.io/arm64v8/debian # LicenseRef-DFSG | https://www.debian.org/social_contract
+docker.io/arm64v8/docker # Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/moby/moby/master/LICENSE
 docker.io/arm64v8/drupal # GPL-2.0-or-later | https://raw.githubusercontent.com/drupal/core/HEAD/LICENSE.txt
+docker.io/arm64v8/eclipse-mosquitto # EPL-2.0 / BSD-3-Clause | https://raw.githubusercontent.com/eclipse-mosquitto/mosquitto/master/LICENSE.txt
+docker.io/arm64v8/eclipse-temurin # GPL-2.0-only WITH Classpath-exception-2.0 / Apache-2.0（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/arm64v8/eggdrop # GPL-2.0-or-later | https://raw.githubusercontent.com/eggheads/eggdrop/develop/COPYING
+docker.io/arm64v8/elasticsearch # Elastic-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/arm64v8/elixir # Apache-2.0 | https://raw.githubusercontent.com/elixir-lang/elixir/main/LICENSE
+docker.io/arm64v8/emqx # Apache-2.0 | https://raw.githubusercontent.com/emqx/emqx/v5.8.8/LICENSE
+docker.io/arm64v8/erlang # Apache-2.0 | https://raw.githubusercontent.com/erlang/otp/master/LICENSE.txt
+docker.io/arm64v8/express-gateway # Apache-2.0 | https://raw.githubusercontent.com/ExpressGateway/express-gateway/master/LICENSE
+docker.io/arm64v8/fedora # LicenseRef-Fedora | https://docs.fedoraproject.org/en-US/legal/
+docker.io/arm64v8/flink # Apache-2.0 | https://raw.githubusercontent.com/apache/flink/master/LICENSE
+docker.io/arm64v8/fluentd # Apache-2.0 | https://raw.githubusercontent.com/fluent/fluentd/master/LICENSE
+docker.io/arm64v8/friendica # AGPL-3.0-or-later | https://raw.githubusercontent.com/friendica/friendica/stable/LICENSE
+docker.io/arm64v8/gazebo # Apache-2.0 | https://raw.githubusercontent.com/gazebosim/gz-sim/main/LICENSE
+docker.io/arm64v8/gcc # GPL-3.0-or-later | https://raw.githubusercontent.com/gcc-mirror/gcc/master/COPYING
+docker.io/arm64v8/geonetwork # GPL-2.0-or-later | https://raw.githubusercontent.com/geonetwork/core-geonetwork/main/LICENSE.md
+docker.io/arm64v8/ghost # MIT | https://raw.githubusercontent.com/TryGhost/Ghost/main/LICENSE
 docker.io/arm64v8/golang # BSD-3-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/arm64v8/golang/tags
+docker.io/arm64v8/gradle # Apache-2.0 | https://raw.githubusercontent.com/gradle/gradle/master/LICENSE
+docker.io/arm64v8/groovy # Apache-2.0 | https://raw.githubusercontent.com/apache/groovy/master/LICENSE
+docker.io/arm64v8/haproxy # GPL-2.0-or-later | https://raw.githubusercontent.com/haproxy/haproxy/master/LICENSE
+docker.io/arm64v8/haskell # MIT / BSD-3-Clause | https://raw.githubusercontent.com/haskell/docker-haskell/master/LICENSE
 docker.io/arm64v8/haxe # GPL-2.0-or-later / MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/HaxeFoundation/haxe/development/LICENSE
+docker.io/arm64v8/hello-world # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/docker-library/hello-world/master/LICENSE
+docker.io/arm64v8/hitch # BSD-2-Clause | https://raw.githubusercontent.com/varnish/hitch/master/LICENSE
 docker.io/arm64v8/httpd # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/arm64v8/httpd
 docker.io/arm64v8/hylang # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/hylang/hy/master/LICENSE
+docker.io/arm64v8/ibm-semeru-runtimes # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/ibm-semeru-runtimes/license.md
+docker.io/arm64v8/influxdb # MIT / Apache-2.0（有条件：不含 data、meta、enterprise 标签；未逐层核对） | https://github.com/influxdata/influxdb/blob/HEAD/LICENSE-MIT
+docker.io/arm64v8/irssi # GPL-2.0-or-later | https://raw.githubusercontent.com/irssi/irssi/master/COPYING
+docker.io/arm64v8/jetty # EPL-2.0 / Apache-2.0 | https://raw.githubusercontent.com/jetty/jetty.project/jetty-12.1.x/LICENSE
+docker.io/arm64v8/joomla # GPL-2.0-or-later | https://raw.githubusercontent.com/joomla/joomla-cms/5.4-dev/LICENSE.txt
+docker.io/arm64v8/jruby # EPL-2.0 / GPL-2.0-only / LGPL-2.1-only | https://raw.githubusercontent.com/jruby/jruby/master/COPYING
+docker.io/arm64v8/julia # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/JuliaLang/julia/master/LICENSE.md
+docker.io/arm64v8/kapacitor # MIT | https://raw.githubusercontent.com/influxdata/kapacitor/master/LICENSE
+docker.io/arm64v8/kibana # Elastic-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/arm64v8/kong # Apache-2.0 | https://raw.githubusercontent.com/Kong/kong/master/LICENSE
+docker.io/arm64v8/liquibase # FSL-1.1-ALv2 / LicenseRef-Liquibase-Pro-EULA（有条件：仅限 5.x 标签且非竞争用途 (FSL); 4.x 标签内含 liquibase-commercial.jar, 其 Pro EULA 禁止转让和再许可） | https://raw.githubusercontent.com/liquibase/liquibase/master/LICENSE.txt
+docker.io/arm64v8/logstash # Elastic-2.0 / Apache-2.0（有条件：仅限 7.11 及以后 (Elastic License 2.0 允许分发); 6.3 至 7.10 默认发行版适用 Elastic License 1.0, 仅限内部使用, 禁止向第三方分发） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.io/arm64v8/mageia # GPL-2.0-or-later | https://www.mageia.org/en/about/license/
 docker.io/arm64v8/mariadb # GPL-2.0-only | https://raw.githubusercontent.com/MariaDB/server/main/COPYING
+docker.io/arm64v8/matomo # GPL-3.0-or-later | https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/LEGALNOTICE
+docker.io/arm64v8/maven # Apache-2.0（有条件：不含 ibmjava 标签；未逐层核对） | https://github.com/carlossg/docker-maven/blob/HEAD/LICENSE
+docker.io/arm64v8/mediawiki # GPL-2.0-or-later | https://raw.githubusercontent.com/wikimedia/mediawiki/master/COPYING
+docker.io/arm64v8/memcached # BSD-3-Clause | https://github.com/memcached/memcached/blob/master/LICENSE
 docker.io/arm64v8/mongo # SSPL-1.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt
+docker.io/arm64v8/mongo-express # MIT | https://github.com/mongo-express/mongo-express/blob/master/package.json
+docker.io/arm64v8/monica # AGPL-3.0 | https://github.com/monicahq/monica/blob/main/LICENSE.md
+docker.io/arm64v8/mono # MIT / BSD-3-Clause | https://github.com/mono/mono/blob/main/LICENSE
 docker.io/arm64v8/mysql # GPL-2.0 | https://github.com/mysql/mysql-server/blob/trunk/LICENSE
+docker.io/arm64v8/nats # Apache-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/nats-io/nats-server/blob/main/LICENSE
+docker.io/arm64v8/nats-streaming # Apache-2.0 | https://github.com/nats-io/nats-streaming-server/blob/main/LICENSE
+docker.io/arm64v8/neo4j # GPL-3.0 / LicenseRef-Neo4j-Commercial（有条件：仅限 community 标签；enterprise 标签为商业软件，协议禁止 distribute 或 make available 给第三方） | https://neo4j.com/legal-terms/software-agreement/
+docker.io/arm64v8/neurodebian # LicenseRef-Debian-DFSG | https://github.com/docker-library/docs/blob/master/neurodebian/license.md
 docker.io/arm64v8/nextcloud # AGPL-3.0 | https://github.com/nextcloud/server/blob/master/COPYING-README
 docker.io/arm64v8/nginx # BSD-2-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/arm64v8/nginx/
 docker.io/arm64v8/node # MIT（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/arm64v8/node/
+docker.io/arm64v8/notary # Apache-2.0 | https://github.com/notaryproject/notary/blob/master/LICENSE
+docker.io/arm64v8/odoo # LGPL-3.0 | https://github.com/odoo/odoo/blob/master/LICENSE
+docker.io/arm64v8/open-liberty # EPL-2.0 / GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/OpenLiberty/open-liberty/blob/integration/LICENSE
 docker.io/arm64v8/openjdk # GPL-2.0 WITH Classpath-exception-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/openjdk/jdk/blob/master/LICENSE
+docker.io/arm64v8/oraclelinux # LicenseRef-Oracle-Linux-EULA | https://oss.oracle.com/ol/EULA
+docker.io/arm64v8/orientdb # Apache-2.0 | https://github.com/orientechnologies/orientdb/blob/HEAD/license.txt
+docker.io/arm64v8/owncloud # AGPL-3.0 | https://github.com/owncloud/core/blob/master/COPYING
 docker.io/arm64v8/perl # Artistic-1.0-Perl / GPL-1.0-or-later | https://github.com/Perl/perl5/blob/blead/Artistic
+docker.io/arm64v8/photon # Apache-2.0 / GPL-2.0 | https://github.com/vmware/photon/blob/5.0/LICENSE.md
 docker.io/arm64v8/php # PHP-3.01 / BSD-3-Clause | https://github.com/php/php-src/blob/master/LICENSE
+docker.io/arm64v8/phpmyadmin # GPL-2.0 | https://github.com/phpmyadmin/phpmyadmin/blob/master/LICENSE
+docker.io/arm64v8/plone # GPL-2.0 | https://github.com/plone/Products.CMFPlone/blob/master/LICENSE
+docker.io/arm64v8/postfixadmin # GPL-2.0 | https://github.com/postfixadmin/postfixadmin/blob/master/LICENSE.TXT
 docker.io/arm64v8/postgres # PostgreSQL（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/arm64v8/postgres/tags
+docker.io/arm64v8/pypy # MIT（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/pypy/pypy/blob/main/LICENSE
 docker.io/arm64v8/python # PSF-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/arm64v8/python
+docker.io/arm64v8/r-base # GPL-2.0 | https://github.com/wch/r-source/blob/trunk/COPYING
+docker.io/arm64v8/rabbitmq # MPL-2.0 / Apache-2.0 | https://github.com/rabbitmq/rabbitmq-server/blob/main/LICENSE
+docker.io/arm64v8/rakudo-star # Artistic-2.0 | https://github.com/rakudo/star/blob/master/LICENSE
 docker.io/arm64v8/redis # RSAL-2.0 / SSPL-1.0 / AGPL-3.0 | https://github.com/redis/redis/blob/unstable/LICENSE.txt
+docker.io/arm64v8/redmine # GPL-2.0 | https://github.com/redmine/redmine/blob/master/doc/COPYING
+docker.io/arm64v8/registry # Apache-2.0 | https://github.com/distribution/distribution/blob/main/LICENSE
+docker.io/arm64v8/rethinkdb # Apache-2.0 | https://github.com/rethinkdb/rethinkdb/blob/next/LICENSE
+docker.io/arm64v8/rockylinux # BSD-3-Clause | https://rockylinux.org/legal/licensing
+docker.io/arm64v8/ros # Apache-2.0 | https://github.com/ros2/rclcpp/blob/rolling/LICENSE
 docker.io/arm64v8/ruby # Ruby / BSD-2-Clause | https://github.com/ruby/ruby/blob/master/COPYING
+docker.io/arm64v8/rust # Apache-2.0 / MIT | https://github.com/rust-lang/rust/blob/master/LICENSE-APACHE
+docker.io/arm64v8/sapmachine # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/SAP/SapMachine/blob/sapmachine/LICENSE
+docker.io/arm64v8/satosa # Apache-2.0 | https://github.com/IdentityPython/SATOSA/blob/master/LICENSE
+docker.io/arm64v8/silverpeas # AGPL-3.0 | https://www.silverpeas.org/legal/licensing_gnu_affero.html
+docker.io/arm64v8/solr # Apache-2.0 | https://github.com/apache/solr/blob/main/LICENSE.txt
+docker.io/arm64v8/sonarqube # LGPL-3.0 / SSAL-1.0 / LicenseRef-SonarSource-Terms（有条件：仅限 community 标签（含 SSAL 分析器，限非竞争用途）；developer/enterprise/datacenter 标签为商业版，条款为 non-sublicensable） | https://github.com/SonarSource/sonarqube/blob/master/LICENSE.txt
+docker.io/arm64v8/spark # Apache-2.0 | https://github.com/apache/spark/blob/master/LICENSE
+docker.io/arm64v8/spiped # BSD-2-Clause | https://github.com/Tarsnap/spiped/blob/master/COPYRIGHT
+docker.io/arm64v8/storm # Apache-2.0 | https://github.com/apache/storm/blob/master/LICENSE
+docker.io/arm64v8/swift # Apache-2.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/swiftlang/swift/blob/main/LICENSE.txt
+docker.io/arm64v8/swipl # BSD-2-Clause | https://github.com/SWI-Prolog/swipl-devel/blob/master/LICENSE
+docker.io/arm64v8/telegraf # MIT | https://github.com/influxdata/telegraf/blob/master/LICENSE
 docker.io/arm64v8/tomcat # Apache-2.0 | https://github.com/apache/tomcat/blob/main/LICENSE
+docker.io/arm64v8/tomee # Apache-2.0 | https://github.com/apache/tomee/blob/main/LICENSE
 docker.io/arm64v8/traefik # MIT（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/traefik/traefik/blob/master/LICENSE.md
 docker.io/arm64v8/ubuntu # LicenseRef-Ubuntu-IPRights | https://ubuntu.com/legal/intellectual-property-policy
+docker.io/arm64v8/unit # Apache-2.0 | https://github.com/nginx/unit/blob/master/LICENSE
+docker.io/arm64v8/varnish # BSD-2-Clause | https://github.com/varnishcache/varnish-cache/blob/master/LICENSE
+docker.io/arm64v8/vault # MPL-2.0 | https://github.com/hashicorp/vault/blob/v1.13.3/LICENSE
 docker.io/arm64v8/wordpress # GPL-2.0-or-later | https://github.com/WordPress/WordPress/blob/master/license.txt
+docker.io/arm64v8/xwiki # LGPL-2.1 | https://github.com/xwiki/xwiki-docker/blob/master/LICENSE
+docker.io/arm64v8/yourls # MIT | https://github.com/YOURLS/YOURLS/blob/master/LICENSE
+docker.io/arm64v8/znc # Apache-2.0 | https://github.com/znc/znc/blob/master/LICENSE
+docker.io/arm64v8/zookeeper # Apache-2.0 | https://github.com/apache/zookeeper/blob/master/LICENSE.txt
 docker.io/artalk/artalk-go # MIT | https://github.com/ArtalkJS/Artalk/blob/HEAD/LICENSE
 docker.io/ascendai/* # 未确认：cann 等镜像内含 CANN 工具包，其分发许可页面无法读取；CANN 开放软件许可限定仅用于昇腾处理器 | https://www.hiascend.com/en/legal/cannua-download
 docker.io/asterinas/* # MPL-2.0 | https://github.com/asterinas/asterinas/blob/HEAD/LICENSE-MPL
@@ -1279,6 +1498,7 @@ docker.io/easytier/easytier # LGPL-3.0 | https://github.com/EasyTier/EasyTier/bl
 docker.io/eceasy/cli-proxy-api # MIT | https://github.com/router-for-me/CLIProxyAPI/blob/HEAD/LICENSE
 docker.io/edoburu/* # 未确认：django-base-images 源仓库无 LICENSE,gitlab-kubernetes-client 源仓库未找到;pgbouncer 已核实 | https://github.com/edoburu/docker-pgbouncer/blob/HEAD/LICENSE
 docker.io/elastic/* # Elastic-2.0 | https://github.com/elastic/elasticsearch/blob/HEAD/licenses/ELASTIC-LICENSE-2.0.txt
+docker.io/electronuserland/builder # MIT（有条件：不含 wine-chrome 系列标签；未逐层核对） | https://github.com/electron-userland/electron-builder/blob/HEAD/LICENSE
 docker.io/elestio/neko # Apache-2.0 | https://github.com/m1k1o/neko-rooms/blob/HEAD/LICENSE
 docker.io/eloqdata/eloqkv # 未确认：eloqkv 已核实;大量构建与 CI 镜像、eloqdoc 等内容许可未核实（按 GitHub 使用记录缩小） | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
 docker.io/eloqdata/eloqkv_full # 未确认：eloqkv 已核实;大量构建与 CI 镜像、eloqdoc 等内容许可未核实（按 GitHub 使用记录缩小） | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
@@ -1377,6 +1597,7 @@ docker.io/fosrl/newt # AGPL-3.0（复审未见禁止内容，未逐层核对） 
 docker.io/frappe/* # MIT / GPL-3.0 | https://github.com/frappe/erpnext/blob/HEAD/license.txt
 docker.io/freeradius/freeradius-server # GPL-2.0 | https://github.com/FreeRADIUS/freeradius-server/blob/HEAD/LICENSE
 docker.io/freesurfer/synthmorph # LicenseRef-FreeSurfer（有条件：分发须随附 FreeSurfer 协议 Part B 全部条款） | https://github.com/freesurfer/freesurfer/blob/HEAD/LICENSE.txt
+docker.io/frooodle/s-pdf # MIT（有条件：仅限 1.0 之前；1.0 起含专有目录；未逐层核对） | https://github.com/Stirling-Tools/Stirling-PDF/blob/v0.46.2/LICENSE
 docker.io/frrouting/* # GPL-2.0 | https://github.com/FRRouting/frr/blob/HEAD/COPYING
 docker.io/gchq/hdfs # Apache-2.0 | https://raw.githubusercontent.com/gchq/gaffer-docker/HEAD/LICENSE
 docker.io/gentoo/stage3 # GPL-2.0 | https://raw.githubusercontent.com/gentoo/gentoo-docker-images/HEAD/LICENSE
@@ -1499,6 +1720,7 @@ docker.io/grafana/synthetic-monitoring-agent # Apache-2.0（复审未见禁止�
 docker.io/grafana/tempo # AGPL-3.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/grafana/tempo
 docker.io/grafana/tempo-query # AGPL-3.0（未逐层核对） | https://github.com/grafana/tempo/blob/HEAD/LICENSE
 docker.io/graphiteapp/graphite-statsd # MIT | https://raw.githubusercontent.com/graphite-project/docker-graphite-statsd/HEAD/LICENSE.txt
+docker.io/gravitl/netmaker # Apache-2.0（有条件：不含 -ee 标签；未逐层核对） | https://github.com/gravitl/netmaker/blob/HEAD/LICENSE.md
 docker.io/graylog/graylog # SSPL-1.0 | https://raw.githubusercontent.com/Graylog2/graylog2-server/HEAD/LICENSE
 docker.io/graylog/graylog-datanode # SSPL-1.0 | https://raw.githubusercontent.com/Graylog2/graylog2-server/HEAD/LICENSE
 docker.io/greatsql/greatsql # GPL-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/GreatSQL/GreatSQL/HEAD/LICENSE
@@ -1513,6 +1735,7 @@ docker.io/hakuyyf/tensorrtx # 未确认：Hub 描述只指向 wang-xinyu/tensorr
 docker.io/halohub/halo # GPL-3.0 | https://raw.githubusercontent.com/halo-dev/halo/HEAD/LICENSE
 docker.io/hanxi/xiaomusic # MIT | https://raw.githubusercontent.com/hanxi/xiaomusic/HEAD/LICENSE
 docker.io/haproxytech/* # GPL-2.0 / Apache-2.0 | https://raw.githubusercontent.com/haproxy/haproxy/HEAD/LICENSE
+docker.io/harness/drone-git # PolyForm-Shield-1.0.0（有条件：仅限非竞争用途，须附许可条款） | https://github.com/wings-software/drone-git/blob/HEAD/LICENSE.md
 docker.io/harness/ff-proxy # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/harness/ff-proxy/tags
 docker.io/haroldli/alist-tvbox # LicenseRef-MITNC-1.0（按维护者决定视同 MIT） | https://raw.githubusercontent.com/power721/alist-tvbox/HEAD/LICENSE
 docker.io/haroldli/xiaoya-tvbox # LicenseRef-MITNC-1.0（按维护者决定视同 MIT） | https://raw.githubusercontent.com/power721/alist-tvbox/HEAD/LICENSE
@@ -1619,6 +1842,7 @@ docker.io/joseluisq/static-web-server # MIT / Apache-2.0 | https://raw.githubuse
 docker.io/joxit/docker-registry-ui # AGPL-3.0 | https://raw.githubusercontent.com/Joxit/docker-registry-ui/HEAD/LICENSE
 docker.io/juicedata/juicefs-cache-group-operator # Apache-2.0（复审未见禁止内容，未逐层核对） | https://raw.githubusercontent.com/juicedata/juicefs-cache-group-operator/main/LICENSE
 docker.io/juicedata/juicefs-operator # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/juicedata/juicefs-operator/tags
+docker.io/juicedata/mount # Apache-2.0（有条件：仅限 ce- 标签；未逐层核对） | https://github.com/juicedata/juicefs/blob/HEAD/LICENSE
 docker.io/jumpserver/* # GPL-3.0 / LicenseRef-Oracle-Instant-Client（有条件：旧版 core 镜像含 Oracle Instant Client 19.10, OTN 条款要求不向最终用户收费且与其签署许可协议后才可分发; 应排除含该客户端的标签） | https://raw.githubusercontent.com/jumpserver/jumpserver/v3.0.0/Dockerfile
 docker.io/jupyter/* # BSD-3-Clause | https://raw.githubusercontent.com/jupyter/docker-stacks/HEAD/LICENSE.md
 docker.io/jupyterhub/* # BSD-3-Clause | https://raw.githubusercontent.com/jupyterhub/jupyterhub/HEAD/LICENSE
@@ -1703,6 +1927,7 @@ docker.io/langgenius/dify-api # LicenseRef-Dify（复审未见禁止内容，未
 docker.io/langgenius/dify-plugin-daemon # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/langgenius/dify-plugin-daemon
 docker.io/langgenius/dify-sandbox # Apache-2.0（复审未见禁止内容，未逐层核对） | https://raw.githubusercontent.com/langgenius/dify-sandbox/main/docker/amd64/dockerfile
 docker.io/langgenius/dify-web # 许可见链接（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/langgenius/dify-web/tags
+docker.io/langhuihui/monibuca # AGPL-3.0（有条件：不含 v5、v6 标签 FFmpeg nonfree 编译；未逐层核对） | https://github.com/langhuihui/monibuca/blob/v5/LICENSE
 docker.io/laradock/mysql # MIT（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/laradock/laradock/master/LICENSE
 docker.io/laradock/php-fpm # MIT（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/laradock/laradock/master/LICENSE
 docker.io/laradock/phpnginx # MIT（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/laradock/laradock/master/LICENSE
@@ -1714,12 +1939,14 @@ docker.io/lfedge/ekuiper # Apache-2.0 | https://raw.githubusercontent.com/lf-edg
 docker.io/lfnovo/open_notebook # MIT | https://raw.githubusercontent.com/lfnovo/open-notebook/main/LICENSE
 docker.io/liangjw/kube-webhook-certgen # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/ingress-nginx/main/LICENSE
 docker.io/library/adminer # Apache-2.0 / GPL-2.0-only | https://raw.githubusercontent.com/vrana/adminer/master/LICENSE
+docker.io/library/aerospike # AGPL-3.0（有条件：仅限 ce- 标签；未逐层核对） | https://github.com/aerospike/aerospike-server/blob/HEAD/LICENSE
 docker.io/library/almalinux # GPL-2.0-only | https://almalinux.org/p/the-almalinux-os-licensing-policy/
 docker.io/library/alpine # MIT | https://raw.githubusercontent.com/alpinelinux/docker-alpine/master/LICENSE
 docker.io/library/alt # GPL-2.0-only | https://raw.githubusercontent.com/alt-cloud/docker-brew-alt/master/LICENSE
 docker.io/library/amazoncorretto # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/amazoncorretto/license.md
 docker.io/library/amazonlinux # GPL-2.0-only | https://raw.githubusercontent.com/amazonlinux/container-images/master/LICENSE
 docker.io/library/api-firewall # MPL-2.0 | https://raw.githubusercontent.com/wallarm/api-firewall/main/LICENSE
+docker.io/library/arangodb # Apache-2.0（有条件：仅限 3.11 及更早；3.12 起改用社区许可；未逐层核对） | https://github.com/arangodb/arangodb/blob/v3.11.8/LICENSE
 docker.io/library/archlinux # GPL-3.0-only | https://gitlab.archlinux.org/archlinux/archlinux-docker/-/raw/master/LICENSE
 docker.io/library/azul-zulu # GPL-2.0-only WITH Classpath-exception-2.0 / BSD-3-Clause | https://raw.githubusercontent.com/AzulSystems/azul-zulu-images/master/LICENSE.txt
 docker.io/library/backdrop # GPL-2.0-or-later | https://raw.githubusercontent.com/backdrop/backdrop/1.x/LICENSE.txt
@@ -1772,6 +1999,7 @@ docker.io/library/hitch # BSD-2-Clause | https://raw.githubusercontent.com/varni
 docker.io/library/httpd # Apache-2.0 | https://raw.githubusercontent.com/apache/httpd/trunk/LICENSE
 docker.io/library/hylang # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/hylang/hy/master/LICENSE
 docker.io/library/ibm-semeru-runtimes # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/ibm-semeru-runtimes/license.md
+docker.io/library/influxdb # MIT / Apache-2.0（有条件：不含 data、meta、enterprise 标签；未逐层核对） | https://github.com/influxdata/influxdb/blob/HEAD/LICENSE-MIT
 docker.io/library/irssi # GPL-2.0-or-later | https://raw.githubusercontent.com/irssi/irssi/master/COPYING
 docker.io/library/java # GPL-2.0-only WITH Classpath-exception-2.0 | http://openjdk.java.net/legal/gplv2+ce.html
 docker.io/library/jetty # EPL-2.0 / Apache-2.0 | https://raw.githubusercontent.com/jetty/jetty.project/jetty-12.1.x/LICENSE
@@ -1787,6 +2015,7 @@ docker.io/library/logstash # Elastic-2.0 / Apache-2.0（有条件：仅限 7.11 
 docker.io/library/mageia # GPL-2.0-or-later | https://www.mageia.org/en/about/license/
 docker.io/library/mariadb # GPL-2.0-only | https://raw.githubusercontent.com/MariaDB/server/main/COPYING
 docker.io/library/matomo # GPL-3.0-or-later | https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/LEGALNOTICE
+docker.io/library/maven # Apache-2.0（有条件：不含 ibmjava 标签；未逐层核对） | https://github.com/carlossg/docker-maven/blob/HEAD/LICENSE
 docker.io/library/mediawiki # GPL-2.0-or-later | https://raw.githubusercontent.com/wikimedia/mediawiki/master/COPYING
 docker.io/library/memcached # BSD-3-Clause | https://github.com/memcached/memcached/blob/master/LICENSE
 docker.io/library/mongo # SSPL-1.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt
@@ -1988,12 +2217,14 @@ docker.io/lmsysorg/* # 未确认：sglang-npu 基于昇腾 CANN 镜像，另有 
 docker.io/lobehub/* # LicenseRef-LobeHub-Community | https://github.com/lobehub/lobehub/blob/HEAD/LICENSE
 docker.io/localai/localai # MIT / LicenseRef-NVIDIA-CUDA（有条件：GPU 标签内置 CUDA、ROCm 等厂商库，须遵守厂商再分发条款；CPU 标签无此限制） | https://github.com/mudler/LocalAI/blob/HEAD/Dockerfile
 docker.io/localai/localai-backends # MIT / LicenseRef-NVIDIA-CUDA（有条件：GPU 后端标签内置 CUDA 等厂商库，须遵守厂商再分发条款；各后端第三方依赖未逐一核实） | https://github.com/mudler/LocalAI/blob/HEAD/Dockerfile
+docker.io/localstack/localstack # Apache-2.0（有条件：仅限 4.12.0 及更早；现行统一镜像为专有版；未逐层核对） | https://github.com/localstack/localstack/blob/v4.12.0/LICENSE.txt
 docker.io/loggieio/loggie # Apache-2.0 | https://github.com/loggie-io/loggie/blob/HEAD/LICENSE
 docker.io/logvar/danmu-api # AGPL-3.0 | https://github.com/huangxd-/danmu_api/blob/HEAD/LICENSE
 docker.io/longhornio/* # Apache-2.0 | https://github.com/longhorn/longhorn/blob/HEAD/LICENSE
 docker.io/looplj/axonhub # Apache-2.0 | https://github.com/looplj/axonhub/blob/HEAD/LICENSE
 docker.io/louislam/* # MIT | https://github.com/louislam/uptime-kuma/blob/HEAD/LICENSE
 docker.io/luojiecong/index-tts # LicenseRef-bilibili-Model / LicenseRef-NVIDIA-CUDA（有条件：模型适用 bilibili 模型许可：须附协议副本并约束下游，超大企业须另行授权；GPU 镜像另受 CUDA 条款限制） | https://github.com/index-tts/index-tts/blob/HEAD/LICENSE
+docker.io/m1k1o/neko # Apache-2.0（有条件：仅限 firefox 标签；未逐层核对） | https://github.com/m1k1o/neko/blob/HEAD/LICENSE
 docker.io/m1k1o/neko-rooms # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/m1k1o/neko-rooms/tags
 docker.io/mageai/mageai # Apache-2.0 / LicenseRef-Microsoft-ODBC（有条件：内置 msodbcsql18，微软条款仅允许把可分发代码随增加了主要功能的应用分发，并要求下游同意保护性条款） | https://github.com/mage-ai/mage-ai/blob/HEAD/Dockerfile
 docker.io/maildev/maildev # MIT | https://github.com/maildev/maildev/blob/HEAD/LICENSE
@@ -2617,6 +2848,7 @@ docker.io/pingcap/tiproxy # Apache-2.0（复审未见禁止内容，未逐层核
 docker.io/plantuml/plantuml-server # GPL-3.0 | https://github.com/plantuml/plantuml-server/blob/HEAD/COPYING
 docker.io/plugins/docker # Apache-2.0（有条件：仅限 Linux 标签; windows 标签基于微软 Windows 基础镜像, 受微软许可约束） | https://github.com/drone-plugins/drone-docker/blob/HEAD/LICENSE
 docker.io/podwide/cosyvoice # 未确认：发布者无源码链接；镜像内含 CUDA 和 ModelScope 下载的模型及闭源 ttsfrd wheel，其中 CosyVoice-ttsfrd 未声明许可证 | https://hub.docker.com/v2/repositories/podwide/cosyvoice/tags/v2.0.0/images
+docker.io/pointcloudlibrary/env # BSD-3-Clause（有条件：仅限 Ubuntu 标签；未逐层核对） | https://github.com/PointCloudLibrary/pcl/blob/HEAD/LICENSE.txt
 docker.io/polardbx/polardb-x # Apache-2.0 / GPL-2.0 | https://github.com/polardb/polardbx-sql/blob/HEAD/LICENSE
 docker.io/polarismesh/dubbo-quick-consumer # BSD-3-Clause / GPL-2.0（按 GitHub 使用记录缩小） | https://github.com/polarismesh/polaris/blob/HEAD/LICENSE
 docker.io/polarismesh/dubbo-quick-provider # BSD-3-Clause / GPL-2.0（按 GitHub 使用记录缩小） | https://github.com/polarismesh/polaris/blob/HEAD/LICENSE
@@ -2876,11 +3108,18 @@ docker.io/reallibrephotos/librephotos # MIT | https://github.com/LibrePhotos/lib
 docker.io/reallibrephotos/librephotos-frontend # MIT | https://github.com/LibrePhotos/librephotos-frontend/blob/HEAD/LICENSE
 docker.io/reallibrephotos/librephotos-proxy # MIT | https://github.com/LibrePhotos/librephotos-docker/blob/HEAD/LICENSE
 docker.io/redash/nginx # BSD-2-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/redash/nginx
+docker.io/redash/redash # BSD-2-Clause（有条件：仅限 8.0 及更早；新版装有 msodbcsql；未逐层核对） | https://github.com/getredash/redash/blob/v8.0.0/LICENSE
 docker.io/redhat/* # LicenseRef-RedHat-UBI-EULA / Apache-2.0（有条件：UBI 须随附原 EULA 且不得暗示 Red Hat 认可） | https://www.redhat.com/licenses/EULA_Red_Hat_Universal_Base_Image_English_20190422.pdf
 docker.io/redis/redis-stack # RSAL-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/redis/redis-stack/tags
 docker.io/redis/redis-stack-server # LicenseRef-RSALv2 OR SSPL-1.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/redis/redis-stack-server/
 docker.io/redis/redisinsight # SSPL-1.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/redis/redisinsight
 docker.io/redislabs/memtier_benchmark # GPL-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/redislabs/memtier_benchmark/tags
+docker.io/redislabs/rebloom # RSALv2 / SSPL-1.0（未逐层核对） | https://github.com/RedisBloom/RedisBloom/blob/HEAD/LICENSE.txt
+docker.io/redislabs/redisearch # RSALv2 / SSPL-1.0（未逐层核对） | https://github.com/RediSearch/RediSearch/blob/HEAD/LICENSE.txt
+docker.io/redislabs/redisgraph # RSALv2 / SSPL-1.0（未逐层核对） | https://github.com/RedisGraph/RedisGraph/blob/HEAD/LICENSE.txt
+docker.io/redislabs/redisinsight # SSPL-1.0（有条件：仅限 2.x 及以后；1.x 未公开源码；未逐层核对） | https://github.com/RedisInsight/RedisInsight/blob/HEAD/LICENSE
+docker.io/redislabs/redistimeseries # RSALv2 / SSPL-1.0（未逐层核对） | https://github.com/RedisTimeSeries/RedisTimeSeries/blob/HEAD/LICENSE.txt
+docker.io/redislabs/rejson # RSALv2 / SSPL-1.0（未逐层核对） | https://github.com/RedisJSON/RedisJSON/blob/HEAD/LICENSE.txt
 docker.io/rednotehilab/dots.ocr # MIT / LicenseRef-dots-ocr / LicenseRef-NVIDIA-CUDA（有条件：镜像基于 vLLM 和 CUDA，须遵守 CUDA 再分发条款；如含模型须附 dots.ocr 协议） | https://docs.nvidia.com/cuda/eula/index.html
 docker.io/redpandadata/console # BUSL-1.1（有条件：BSL 允许再分发但须保留许可证，生产使用受限） | https://github.com/redpanda-data/console/blob/HEAD/backend/pkg/license/license.go
 docker.io/redpandadata/kminion # MIT | https://github.com/redpanda-data/kminion/blob/HEAD/LICENSE
@@ -2971,6 +3210,7 @@ docker.io/selenium/standalone-firefox # Apache-2.0（复审未见禁止内容，
 docker.io/selenium/standalone-firefox-debug # Apache-2.0（未逐层核对） | https://github.com/SeleniumHQ/docker-selenium/blob/HEAD/LICENSE.md
 docker.io/semgrep/* # LGPL-2.1 | https://github.com/semgrep/semgrep/blob/HEAD/LICENSE
 docker.io/semitechnologies/contextionary # BSD-3-Clause（未逐层核对） | https://github.com/weaviate/contextionary/blob/HEAD/LICENSE
+docker.io/semitechnologies/weaviate # BSD-3-Clause（有条件：仅限 1.40 之前；1.40 起含企业许可目录；未逐层核对） | https://github.com/weaviate/weaviate/blob/v1.39.0/LICENSE
 docker.io/semitechnologies/weaviate-operator # 许可见链接（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/semitechnologies/weaviate-operator
 docker.io/sengokucola/maibot # GPL-3.0 | https://github.com/Mai-with-u/MaiBot/blob/HEAD/LICENSE
 docker.io/senthilrch/busybox # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/senthilrch/kube-fledged/blob/HEAD/LICENSE
@@ -3028,6 +3268,7 @@ docker.io/starrocks/* # 未确认：主体 Apache-2.0, 但 starlet-artifacts 等
 docker.io/steamcmd/api # MIT（未逐层核对） | https://github.com/steamcmd/api/blob/HEAD/LICENSE
 docker.io/stilleshan/frpc # Apache-2.0 | https://github.com/fatedier/frp/blob/HEAD/LICENSE
 docker.io/stilleshan/frps # Apache-2.0 | https://github.com/fatedier/frp/blob/HEAD/LICENSE
+docker.io/stirlingtools/stirling-pdf # MIT（有条件：仅限 1.0 之前；1.0 起含专有目录；未逐层核对） | https://github.com/Stirling-Tools/Stirling-PDF/blob/v0.46.2/LICENSE
 docker.io/stnsmith/fossflow # MIT | https://github.com/Abrar74774/FossFLOW/blob/HEAD/LICENSE
 docker.io/streamnative/filebeat # Apache-2.0（未逐层核对） | https://github.com/elastic/beats/blob/HEAD/LICENSE.txt
 docker.io/streamnative/function-mesh # Apache-2.0（复审未见禁止内容，未逐层核对） | https://raw.githubusercontent.com/streamnative/function-mesh/master/LICENSE
@@ -3199,6 +3440,7 @@ docker.io/zendesk/maxwell # Apache-2.0 | https://github.com/zendesk/maxwell/blob
 docker.io/zerotier/* # MPL-2.0 / LicenseRef-ZeroTier-Source-Available（有条件：Agent 为 MPL-2.0；nonfree 控制器组件仅允许非商业分发，若镜像含该组件须限非商业） | https://github.com/zerotier/ZeroTierOne/blob/HEAD/nonfree/LICENSE.md
 docker.io/zhaojun1998/zfile-pro # 未确认：收费专业版(开源版 MIT 不覆盖)，未找到其再分发条款 | https://hub.docker.com/r/zhaojun1998/zfile-pro
 docker.io/zhayujie/chatgpt-on-wechat # MIT | https://github.com/zhayujie/chatgpt-on-wechat/blob/HEAD/LICENSE
+docker.io/zilliz/attu # Apache-2.0（有条件：仅限 2.5 及更早；2.6.0 起为专有许可；未逐层核对） | https://github.com/zilliztech/attu/blob/v2.5.10/LICENSE
 docker.io/zilliz/gptcache # MIT（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/zilliz/gptcache/
 docker.io/zilliz/milvus_cli # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/zilliz/milvus_cli
 docker.io/zilliz/vector-transport-service # Apache-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/zilliz/vector-transport-service/tags
@@ -3209,8 +3451,22 @@ docker.io/zmister/mrdoc # GPL-3.0-only | https://gitee.com/zmister/MrDoc/blob/ma
 docker.io/zulip/docker-zulip # Apache-2.0 | https://github.com/zulip/zulip/blob/HEAD/LICENSE
 docker.io/zxdong262/electerm-web # MIT | https://github.com/electerm/electerm-web/blob/HEAD/LICENSE
 docker.osgeo.org/** # 各项目开源许可（核实记录未逐一列名） | https://docker.osgeo.org/v2/_catalog
+docker.stirlingpdf.com/stirlingtools/stirling-pdf # MIT（有条件：仅限 1.0 之前；1.0 起含专有目录；未逐层核对） | https://github.com/Stirling-Tools/Stirling-PDF/blob/v0.46.2/LICENSE
 gcr.io/cadvisor/* # Apache-2.0 | https://github.com/google/cadvisor/blob/HEAD/LICENSE
+gcr.io/cloudsql-docker/gce-proxy # Apache-2.0（未逐层核对） | https://github.com/GoogleCloudPlatform/cloud-sql-proxy/blob/HEAD/LICENSE
 gcr.io/distroless/** # Apache-2.0 | https://github.com/GoogleContainerTools/distroless/blob/HEAD/LICENSE
+gcr.io/etcd-development/etcd # Apache-2.0（未逐层核对） | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+gcr.io/google-containers/pause # Apache-2.0（未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+gcr.io/google-samples/hello-app # Apache-2.0（未逐层核对） | https://github.com/GoogleCloudPlatform/kubernetes-engine-samples/blob/HEAD/LICENSE
+gcr.io/google_containers/pause # Apache-2.0（未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+gcr.io/k8s-minikube/kicbase # Apache-2.0（未逐层核对） | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+gcr.io/k8s-minikube/storage-provisioner # Apache-2.0（未逐层核对） | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+gcr.io/k8s-staging-kustomize/kustomize # Apache-2.0（未逐层核对） | https://github.com/kubernetes-sigs/kustomize/blob/HEAD/LICENSE
+gcr.io/kaniko-project/executor # Apache-2.0（未逐层核对） | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
+gcr.io/kaniko-project/warmer # Apache-2.0（未逐层核对） | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
+gcr.io/knative-releases/knative.dev/serving/cmd/controller # Apache-2.0（未逐层核对） | https://github.com/knative/serving/blob/HEAD/LICENSE
+gcr.io/ml-pipeline/api-server # Apache-2.0（未逐层核对） | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+gcr.io/projectsigstore/cosign # Apache-2.0（未逐层核对） | https://github.com/sigstore/cosign/blob/HEAD/LICENSE
 ghcr.io/9001/copyparty-ac # MIT / GPL | https://github.com/9001/copyparty/blob/HEAD/LICENSE
 ghcr.io/aas-ee/open-web-search # Apache-2.0 | https://github.com/Aas-ee/open-webSearch/blob/HEAD/LICENSE
 ghcr.io/abhigyanpatwari/gitnexus # PolyForm-Noncommercial-1.0.0（有条件：仅限非商业目的分发，并须附许可证文本和 Required Notice） | https://github.com/abhigyanpatwari/GitNexus/blob/main/LICENSE
@@ -3229,8 +3485,13 @@ ghcr.io/ansible/** # 组织级放行，未逐一核实：内置模型等许可�
 ghcr.io/apache/camel-karavan-operator # Apache-2.0 | https://github.com/apache/camel-karavan/blob/HEAD/LICENSE.txt
 ghcr.io/apache/flink-kubernetes-operator # Apache-2.0 | https://github.com/apache/flink-kubernetes-operator/blob/HEAD/LICENSE
 ghcr.io/apache/shardingsphere-proxy # Apache-2.0 | https://github.com/apache/shardingsphere/blob/HEAD/LICENSE
+ghcr.io/apache/skywalking-banyandb # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/apache/skywalking-banyandb/blob/HEAD/LICENSE
+ghcr.io/apache/skywalking/data-generator # Apache-2.0（未逐层核对） | https://github.com/apache/skywalking/blob/HEAD/LICENSE
+ghcr.io/apache/skywalking/oap # Apache-2.0（未逐层核对） | https://github.com/apache/skywalking/blob/HEAD/LICENSE
+ghcr.io/apache/skywalking/ui # Apache-2.0（未逐层核对） | https://github.com/apache/skywalking/blob/HEAD/LICENSE
 ghcr.io/apple/** # Apache-2.0 | https://github.com/orgs/apple/packages?visibility=public
 ghcr.io/aquasecurity/** # 组织级放行，未逐一核实：测试镜像转存第三方镜像，条款不明 | https://github.com/aquasecurity/trivy-test-images
+ghcr.io/arcreel/arcreel # AGPL-3.0（有条件：不含内置 Claude Code 二进制的旧标签；未逐层核对） | https://github.com/ArcReel/ArcReel/blob/HEAD/LICENSE
 ghcr.io/argoproj/argo-helm/** # Apache-2.0 | https://github.com/argoproj/argo-helm
 ghcr.io/armbian/ansi-hastebin # 组织级放行，未逐一核实：包数量过多，未能枚举核实（按 GitHub 使用记录缩小） | https://github.com/orgs/armbian/packages?visibility=public
 ghcr.io/armbian/apt-cacher-ng # 组织级放行，未逐一核实：包数量过多，未能枚举核实（按 GitHub 使用记录缩小） | https://github.com/orgs/armbian/packages?visibility=public
@@ -3257,6 +3518,7 @@ ghcr.io/armbian/website/www # 组织级放行，未逐一核实：包数量过�
 ghcr.io/astral-sh/** # MIT / Apache-2.0 / MPL-2.0 | https://github.com/orgs/astral-sh/packages?visibility=public
 ghcr.io/authzed/spicedb # Apache-2.0 | https://github.com/authzed/spicedb/blob/HEAD/LICENSE
 ghcr.io/authzed/spicedb-operator # Apache-2.0 | https://github.com/authzed/spicedb-operator/blob/HEAD/LICENSE
+ghcr.io/autowarefoundation/autoware # Apache-2.0（有条件：不含 -cuda 标签；未逐层核对） | https://github.com/autowarefoundation/autoware/blob/HEAD/LICENSE
 ghcr.io/axoflow/axocloudconnectors # 组织级放行，未逐一核实：部分镜像来自非公开仓库（按 GitHub 使用记录缩小） | https://github.com/orgs/axoflow/packages?visibility=public
 ghcr.io/axoflow/axoflow-idp # 组织级放行，未逐一核实：部分镜像来自非公开仓库（按 GitHub 使用记录缩小） | https://github.com/orgs/axoflow/packages?visibility=public
 ghcr.io/axoflow/axoflow-otel-collector # 组织级放行，未逐一核实：部分镜像来自非公开仓库（按 GitHub 使用记录缩小） | https://github.com/orgs/axoflow/packages?visibility=public
@@ -3292,12 +3554,22 @@ ghcr.io/clusterpedia-io/clusterpedia/* # 组织级放行，未逐一核实：sam
 ghcr.io/coder/** # 组织级放行，未逐一核实：部分包无源码或许可 | https://github.com/orgs/coder/packages?visibility=public
 ghcr.io/codex-team/codex.docs # Apache-2.0 | https://github.com/codex-team/codex.docs/blob/HEAD/LICENSE
 ghcr.io/containerd/nerdctl # Apache-2.0 | https://github.com/containerd/nerdctl/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/device-injector # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/differ # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/hook-injector # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/logger # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/network-device-injector # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/network-logger # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/template # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/ulimit-adjuster # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/containerd/nri/plugins/v010-adapter # Apache-2.0（未逐层核对） | https://github.com/containerd/nri/blob/HEAD/LICENSE
 ghcr.io/containerd/nydus-snapshotter # Apache-2.0 | https://github.com/containerd/nydus-snapshotter/blob/HEAD/LICENSE
 ghcr.io/containerd/stargz-snapshotter # Apache-2.0 | https://github.com/containerd/stargz-snapshotter/blob/HEAD/LICENSE
 ghcr.io/controlplaneio-fluxcd/charts/flux-operator # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/charts/blob/HEAD/LICENSE
 ghcr.io/controlplaneio-fluxcd/flux-operator # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/flux-operator/blob/HEAD/LICENSE
 ghcr.io/controlplaneio-fluxcd/flux-operator-manifests # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/flux-operator/blob/HEAD/LICENSE
 ghcr.io/coollabsio/coolify-helper # Apache-2.0 / MIT / AGPL-3.0 | https://github.com/coollabsio/coolify-helper/blob/HEAD/LICENSE
+ghcr.io/coqui-ai/tts # MPL-2.0（有条件：基于 NVIDIA CUDA 镜像，只允许作为增值衍生容器按 NVIDIA 容器许可分发） | https://github.com/coqui-ai/TTS/blob/HEAD/LICENSE.txt ; https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
 ghcr.io/corentinth/it-tools # GPL-3.0 | https://github.com/CorentinTh/it-tools/blob/HEAD/LICENSE
 ghcr.io/cowboysysop/pytest # MIT | https://github.com/cowboysysop/docker-pytest/blob/HEAD/LICENSE
 ghcr.io/crazy-max/fail2ban # MIT | https://github.com/crazy-max/docker-fail2ban/blob/HEAD/LICENSE
@@ -3382,6 +3654,7 @@ ghcr.io/dynamia-ai/vendor/charts # 组织级放行，未逐一核实：部分包
 ghcr.io/dynamia-ai/vendor/main # 组织级放行，未逐一核实：部分包无公开源码或许可（按 GitHub 使用记录缩小） | https://github.com/orgs/dynamia-ai/packages?visibility=public
 ghcr.io/easytier/easytier # LGPL-3.0 | https://github.com/EasyTier/EasyTier/blob/HEAD/LICENSE
 ghcr.io/edgestorage/* # Apache-2.0 | https://github.com/edgestorage?tab=packages
+ghcr.io/elastic/opentelemetry-demo # Apache-2.0（有条件：不含 frontend-tests 标签；未逐层核对） | https://github.com/elastic/opentelemetry-demo/blob/HEAD/LICENSE
 ghcr.io/elf-io/* # 组织级放行，未逐一核实：无法枚举 | https://github.com/elf-io?tab=packages
 ghcr.io/emqx/emqx-operator # Apache-2.0 | https://github.com/emqx/emqx-operator#license
 ghcr.io/esphome/esphome # MIT / GPL-3.0 / Apache-2.0 | https://github.com/esphome/esphome/blob/HEAD/LICENSE
@@ -3398,6 +3671,7 @@ ghcr.io/fluxcd/** # Apache-2.0 | https://github.com/orgs/fluxcd/packages?visibil
 ghcr.io/fullstorydev/grpcui # MIT | https://github.com/fullstorydev/grpcui/blob/HEAD/LICENSE
 ghcr.io/garethgeorge/backrest # GPL-3.0 | https://github.com/garethgeorge/backrest/blob/HEAD/LICENSE
 ghcr.io/gcwing/bitfun-relay-server # MIT | https://github.com/GCWing/BitFun/blob/HEAD/LICENSE
+ghcr.io/germondai/trawl # AGPL-3.0（有条件：内置 GeoLite2 数据库，须满足其分发条件） | https://github.com/germondai/trawl/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/gethomepage/homepage # GPL-3.0 | https://github.com/gethomepage/homepage/blob/HEAD/LICENSE
 ghcr.io/getpaseo/hub # Apache-2.0 | https://github.com/getpaseo/hub/blob/HEAD/LICENSE
 ghcr.io/getpaseo/paseo-relay # Apache-2.0 | https://github.com/getpaseo/paseo-relay/blob/HEAD/LICENSE
@@ -3407,6 +3681,8 @@ ghcr.io/getsentry/snuba # FSL-1.1-Apache（仅限非竞争用途的再分发） 
 ghcr.io/getsentry/symbolicator # FSL-1.1-MIT（仅限非竞争用途的再分发） | https://github.com/getsentry/symbolicator/blob/HEAD/LICENSE.md
 ghcr.io/getsentry/taskbroker # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/taskbroker/blob/HEAD/LICENSE.md
 ghcr.io/getsentry/vroom # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/vroom/blob/HEAD/LICENSE.md
+ghcr.io/ggerganov/llama.cpp # MIT（有条件：仅限不含 cuda、intel 等厂商 SDK 的标签；未逐层核对） | https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE
+ghcr.io/ggml-org/llama.cpp # MIT（有条件：仅限不含 cuda、intel 等厂商 SDK 的标签；未逐层核对） | https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE
 ghcr.io/github/github-mcp-server # MIT | https://github.com/github/github-mcp-server/blob/HEAD/LICENSE
 ghcr.io/go-rod/rod # MIT | https://github.com/go-rod/rod/blob/HEAD/LICENSE
 ghcr.io/goauthentik/ldap # MIT（不含 authentik/enterprise 企业代码；未逐层核对） | https://github.com/goauthentik/authentik/blob/HEAD/LICENSE
@@ -3528,6 +3804,7 @@ ghcr.io/huaweiclouddeveloper/cluster-api-huawei-controller # 组织级放行，�
 ghcr.io/huggingface/* # 组织级放行，未逐一核实：部分包无源码或许可，厂商 SDK 条款未核 | https://github.com/orgs/huggingface/packages?visibility=public
 ghcr.io/hwameistor/** # 组织级放行，未逐一核实：部分包没有关联源码 | https://github.com/orgs/hwameistor/packages?visibility=public
 ghcr.io/iflytek/** # Apache-2.0 | https://github.com/orgs/iflytek/packages?visibility=public
+ghcr.io/imagegenius/immich # GPL-3.0（有条件：含仅限非商业分发的 restic-proxy；-cuda 标签另含 NVIDIA CUDA 库） | https://github.com/imagegenius/docker-immich/blob/HEAD/LICENSE ; https://github.com/futo-org/backups/blob/HEAD/LICENSE
 ghcr.io/immich-app/immich-server # AGPL-3.0（未逐层核对） | https://github.com/immich-app/immich/blob/HEAD/LICENSE
 ghcr.io/immich-app/postgres # AGPL-3.0 | https://github.com/immich-app/base-images/blob/HEAD/LICENSE
 ghcr.io/imputnet/cobalt # AGPL-3.0 / CC-BY-NC-SA-4.0（有条件：web/ 仅限非商业分发并署名；品牌素材保留版权，按维护者决定放行） | https://github.com/imputnet/cobalt/blob/HEAD/LICENSE ; https://github.com/imputnet/cobalt/blob/HEAD/web/README.md
@@ -3547,6 +3824,10 @@ ghcr.io/k8snetworkplumbingwg/** # Apache-2.0 | https://github.com/orgs/k8snetwor
 ghcr.io/kagent-dev/kagent/controller # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
 ghcr.io/kagent-dev/kagent/golang-adk # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
 ghcr.io/kagent-dev/kagent/ui # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/khook/helm/khook # Apache-2.0（未逐层核对） | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/khook/khook # Apache-2.0（未逐层核对） | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kmcp/controller # Apache-2.0（未逐层核对） | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kmcp/helm/kmcp # Apache-2.0（未逐层核对） | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
 ghcr.io/kagenti/agent-examples/weather_service # 组织级放行，未逐一核实：无法枚举（按 GitHub 使用记录缩小） | https://github.com/orgs/kagenti/packages?visibility=public
 ghcr.io/kagenti/agent-examples/weather_tool # 组织级放行，未逐一核实：无法枚举（按 GitHub 使用记录缩小） | https://github.com/orgs/kagenti/packages?visibility=public
 ghcr.io/kagenti/bundle-service # 组织级放行，未逐一核实：无法枚举（按 GitHub 使用记录缩小） | https://github.com/orgs/kagenti/packages?visibility=public
@@ -3638,6 +3919,7 @@ ghcr.io/kube-vip/** # Apache-2.0 | https://github.com/orgs/kube-vip/packages
 ghcr.io/kubean-io/** # Apache-2.0 | https://github.com/orgs/kubean-io/packages
 ghcr.io/kubeflow/** # 组织级放行，未逐一核实：CUDA/Gaudi notebook 的厂商 SDK 条款未核 | https://github.com/orgs/kubeflow/packages?page=4
 ghcr.io/kyverno/** # Apache-2.0 | https://github.com/orgs/kyverno/packages
+ghcr.io/labring/fastgpt # LicenseRef-FastGPT-Open-Source（有条件：内置 GeoLite2 数据库，EULA 限制向第三方披露；FastGPT 附加条件禁止多租户 SaaS） | https://github.com/labring/FastGPT/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/labring/fastgpt-sandbox # FastGPT License（基于 Apache-2.0，附加条件不限制再分发） | https://github.com/labring/FastGPT/blob/v4.14.0/LICENSE
 ghcr.io/labring/lvscare # LicenseRef-Sealos-Sustainable-Use-1.0（有条件：仅限免费的非商业分发，并须附许可条款） | https://github.com/labring/sealos/blob/HEAD/LICENSE.md
 ghcr.io/libredb/libredb-studio # MIT / EPL-2.0 | https://github.com/libredb/libredb-studio/blob/HEAD/LICENSE
@@ -3667,16 +3949,26 @@ ghcr.io/modelcontextprotocol/inspector # Apache-2.0 / MIT | https://github.com/m
 ghcr.io/mosn/htnn-controller # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/mosn/packages
 ghcr.io/mosn/htnn-dev-tools # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/mosn/packages
 ghcr.io/mosn/htnn-proxy # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/mosn/packages
+ghcr.io/mostlygeek/llama-swap # MIT（有条件：仅限 cpu、vulkan 标签；未逐层核对） | https://github.com/mostlygeek/llama-swap/blob/HEAD/LICENSE.md
+ghcr.io/neptunehub/audiomuse-ai # AGPL-3.0（有条件：不含 -nvidia 标签；未逐层核对） | https://github.com/NeptuneHub/AudioMuse-AI/blob/HEAD/LICENSE
 ghcr.io/nextcloud-releases/* # 组织级放行，未逐一核实：部分镜像无源码，内容未核 | https://github.com/orgs/nextcloud-releases/packages
 ghcr.io/nicholas-fedor/watchtower # Apache-2.0 | https://github.com/nicholas-fedor/watchtower/blob/HEAD/LICENSE.md
 ghcr.io/nousresearch/* # 组织级放行，未逐一核实：看不到包列表 | https://github.com/orgs/NousResearch/packages
+ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
+ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
+ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-ebpf-profiler # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
+ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-k8s # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
+ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-otlp # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
 ghcr.io/open-telemetry/opentelemetry-go-instrumentation/* # Apache-2.0 | https://github.com/open-telemetry/opentelemetry-go-instrumentation/blob/HEAD/LICENSE
 ghcr.io/open-telemetry/opentelemetry-operator/* # Apache-2.0 | https://github.com/open-telemetry/opentelemetry-operator/blob/main/LICENSE
 ghcr.io/open-webui/mcpo # MIT | https://github.com/open-webui/mcpo/blob/main/LICENSE
 ghcr.io/open-webui/oikb # MIT | https://github.com/open-webui/oikb/blob/main/LICENSE
+ghcr.io/open-webui/open-terminal # MIT（有条件：仅限 -slim、-alpine 标签；未逐层核对） | https://github.com/open-webui/open-terminal/blob/HEAD/LICENSE
 ghcr.io/open-webui/open-webui # LicenseRef-Open-WebUI（有条件：不得移除品牌标识；CUDA 标签含 NVIDIA 组件，须满足其附带条件；未逐层核对） | https://github.com/open-webui/open-webui/blob/HEAD/LICENSE
+ghcr.io/open-webui/pipelines # MIT（有条件：不含 -cuda 标签；未逐层核对） | https://github.com/open-webui/pipelines/blob/HEAD/LICENSE
 ghcr.io/openai/** # Apache-2.0 / MIT | https://github.com/orgs/openai/packages
 ghcr.io/opencidn/** # Apache-2.0 / MIT | https://github.com/orgs/opencidn/packages
+ghcr.io/openclaw/openclaw # MIT（有条件：不含 -browser 标签；docker.io 同名镜像已按此放行；未逐层核对） | https://github.com/openclaw/openclaw/blob/HEAD/LICENSE
 ghcr.io/openfaas/classic-watchdog # MIT | https://github.com/openfaas/classic-watchdog/blob/master/LICENSE
 ghcr.io/openfaas/faas-cli # MIT | https://github.com/openfaas/faas-cli/blob/master/LICENSE
 ghcr.io/openfaas/of-watchdog # MIT | https://github.com/openfaas/of-watchdog/blob/master/LICENSE
@@ -3692,6 +3984,7 @@ ghcr.io/ot-container-kit/redis-operator # Apache-2.0（按 GitHub 使用记录�
 ghcr.io/ot-container-kit/redis-operator/redis-operator # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/ot-container-kit/packages
 ghcr.io/parkervcp/yolks # MIT | https://github.com/pelican-eggs/yolks/blob/HEAD/LICENSE.md
 ghcr.io/php/pie # BSD-3-Clause | https://github.com/php/pie/blob/HEAD/LICENSE.md
+ghcr.io/plankanban/planka # LicenseRef-PLANKA-Community（有条件：仅限免费的非商业分发，须附许可条款；含 .pe. 的专业版文件不在许可内） | https://github.com/plankanban/planka/blob/HEAD/LICENSE.md
 ghcr.io/project-hami/** # 组织级放行，未逐一核实：vllm-metax 无关联源码 | https://github.com/orgs/project-hami/packages
 ghcr.io/project-zot/** # 组织级放行，未逐一核实：test-images/ci-images 转存第三方软件，未核 | https://github.com/orgs/project-zot/packages?page=2
 ghcr.io/projectcontour/** # Apache-2.0 | https://github.com/orgs/projectcontour/packages
@@ -3706,6 +3999,7 @@ ghcr.io/rtsp/docker-mongosh # Apache-2.0（按 GitHub 使用记录缩小） | ht
 ghcr.io/rtsp/docker-net-tools # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/users/rtsp/packages
 ghcr.io/rtsp/docker-rtsp # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/users/rtsp/packages
 ghcr.io/run-ai/** # 组织级放行，未逐一核实：devcontainer 含 CUDA 头文件 | https://github.com/orgs/run-ai/packages
+ghcr.io/selvakn/gsm-sip-bridge # GPL-3.0（有条件：免责声明禁止商业部署） | https://github.com/selvakn/gsm-sip-bridge/blob/HEAD/LICENSE ; https://github.com/selvakn/gsm-sip-bridge/blob/HEAD/DISCLAIMER.md
 ghcr.io/seriousm4x/upsnap # MIT | https://github.com/seriousm4x/UpSnap/blob/HEAD/LICENSE
 ghcr.io/shipwright-io/** # Apache-2.0 | https://github.com/orgs/shipwright-io/packages
 ghcr.io/siderolabs/* # 组织级放行，未逐一核实：含 NVIDIA 专有扩展，再分发权未确认 | https://github.com/orgs/siderolabs/packages?q=nvidia
@@ -3718,11 +4012,13 @@ ghcr.io/siemens/sw360-frontend # EPL-2.0 | https://github.com/siemens/sw360-fron
 ghcr.io/siemens/wfx # Apache-2.0 | https://github.com/siemens/wfx/blob/main/LICENSE
 ghcr.io/sillytavern/sillytavern # AGPL-3.0 | https://github.com/SillyTavern/SillyTavern/blob/HEAD/LICENSE
 ghcr.io/songquanpeng/one-api # MIT | https://github.com/songquanpeng/one-api/blob/HEAD/LICENSE
+ghcr.io/speaches-ai/speaches # MIT（有条件：仅限 -cpu 标签；未逐层核对） | https://github.com/speaches-ai/speaches/blob/HEAD/LICENSE
 ghcr.io/spidernet-io/egressgateway-agent # Apache-2.0 | https://github.com/spidernet-io/egressgateway/blob/main/LICENSE
 ghcr.io/spidernet-io/egressgateway-controller # Apache-2.0 | https://github.com/spidernet-io/egressgateway/blob/main/LICENSE
 ghcr.io/spidernet-io/spiderpool/* # Apache-2.0 | https://github.com/spidernet-io/spiderpool/blob/main/LICENSE
 ghcr.io/spiffe/** # Apache-2.0 | https://github.com/orgs/spiffe/packages
 ghcr.io/spring-ai-alibaba/lynxe # Apache-2.0 | https://github.com/spring-ai-alibaba/Lynxe/blob/HEAD/LICENSE
+ghcr.io/sugarforever/peanut-shell # MIT（有条件：含 NVIDIA CUDA 库，须按 CUDA EULA 随应用原样分发） | https://github.com/sugarforever/peanut-shell/blob/HEAD/LICENSE ; https://docs.nvidia.com/cuda/eula/index.html
 ghcr.io/sumologic/sumologic-kafka-push # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/sumologic/packages
 ghcr.io/sumologic/tailing-sidecar # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/sumologic/packages
 ghcr.io/sumologic/tailing-sidecar-operator # Apache-2.0（按 GitHub 使用记录缩小） | https://github.com/orgs/sumologic/packages
@@ -3737,6 +4033,7 @@ ghcr.io/telepresenceio/* # Apache-2.0 | https://github.com/orgs/telepresenceio/p
 ghcr.io/thomiceli/opengist # AGPL-3.0 | https://github.com/thomiceli/opengist/blob/HEAD/LICENSE
 ghcr.io/timeplus-io/proton # Apache-2.0 | https://github.com/timeplus-io/proton/blob/develop/LICENSE
 ghcr.io/tiryoh/ros2-desktop-vnc # Apache-2.0 | https://github.com/Tiryoh/docker-ros2-desktop-vnc/blob/HEAD/jazzy/Dockerfile
+ghcr.io/umami-software/umami # MIT（有条件：内置 GeoLite2 数据库，须署名并按期删除旧版本） | https://github.com/umami-software/umami/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/unifabric-io/** # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/unifabric-io/packages
 ghcr.io/universaloj/uoj-db # MIT（按 GitHub 使用记录缩小） | https://github.com/orgs/universaloj/packages
 ghcr.io/universaloj/uoj-judger # MIT（按 GitHub 使用记录缩小） | https://github.com/orgs/universaloj/packages
@@ -3759,32 +4056,136 @@ ghcr.io/zalando/** # Apache-2.0 / MIT | https://github.com/orgs/zalando/packages
 ghcr.io/zammad/zammad # AGPL-3.0 | https://github.com/zammad/zammad/blob/HEAD/LICENSE
 ghcr.io/zitadel/** # AGPL-3.0 / Apache-2.0 / MIT | https://github.com/orgs/zitadel/packages
 k8s.gcr.io/** # 组织级放行，未逐一核实：顶层名称数百个，逐镜像许可未确认 | https://registry.k8s.io/v2/tags/list
+lscr.io/linuxserver/airsonic # GPL-3.0（未逐层核对） | https://github.com/airsonic/airsonic/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/apprise-api # MIT（未逐层核对） | https://github.com/caronc/apprise-api/blob/HEAD/LICENSE
+lscr.io/linuxserver/babybuddy # BSD-2-Clause（未逐层核对） | https://github.com/babybuddy/babybuddy/blob/HEAD/LICENSE
 lscr.io/linuxserver/bazarr # GPL-3.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/linuxserver/bazarr
+lscr.io/linuxserver/beets # MIT（未逐层核对） | https://github.com/beetbox/beets/blob/HEAD/LICENSE
+lscr.io/linuxserver/blender # GPL-3.0（未逐层核对） | https://github.com/blender/blender/blob/HEAD/COPYING
+lscr.io/linuxserver/booksonic-air # GPL-3.0（未逐层核对） | https://github.com/popeen/Booksonic-Air/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/bookstack # MIT（未逐层核对） | https://github.com/BookStackApp/BookStack/blob/HEAD/LICENSE
+lscr.io/linuxserver/calibre # GPL-3.0（未逐层核对） | https://github.com/kovidgoyal/calibre/blob/HEAD/LICENSE
+lscr.io/linuxserver/calibre-web # GPL-3.0（未逐层核对） | https://github.com/janeczku/calibre-web/blob/HEAD/LICENSE
+lscr.io/linuxserver/clarkson # MIT（未逐层核对） | https://github.com/linuxserver/Clarkson/blob/HEAD/LICENSE
+lscr.io/linuxserver/code-server # MIT（未逐层核对） | https://github.com/coder/code-server/blob/HEAD/LICENSE
+lscr.io/linuxserver/codimd # AGPL-3.0（未逐层核对） | https://github.com/hackmdio/codimd/blob/HEAD/LICENSE
+lscr.io/linuxserver/cops # GPL-2.0（未逐层核对） | https://github.com/mikespub-org/seblucas-cops/blob/HEAD/LICENSE
+lscr.io/linuxserver/couchpotato # GPL-3.0（未逐层核对） | https://github.com/CouchPotato/CouchPotatoServer/blob/HEAD/license.txt
+lscr.io/linuxserver/daapd # GPL-2.0（未逐层核对） | https://github.com/owntone/owntone-server/blob/HEAD/COPYING
+lscr.io/linuxserver/davos # MIT（未逐层核对） | https://github.com/linuxserver/davos/blob/HEAD/LICENSE
+lscr.io/linuxserver/ddclient # GPL-2.0（未逐层核对） | https://github.com/ddclient/ddclient/blob/HEAD/COPYING
+lscr.io/linuxserver/deluge # GPL-3.0（未逐层核对） | https://github.com/deluge-torrent/deluge/blob/HEAD/LICENSE
+lscr.io/linuxserver/dillinger # MIT（未逐层核对） | https://github.com/joemccann/dillinger/blob/HEAD/LICENSE
+lscr.io/linuxserver/diskover # Apache-2.0（未逐层核对） | https://github.com/diskoverdata/diskover-community/blob/HEAD/LICENSE
+lscr.io/linuxserver/dokuwiki # GPL-2.0（未逐层核对） | https://github.com/dokuwiki/dokuwiki/blob/HEAD/COPYING
+lscr.io/linuxserver/domoticz # GPL-3.0（未逐层核对） | https://github.com/domoticz/domoticz/blob/HEAD/License.txt
+lscr.io/linuxserver/doublecommander # GPL-2.0（未逐层核对） | https://github.com/doublecmd/doublecmd/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/duckdns # GPL-3.0（未逐层核对） | https://github.com/linuxserver/docker-duckdns/blob/HEAD/LICENSE
+lscr.io/linuxserver/embystat # MIT（未逐层核对） | https://github.com/mregni/EmbyStat/blob/HEAD/LICENSE
+lscr.io/linuxserver/freshrss # AGPL-3.0（未逐层核对） | https://github.com/FreshRSS/FreshRSS/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/grocy # MIT（未逐层核对） | https://github.com/grocy/grocy/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/guacd # Apache-2.0（未逐层核对） | https://github.com/apache/guacamole-server/blob/HEAD/LICENSE
+lscr.io/linuxserver/habridge # Apache-2.0（未逐层核对） | https://github.com/bwssytems/ha-bridge/blob/HEAD/LICENSE
+lscr.io/linuxserver/headphones # GPL-3.0（未逐层核对） | https://github.com/rembo10/headphones/blob/HEAD/LICENSE
+lscr.io/linuxserver/healthchecks # BSD-3-Clause（未逐层核对） | https://github.com/healthchecks/healthchecks/blob/HEAD/LICENSE
 lscr.io/linuxserver/heimdall # MIT（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/linuxserver/heimdall
+lscr.io/linuxserver/htpcmanager # MIT（未逐层核对） | https://github.com/HTPC-Manager/HTPC-Manager/blob/HEAD/LICENSE
+lscr.io/linuxserver/hydra # Apache-2.0（未逐层核对） | https://github.com/theotherp/nzbhydra/blob/HEAD/LICENSE
 lscr.io/linuxserver/jackett # GPL-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/jackett/tags
+lscr.io/linuxserver/jellyfin # GPL-2.0（未逐层核对） | https://github.com/jellyfin/jellyfin/blob/HEAD/LICENSE
+lscr.io/linuxserver/kometa # MIT（未逐层核对） | https://github.com/Kometa-Team/Kometa/blob/HEAD/LICENSE
+lscr.io/linuxserver/ldap-auth # BSD-2-Clause（未逐层核对） | https://github.com/nginxinc/nginx-ldap-auth/blob/HEAD/LICENSE
+lscr.io/linuxserver/letsencrypt # GPL-3.0（未逐层核对） | https://github.com/linuxserver/docker-swag/blob/HEAD/LICENSE
+lscr.io/linuxserver/librespeed # LGPL（未逐层核对） | https://github.com/librespeed/speedtest/blob/HEAD/LICENSE
 lscr.io/linuxserver/lidarr # GPL-3.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/lidarr/tags
+lscr.io/linuxserver/lychee # MIT（未逐层核对） | https://github.com/LycheeOrg/Lychee/blob/HEAD/LICENSE
+lscr.io/linuxserver/mariadb # GPL-2.0（未逐层核对） | https://github.com/MariaDB/server/blob/HEAD/COPYING
+lscr.io/linuxserver/medusa # GPL-3.0（未逐层核对） | https://github.com/pymedusa/Medusa/blob/HEAD/COPYING.txt
+lscr.io/linuxserver/minetest # LGPL-2.1（未逐层核对） | https://github.com/luanti-org/luanti/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/minisatip # GPL-2.0（未逐层核对） | https://github.com/catalinii/minisatip/blob/HEAD/COPYING
+lscr.io/linuxserver/mstream # GPL-3.0（未逐层核对） | https://github.com/IrosTheBeggar/mStream/blob/HEAD/LICENSE
+lscr.io/linuxserver/musicbrainz # GPL-2.0（未逐层核对） | https://github.com/metabrainz/musicbrainz-server/blob/HEAD/COPYING.md
+lscr.io/linuxserver/muximux # GPL-2.0（未逐层核对） | https://github.com/mescon/Muximux/blob/HEAD/LICENSE
+lscr.io/linuxserver/mylar # GPL-3.0（未逐层核对） | https://github.com/evilhero/mylar/blob/HEAD/LICENSE
+lscr.io/linuxserver/mylar3 # GPL-3.0（未逐层核对） | https://github.com/mylar3/mylar3/blob/HEAD/LICENSE
+lscr.io/linuxserver/mysql-workbench # GPL-2.0（未逐层核对） | https://github.com/mysql/mysql-workbench/blob/HEAD/License.txt
+lscr.io/linuxserver/netbootxyz # Apache-2.0（未逐层核对） | https://github.com/netbootxyz/netboot.xyz/blob/HEAD/LICENSE
+lscr.io/linuxserver/nextcloud # AGPL-3.0（未逐层核对） | https://github.com/nextcloud/server/blob/HEAD/COPYING
 lscr.io/linuxserver/nginx # BSD-2-Clause（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/nginx/tags
+lscr.io/linuxserver/nzbget # GPL-2.0（未逐层核对） | https://github.com/nzbgetcom/nzbget/blob/HEAD/COPYING
+lscr.io/linuxserver/nzbhydra2 # GPL-3.0（未逐层核对） | https://github.com/theotherp/nzbhydra2/blob/HEAD/LICENSE
+lscr.io/linuxserver/ombi # GPL-2.0（未逐层核对） | https://github.com/Ombi-app/Ombi/blob/HEAD/LICENSE
+lscr.io/linuxserver/openssh-server # GPL-3.0（未逐层核对） | https://github.com/linuxserver/docker-openssh-server/blob/HEAD/LICENSE
+lscr.io/linuxserver/overseerr # MIT（未逐层核对） | https://github.com/sct/overseerr/blob/HEAD/LICENSE
+lscr.io/linuxserver/papermerge # Apache-2.0（未逐层核对） | https://github.com/ciur/papermerge/blob/HEAD/LICENSE
+lscr.io/linuxserver/phpmyadmin # GPL-2.0（未逐层核对） | https://github.com/phpmyadmin/phpmyadmin/blob/HEAD/LICENSE
+lscr.io/linuxserver/piwigo # GPL-2.0（未逐层核对） | https://github.com/Piwigo/Piwigo/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/projectsend # GPL-2.0（未逐层核对） | https://github.com/projectsend/projectsend/blob/HEAD/LICENSE
 lscr.io/linuxserver/prowlarr # GPL-3.0-only（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/prowlarr/
+lscr.io/linuxserver/pwndrop # GPL-3.0（未逐层核对） | https://github.com/kgretzky/pwndrop/blob/HEAD/LICENSE
+lscr.io/linuxserver/pydio # AGPL-3.0（未逐层核对） | https://github.com/pydio/pydio-core/blob/HEAD/LICENSE
+lscr.io/linuxserver/pyload # AGPL-3.0（未逐层核对） | https://github.com/pyload/pyload/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/pyload-ng # AGPL-3.0（未逐层核对） | https://github.com/pyload/pyload/blob/HEAD/LICENSE.md
 lscr.io/linuxserver/qbittorrent # GPL-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/qbittorrent/tags
+lscr.io/linuxserver/quassel-core # GPL-2.0 / GPL-3.0（未逐层核对） | https://github.com/quassel/quassel/blob/HEAD/COPYING
 lscr.io/linuxserver/radarr # GPL-3.0-only（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/radarr/
+lscr.io/linuxserver/raneto # MIT（未逐层核对） | https://github.com/ryanlelek/Raneto/blob/HEAD/LICENSE
+lscr.io/linuxserver/readarr # GPL-3.0（未逐层核对） | https://github.com/Readarr/Readarr/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/remmina # GPL-2.0（未逐层核对） | https://github.com/FreeRDP/Remmina/blob/HEAD/LICENSE
+lscr.io/linuxserver/requestrr # MIT（未逐层核对） | https://github.com/darkalfx/requestrr/blob/HEAD/LICENSE
+lscr.io/linuxserver/rutorrent # GPL-3.0（未逐层核对） | https://github.com/Novik/ruTorrent/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/sabnzbd # GPL-2.0（未逐层核对） | https://github.com/sabnzbd/sabnzbd/blob/HEAD/LICENSE.txt
+lscr.io/linuxserver/scrutiny # MIT（未逐层核对） | https://github.com/AnalogJ/scrutiny/blob/HEAD/LICENSE
+lscr.io/linuxserver/sickchill # GPL-3.0（未逐层核对） | https://github.com/SickChill/SickChill/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/sickgear # GPL-3.0（未逐层核对） | https://github.com/SickGear/SickGear/blob/HEAD/COPYING.txt
+lscr.io/linuxserver/smokeping # GPL-2.0（未逐层核对） | https://github.com/oetiker/SmokePing/blob/HEAD/LICENSE
+lscr.io/linuxserver/snapdrop # GPL-3.0（未逐层核对） | https://github.com/RobinLinus/snapdrop/blob/HEAD/LICENSE
+lscr.io/linuxserver/snipe-it # AGPL-3.0（未逐层核对） | https://github.com/grokability/snipe-it/blob/HEAD/LICENSE
+lscr.io/linuxserver/socket-proxy # GPL-3.0（未逐层核对） | https://github.com/linuxserver/docker-socket-proxy/blob/HEAD/LICENSE
 lscr.io/linuxserver/sonarr # GPL-3.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/linuxserver/sonarr
 lscr.io/linuxserver/swag # GPL-3.0-only（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/swag/
+lscr.io/linuxserver/synclounge # MIT（未逐层核对） | https://github.com/synclounge/synclounge/blob/HEAD/LICENSE
 lscr.io/linuxserver/syncthing # MPL-2.0（复审未见禁止内容，未逐层核对） | https://hub.docker.com/r/linuxserver/syncthing
+lscr.io/linuxserver/syslog-ng # GPL-2.0 / LGPL-2.1（未逐层核对） | https://github.com/syslog-ng/syslog-ng/blob/HEAD/COPYING
+lscr.io/linuxserver/taisun # WTFPL（未逐层核对） | https://github.com/Taisun-Docker/taisun/blob/HEAD/LICENSE
 lscr.io/linuxserver/tautulli # GPL-3.0-only（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/tautulli/
+lscr.io/linuxserver/thelounge # MIT（未逐层核对） | https://github.com/thelounge/thelounge/blob/HEAD/LICENSE
 lscr.io/linuxserver/transmission # GPL-2.0-or-later（复审未见禁止内容，未逐层核对） | https://hub.docker.com/v2/repositories/linuxserver/transmission/
+lscr.io/linuxserver/tvheadend # GPL-3.0（未逐层核对） | https://github.com/tvheadend/tvheadend/blob/HEAD/LICENSE.md
+lscr.io/linuxserver/webtop # GPL-3.0（未逐层核对） | https://github.com/linuxserver/docker-webtop/blob/HEAD/LICENSE
+lscr.io/linuxserver/wikijs # AGPL-3.0（未逐层核对） | https://github.com/requarks/wiki/blob/HEAD/LICENSE
+lscr.io/linuxserver/wireguard # GPL-2.0（未逐层核对） | https://github.com/WireGuard/wireguard-tools/blob/HEAD/COPYING
+lscr.io/linuxserver/wireshark # GPL-2.0（未逐层核对） | https://github.com/wireshark/wireshark/blob/HEAD/COPYING
+lscr.io/linuxserver/yq # MIT（未逐层核对） | https://github.com/mikefarah/yq/blob/HEAD/LICENSE
+lscr.io/linuxserver/znc # Apache-2.0（未逐层核对） | https://github.com/znc/znc/blob/HEAD/LICENSE
 mcr.microsoft.com/azure-cli # MIT | https://raw.githubusercontent.com/Azure/azure-cli/HEAD/LICENSE
 mcr.microsoft.com/azure-powershell # 未确认：仓库根 LICENSE.txt 为微软软件许可条款 与镜像内模块许可关系未核实 | https://raw.githubusercontent.com/Azure/azure-powershell/HEAD/LICENSE.txt
 mcr.microsoft.com/azurelinux/** # MIT 及各软件包开源许可 | https://raw.githubusercontent.com/microsoft/azurelinux/HEAD/LICENSE
 mcr.microsoft.com/cbl-mariner/** # 未确认：软件包开源 但镜像内附 EULA-Container.txt 其条款未能取得 | https://mcr.microsoft.com/v2/cbl-mariner/base/pytorch/manifests/2
+mcr.microsoft.com/containernetworking/azure-cni # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/azure-container-networking/blob/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/azure-cni-manager # MIT | https://raw.githubusercontent.com/Azure/azure-container-networking/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/azure-cns # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/azure-container-networking/blob/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/azure-ip-masq-merger # MIT | https://raw.githubusercontent.com/Azure/azure-container-networking/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/azure-ipam # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/azure-container-networking/blob/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/azure-iptables-monitor # MIT | https://raw.githubusercontent.com/Azure/azure-container-networking/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/azure-npm # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/azure-container-networking/blob/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/cni-dropgz # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/azure-container-networking/blob/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/ipv6-hp-bpf # MIT | https://raw.githubusercontent.com/Azure/azure-container-networking/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/kubectl-retina # MIT | https://raw.githubusercontent.com/microsoft/retina/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/kubectl-shell-retina # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/microsoft/retina/blob/HEAD/LICENSE
+mcr.microsoft.com/containernetworking/retina-agent # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/microsoft/retina/blob/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/retina-init # MIT | https://raw.githubusercontent.com/microsoft/retina/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/retina-operator # MIT | https://raw.githubusercontent.com/microsoft/retina/HEAD/LICENSE
 mcr.microsoft.com/containernetworking/retina-shell # MIT | https://raw.githubusercontent.com/microsoft/retina/HEAD/LICENSE
 mcr.microsoft.com/daprio/charts/dapr # Apache-2.0 | https://raw.githubusercontent.com/dapr/dapr/HEAD/LICENSE
+mcr.microsoft.com/daprio/dapr # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/daprd # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/dashboard # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/injector # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/operator # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/placement # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/scheduler # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
+mcr.microsoft.com/daprio/sentry # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dapr/dapr/blob/HEAD/LICENSE
 mcr.microsoft.com/devcontainers/anaconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/devcontainers/anaconda/tags/list
 mcr.microsoft.com/devcontainers/base # MIT | https://raw.githubusercontent.com/devcontainers/images/HEAD/LICENSE
 mcr.microsoft.com/devcontainers/cpp # MIT | https://raw.githubusercontent.com/devcontainers/images/HEAD/LICENSE
@@ -3805,13 +4206,17 @@ mcr.microsoft.com/dotnet/aspnet # MIT（有条件：仅限 Linux 标签；Window
 mcr.microsoft.com/dotnet/monitor # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
 mcr.microsoft.com/dotnet/monitor/base # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/aspire-dashboard # MIT | https://raw.githubusercontent.com/dotnet/aspire/HEAD/LICENSE.TXT
+mcr.microsoft.com/dotnet/nightly/aspnet # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/monitor # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/monitor/base # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/reverse-proxy # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
+mcr.microsoft.com/dotnet/nightly/runtime # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/runtime-deps # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
+mcr.microsoft.com/dotnet/nightly/sdk # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/dotnet/nightly/yarp # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
 mcr.microsoft.com/dotnet/runtime # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/dotnet/runtime-deps # MIT | https://raw.githubusercontent.com/dotnet/dotnet-docker/HEAD/LICENSE
+mcr.microsoft.com/dotnet/samples # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/dotnet/sdk # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层） | https://github.com/dotnet/dotnet-docker/blob/HEAD/LICENSE
 mcr.microsoft.com/k8s/aad-pod-identity/demo # MIT | https://raw.githubusercontent.com/Azure/aad-pod-identity/HEAD/LICENSE
 mcr.microsoft.com/k8s/aad-pod-identity/identityvalidator # MIT | https://raw.githubusercontent.com/Azure/aad-pod-identity/HEAD/LICENSE
@@ -3819,8 +4224,12 @@ mcr.microsoft.com/k8s/aad-pod-identity/mic # MIT | https://raw.githubusercontent
 mcr.microsoft.com/k8s/aad-pod-identity/nmi # MIT | https://raw.githubusercontent.com/Azure/aad-pod-identity/HEAD/LICENSE
 mcr.microsoft.com/k8s/asohelmchart # MIT | https://raw.githubusercontent.com/Azure/azure-service-operator/HEAD/LICENSE
 mcr.microsoft.com/k8s/azureserviceoperator # MIT | https://raw.githubusercontent.com/Azure/azure-service-operator/HEAD/LICENSE
+mcr.microsoft.com/k8s/core/pause # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+mcr.microsoft.com/k8s/csi/azuredisk-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azuredisk-csi-driver/blob/HEAD/LICENSE
+mcr.microsoft.com/k8s/csi/azurefile-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azurefile-csi-driver/blob/HEAD/LICENSE
 mcr.microsoft.com/k8s/csi/blob-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/blob-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/k8s/csi/nfs-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/csi-driver-nfs/HEAD/LICENSE
+mcr.microsoft.com/k8s/csi/smb-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/csi-driver-smb/blob/HEAD/LICENSE
 mcr.microsoft.com/openjdk/jdk # GPL-2.0-with-classpath-exception | https://raw.githubusercontent.com/microsoft/openjdk-docker/HEAD/README.md
 mcr.microsoft.com/oss/appscode/guard # Apache-2.0 | https://raw.githubusercontent.com/appscode/guard/HEAD/LICENSE
 mcr.microsoft.com/oss/appscode/haproxy # 未确认：打包来源与许可未核实 | https://mcr.microsoft.com/v2/oss/appscode/haproxy/tags/list
@@ -3836,6 +4245,7 @@ mcr.microsoft.com/oss/azure/aad-pod-managed-identity/webhook # MIT | https://raw
 mcr.microsoft.com/oss/azure/kms/keyvault # MIT | https://raw.githubusercontent.com/Azure/kubernetes-kms/HEAD/LICENSE
 mcr.microsoft.com/oss/azure/secrets-store/canary/preview/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/canary/preview/provider-azure-arc/tags/list
 mcr.microsoft.com/oss/azure/secrets-store/preview/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/preview/provider-azure-arc/tags/list
+mcr.microsoft.com/oss/azure/secrets-store/provider-azure # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/secrets-store-csi-driver-provider-azure/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/azure/secrets-store/provider-azure-arc-conformance # MIT | https://raw.githubusercontent.com/Azure/secrets-store-csi-driver-provider-azure/HEAD/LICENSE
 mcr.microsoft.com/oss/azure/secrets-store/stable/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/stable/provider-azure-arc/tags/list
 mcr.microsoft.com/oss/azure/workload-identity/proxy # MIT | https://raw.githubusercontent.com/Azure/azure-workload-identity/HEAD/LICENSE
@@ -3858,12 +4268,14 @@ mcr.microsoft.com/oss/eraser/collector # Apache-2.0（按 GitHub 使用记录缩
 mcr.microsoft.com/oss/eraser/remover # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/eraser-dev/eraser/HEAD/LICENSE
 mcr.microsoft.com/oss/etcd-io/etcd # Apache-2.0 | https://raw.githubusercontent.com/etcd-io/etcd/HEAD/LICENSE
 mcr.microsoft.com/oss/flannel-io/flannel # Apache-2.0 | https://raw.githubusercontent.com/flannel-io/flannel/HEAD/LICENSE
+mcr.microsoft.com/oss/fluent/fluent-bit # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/fluent/fluent-bit/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/fluent/fluentd-kubernetes-daemonset-azureblob # Apache-2.0 | https://raw.githubusercontent.com/fluent/fluentd-kubernetes-daemonset/HEAD/LICENSE
 mcr.microsoft.com/oss/fluxcd/helm-controller # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/fluxcd/flux/HEAD/LICENSE
 mcr.microsoft.com/oss/fluxcd/kustomize-controller # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/fluxcd/flux/HEAD/LICENSE
 mcr.microsoft.com/oss/fluxcd/notification-controller # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/fluxcd/flux/HEAD/LICENSE
 mcr.microsoft.com/oss/fluxcd/source-controller # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/fluxcd/flux/HEAD/LICENSE
 mcr.microsoft.com/oss/getporter/** # Apache-2.0 | https://raw.githubusercontent.com/getporter/porter/HEAD/LICENSE
+mcr.microsoft.com/oss/go/microsoft/golang # BSD-3-Clause（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/microsoft/go/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/grafana/grafana # AGPL-3.0 | https://raw.githubusercontent.com/grafana/grafana/HEAD/LICENSE
 mcr.microsoft.com/oss/grafana/grafana-image-renderer # 未确认：内含下载的浏览器内核 来源未核实 | https://mcr.microsoft.com/v2/oss/grafana/grafana-image-renderer/tags/list
 mcr.microsoft.com/oss/helmchart/istio/** # Apache-2.0 | https://raw.githubusercontent.com/istio/istio/HEAD/LICENSE
@@ -3882,13 +4294,19 @@ mcr.microsoft.com/oss/kube-vip/kube-vip # Apache-2.0 | https://raw.githubusercon
 mcr.microsoft.com/oss/kubeguard/guard # Apache-2.0 | https://raw.githubusercontent.com/kubeguard/guard/HEAD/LICENSE
 mcr.microsoft.com/oss/kubereboot/kured # Apache-2.0 | https://raw.githubusercontent.com/kubereboot/kured/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/azdiskschedulerextender-csi # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/kubernetes-csi/azdiskschedulerextender-csi/tags/list
+mcr.microsoft.com/oss/kubernetes-csi/azuredisk-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azuredisk-csi-driver/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes-csi/azurefile-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azurefile-csi-driver/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/azurelustre-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/azurelustre-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/blob-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/blob-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/csi-attacher # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-attacher/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/csi-cluster-driver-registrar # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/cluster-driver-registrar/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes-csi/csi-driver-smb # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/csi-driver-smb/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes-csi/csi-node-driver-registrar # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/node-driver-registrar/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/csi-provisioner # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-provisioner/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/csi-resizer # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-resizer/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/csi-snapshotter # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-snapshotter/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes-csi/livenessprobe # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/livenessprobe/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes-csi/secrets-store/driver # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/secrets-store-csi-driver/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/secrets-store/driver-crds # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/secrets-store-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes-csi/snapshot-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-snapshotter/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/apiserver-network-proxy/agent # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/apiserver-network-proxy/HEAD/LICENSE
@@ -3900,6 +4318,8 @@ mcr.microsoft.com/oss/kubernetes/autoscaler/vpa-admission-controller # Apache-2.
 mcr.microsoft.com/oss/kubernetes/autoscaler/vpa-recommender # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/autoscaler/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/autoscaler/vpa-updater # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/autoscaler/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/azure-cloud-controller-manager # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cloud-provider-azure/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes/azure-cloud-node-manager # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/cloud-provider-azure/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes/azure-health-probe-proxy # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/cloud-provider-azure/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/cloud-controller-manager # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/cluster-api-azure-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api-provider-azure/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/cluster-api-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api/HEAD/LICENSE
@@ -3931,11 +4351,13 @@ mcr.microsoft.com/oss/kubernetes/kube-scheduler # Apache-2.0 | https://raw.githu
 mcr.microsoft.com/oss/kubernetes/kube-state-metrics # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kube-state-metrics/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/kubeadm-bootstrap-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/kubeadm-control-plane-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes/kubectl # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/kubernetes-dashboard # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/dashboard/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/local-volume-provisioner # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/metrics-scraper # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/dashboard/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/metrics-server # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/metrics-server/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/node-problem-detector # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/node-problem-detector/HEAD/LICENSE
+mcr.microsoft.com/oss/kubernetes/pause # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/rescheduler # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/tiller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/kubernetes/windows-gmsa-webhook # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
@@ -3991,16 +4413,20 @@ mcr.microsoft.com/oss/v2/argoprojlabs/argocd-extension-installer # Apache-2.0 | 
 mcr.microsoft.com/oss/v2/azure/ip-masq-agent-v2 # Apache-2.0 | https://raw.githubusercontent.com/Azure/ip-masq-agent-v2/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/azure/kms/keyvault # MIT | https://raw.githubusercontent.com/Azure/kubernetes-kms/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/azure/kube-egress-gateway/** # MIT | https://raw.githubusercontent.com/Azure/kube-egress-gateway/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/azure/kubelogin # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/kubelogin/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/azure/secrets-store/provider-azure # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/Azure/secrets-store-csi-driver-provider-azure/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/azure/workload-identity/proxy # MIT | https://raw.githubusercontent.com/Azure/azure-workload-identity/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/azure/workload-identity/proxy-init # MIT | https://raw.githubusercontent.com/Azure/azure-workload-identity/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/azure/workload-identity/webhook # MIT | https://raw.githubusercontent.com/Azure/azure-workload-identity/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/cadvisor/cadvisor # Apache-2.0 | https://raw.githubusercontent.com/google/cadvisor/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/calico/apiserver # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/calico # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
+mcr.microsoft.com/oss/v2/calico/cni # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/csi # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/ctl # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/key-cert-provisioner # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/kube-controllers # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
+mcr.microsoft.com/oss/v2/calico/node # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/node-driver-registrar # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/pod2daemon-flexvol # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
 mcr.microsoft.com/oss/v2/calico/third-party-cni-plugins # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/HEAD/LICENSE.md
@@ -4017,8 +4443,10 @@ mcr.microsoft.com/oss/v2/descheduler/descheduler # Apache-2.0 | https://raw.gith
 mcr.microsoft.com/oss/v2/dexidp/dex # Apache-2.0 | https://raw.githubusercontent.com/dexidp/dex/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/docker/registry # Apache-2.0 | https://raw.githubusercontent.com/distribution/distribution/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/envoyproxy/** # Apache-2.0 | https://raw.githubusercontent.com/envoyproxy/envoy/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/eraser/collector # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/eraser-dev/eraser/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/eraser/eraser-manager # Apache-2.0 | https://raw.githubusercontent.com/eraser-dev/eraser/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/eraser/eraser-trivy-scanner # Apache-2.0 | https://raw.githubusercontent.com/eraser-dev/eraser/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/eraser/remover # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/eraser-dev/eraser/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/etcd-io/etcd # Apache-2.0 | https://raw.githubusercontent.com/etcd-io/etcd/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/eviction-autoscaler/eviction-autoscaler # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/v2/eviction-autoscaler/eviction-autoscaler/tags/list
 mcr.microsoft.com/oss/v2/flannel-io/** # Apache-2.0 | https://raw.githubusercontent.com/flannel-io/cni-plugin/HEAD/LICENSE
@@ -4049,13 +4477,19 @@ mcr.microsoft.com/oss/v2/kubeflow/mpi-operator # Apache-2.0 | https://raw.github
 mcr.microsoft.com/oss/v2/kubeguard/guard # Apache-2.0 | https://raw.githubusercontent.com/kubeguard/guard/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kuberay/operator # Apache-2.0 | https://raw.githubusercontent.com/ray-project/kuberay/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubereboot/kured # Apache-2.0 | https://raw.githubusercontent.com/kubereboot/kured/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/azuredisk-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azuredisk-csi-driver/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/azurefile-csi # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/azurefile-csi-driver/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/azurelustre-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/azurelustre-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/blob-csi # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/blob-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/csi-attacher # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-attacher/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/csi-driver-nfs # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/csi-driver-nfs/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/csi-driver-smb # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/csi-driver-smb/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/csi-node-driver-registrar # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/node-driver-registrar/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/csi-provisioner # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-provisioner/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/csi-resizer # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-resizer/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/csi-snapshotter # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-snapshotter/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/livenessprobe # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-csi/livenessprobe/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes-csi/secrets-store/driver # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/secrets-store-csi-driver/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/secrets-store/driver-crds # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/secrets-store-csi-driver/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-csi/snapshot-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/external-snapshotter/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes-dns/k8s-dns-node-cache # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/dns/HEAD/LICENSE
@@ -4070,6 +4504,8 @@ mcr.microsoft.com/oss/v2/kubernetes/autoscaler/vpa-recommender # Apache-2.0 | ht
 mcr.microsoft.com/oss/v2/kubernetes/autoscaler/vpa-updater # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/autoscaler/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/azure-acr-credential-provider-sysext # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/azure-cloud-controller-manager # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cloud-provider-azure/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes/azure-cloud-node-manager # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/cloud-provider-azure/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes/azure-health-probe-proxy # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes-sigs/cloud-provider-azure/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/cluster-api-azure-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api-provider-azure/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/cluster-api-controller # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/cluster-api-operator # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/cluster-api-operator/HEAD/LICENSE
@@ -4080,6 +4516,7 @@ mcr.microsoft.com/oss/v2/kubernetes/external-dns # Apache-2.0 | https://raw.gith
 mcr.microsoft.com/oss/v2/kubernetes/ip-masq-agent # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/ip-masq-agent/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kube-apiserver # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kube-controller-manager # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes/kube-proxy # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kube-rbac-proxy # Apache-2.0 | https://raw.githubusercontent.com/brancz/kube-rbac-proxy/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kube-scheduler # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kube-state-metrics # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kube-state-metrics/HEAD/LICENSE
@@ -4089,6 +4526,8 @@ mcr.microsoft.com/oss/v2/kubernetes/kubectl # Apache-2.0 | https://raw.githubuse
 mcr.microsoft.com/oss/v2/kubernetes/kubectl-sysext # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/kubelet-sysext # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/metrics-server # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/metrics-server/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes/node-problem-detector # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/node-problem-detector/blob/HEAD/LICENSE
+mcr.microsoft.com/oss/v2/kubernetes/pause # Apache-2.0（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/windows-gmsa-webhook # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kubernetes/windows-host-process-containers-base-image # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/LICENSE
 mcr.microsoft.com/oss/v2/kueue/kueue # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/kubernetes-sigs/kueue/HEAD/LICENSE
@@ -4157,6 +4596,11 @@ mcr.microsoft.com/oss/v2/whereabouts/whereabouts # Apache-2.0 | https://raw.gith
 mcr.microsoft.com/oss/victoriametrics/** # Apache-2.0 | https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/HEAD/LICENSE
 mcr.microsoft.com/oss/virtual-kubelet/** # Apache-2.0 | https://raw.githubusercontent.com/virtual-kubelet/virtual-kubelet/HEAD/LICENSE
 mcr.microsoft.com/oss/weaveworks/kured # Apache-2.0 | https://raw.githubusercontent.com/kubereboot/kured/HEAD/LICENSE
+mcr.microsoft.com/playwright # Apache-2.0（有条件：仅限 1.56 及更早；1.57 起内置 Chrome for Testing；未逐层核对） | https://github.com/microsoft/playwright/blob/HEAD/LICENSE
+mcr.microsoft.com/playwright/dotnet # Apache-2.0（有条件：仅限 1.56 及更早；1.57 起内置 Chrome for Testing；未逐层核对） | https://github.com/microsoft/playwright/blob/HEAD/LICENSE
+mcr.microsoft.com/playwright/java # Apache-2.0（有条件：仅限 1.56 及更早；1.57 起内置 Chrome for Testing；未逐层核对） | https://github.com/microsoft/playwright/blob/HEAD/LICENSE
+mcr.microsoft.com/playwright/python # Apache-2.0（有条件：仅限 1.56 及更早；1.57 起内置 Chrome for Testing；未逐层核对） | https://github.com/microsoft/playwright/blob/HEAD/LICENSE
+mcr.microsoft.com/powershell # MIT（有条件：仅限 Linux 标签；Windows 标签含微软专有基础层；未逐层核对） | https://github.com/PowerShell/PowerShell-Docker/blob/HEAD/LICENSE.txt
 mcr.microsoft.com/vscode/devcontainers/anaconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/vscode/devcontainers/anaconda/tags/list
 mcr.microsoft.com/vscode/devcontainers/base # MIT | https://raw.githubusercontent.com/devcontainers/images/HEAD/LICENSE
 mcr.microsoft.com/vscode/devcontainers/cpp # MIT | https://raw.githubusercontent.com/devcontainers/images/HEAD/LICENSE
@@ -4190,6 +4634,7 @@ public.ecr.aws/datadog/cluster-agent # Apache-2.0 | https://github.com/DataDog/d
 public.ecr.aws/datadog/dogstatsd # Apache-2.0 | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
 public.ecr.aws/datadog/operator # Apache-2.0 | https://github.com/DataDog/datadog-operator/blob/main/LICENSE
 public.ecr.aws/docker/library/adminer # Apache-2.0 / GPL-2.0-only | https://raw.githubusercontent.com/vrana/adminer/master/LICENSE
+public.ecr.aws/docker/library/aerospike # AGPL-3.0（有条件：仅限 ce- 标签；未逐层核对） | https://github.com/aerospike/aerospike-server/blob/HEAD/LICENSE
 public.ecr.aws/docker/library/almalinux # GPL-2.0-only | https://almalinux.org/p/the-almalinux-os-licensing-policy/
 public.ecr.aws/docker/library/alpine # MIT | https://raw.githubusercontent.com/alpinelinux/docker-alpine/master/LICENSE
 public.ecr.aws/docker/library/alt # GPL-2.0-only | https://raw.githubusercontent.com/alt-cloud/docker-brew-alt/master/LICENSE
@@ -4248,6 +4693,7 @@ public.ecr.aws/docker/library/hitch # BSD-2-Clause | https://raw.githubuserconte
 public.ecr.aws/docker/library/httpd # Apache-2.0 | https://raw.githubusercontent.com/apache/httpd/trunk/LICENSE
 public.ecr.aws/docker/library/hylang # MIT（有条件：仅限 Linux 平台; Windows 标签含微软专有基础层, 其补充许可只允许作为自己的合成镜像的一部分分发） | https://raw.githubusercontent.com/hylang/hy/master/LICENSE
 public.ecr.aws/docker/library/ibm-semeru-runtimes # GPL-2.0-only WITH Classpath-exception-2.0 | https://raw.githubusercontent.com/docker-library/docs/master/ibm-semeru-runtimes/license.md
+public.ecr.aws/docker/library/influxdb # MIT / Apache-2.0（有条件：不含 data、meta、enterprise 标签；未逐层核对） | https://github.com/influxdata/influxdb/blob/HEAD/LICENSE-MIT
 public.ecr.aws/docker/library/irssi # GPL-2.0-or-later | https://raw.githubusercontent.com/irssi/irssi/master/COPYING
 public.ecr.aws/docker/library/jetty # EPL-2.0 / Apache-2.0 | https://raw.githubusercontent.com/jetty/jetty.project/jetty-12.1.x/LICENSE
 public.ecr.aws/docker/library/jobber # MIT | https://raw.githubusercontent.com/dshearer/jobber/master/LICENSE
@@ -4262,6 +4708,7 @@ public.ecr.aws/docker/library/logstash # Elastic-2.0 / Apache-2.0（有条件：
 public.ecr.aws/docker/library/mageia # GPL-2.0-or-later | https://www.mageia.org/en/about/license/
 public.ecr.aws/docker/library/mariadb # GPL-2.0-only | https://raw.githubusercontent.com/MariaDB/server/main/COPYING
 public.ecr.aws/docker/library/matomo # GPL-3.0-or-later | https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/LEGALNOTICE
+public.ecr.aws/docker/library/maven # Apache-2.0（有条件：不含 ibmjava 标签；未逐层核对） | https://github.com/carlossg/docker-maven/blob/HEAD/LICENSE
 public.ecr.aws/docker/library/mediawiki # GPL-2.0-or-later | https://raw.githubusercontent.com/wikimedia/mediawiki/master/COPYING
 public.ecr.aws/docker/library/memcached # BSD-3-Clause | https://github.com/memcached/memcached/blob/master/LICENSE
 public.ecr.aws/docker/library/mongo # SSPL-1.0（有条件：含 windows 标签（基于微软 Windows 基础层，不可随意再分发），仅限 Linux 变体） | https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt
@@ -4361,7 +4808,9 @@ quay.io/coreos/* # 组织级放行，未逐一核实：含商业产品 Tectonic 
 quay.io/csiaddons/k8s-sidecar # Apache-2.0 | https://github.com/csi-addons/kubernetes-csi-addons/blob/HEAD/build/Containerfile.sidecar
 quay.io/external_storage/* # 组织级放行，未逐一核实：部分 tag 含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/frrouting/frr # GPL-2.0 | https://github.com/FRRouting/frr/blob/HEAD/docker/alpine/Dockerfile
+quay.io/go-skynet/local-ai # MIT（有条件：GPU 标签内置 CUDA、oneAPI 等厂商库，须遵守厂商再分发条款；CPU 标签无此限制；未逐层核对） | https://github.com/mudler/LocalAI/blob/HEAD/LICENSE
 quay.io/go-skynet/local-ai-addons # MIT | https://github.com/mudler/LocalAI/blob/HEAD/docs/content/addons/contract-reference/first-party-packages.md
+quay.io/go-skynet/local-ai-backends # MIT（有条件：GPU 后端标签内置 CUDA 等厂商库，须遵守厂商再分发条款；未逐层核对） | https://github.com/mudler/LocalAI/blob/HEAD/LICENSE
 quay.io/goswagger/* # Apache-2.0 | https://raw.githubusercontent.com/go-swagger/go-swagger/master/LICENSE
 quay.io/grafana-operator/* # Apache-2.0 | https://raw.githubusercontent.com/grafana/grafana-operator/master/LICENSE
 quay.io/ibm-spectrum-scale/ibm-spectrum-scale-csi-driver # Apache-2.0（按 GitHub 使用记录缩小） | https://raw.githubusercontent.com/IBM/ibm-spectrum-scale-csi/master/LICENSE
