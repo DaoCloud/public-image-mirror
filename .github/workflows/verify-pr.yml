@@ -21,15 +21,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           # Check out the base commit instead of the default PR merge commit,
-          # so the PR patch downloaded below can be applied on top of it.
+          # so the PR diff downloaded below can be applied on top of it.
           ref: ${{ github.event.pull_request.base.sha }}
       - name: Commit PR
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          wget -O pr.patch https://github.com/${{ github.repository }}/pull/${{ github.event.pull_request.number }}.patch && \
-            git apply pr.patch &&
-            rm -rf pr.patch
+          wget -O pr.diff https://github.com/${{ github.repository }}/pull/${{ github.event.pull_request.number }}.diff && \
+            git apply pr.diff &&
+            rm -rf pr.diff
 
       - name: Verify list sort
         run: |
