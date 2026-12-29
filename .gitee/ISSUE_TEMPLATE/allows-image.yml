@@ -7,6 +7,7 @@ body:
   attributes:
     value: |
       - 对于镜像的要求 [#2328](https://github.com/DaoCloud/public-image-mirror/issues/2328)
+      - 镜像内的软件必须允许第三方再分发, 不符合 [许可证要求](https://github.com/DaoCloud/public-image-mirror/issues/46543) 的不会通过
       - 一般 5个工作日内 🐢 [查看成功案例](https://github.com/DaoCloud/public-image-mirror/issues?q=is%3Aissue+label%3A%22allows+image%22+is%3Aclosed+linked%3Apr)
       - 自己提 [PR](https://github.com/DaoCloud/public-image-mirror/blob/main/allows.txt) 修改白名单优先审查 🚀
       - 注意在 PR 的内容里描述 Fixed # 这个 issue 的 id [示例](https://github.com/DaoCloud/public-image-mirror/pull/23762)
@@ -25,6 +26,17 @@ body:
     label: 镜像仓库地址
     placeholder: |
       https://hub.docker.com/r/...
+  validations:
+    required: true
+
+- type: textarea
+  attributes:
+    label: 许可证
+    description: |
+      填写镜像内软件的许可证名称和许可证文件链接, 必须符合 [许可证要求](https://github.com/DaoCloud/public-image-mirror/issues/46543)
+      验证过的发布者 和 赞助的项目 也需要填写, 只有部分标签受限时请一并说明
+    placeholder: |
+      Apache-2.0 https://github.com/.../blob/main/LICENSE
   validations:
     required: true
 
