@@ -10247,6 +10247,28 @@ ghcr.io/nextcloud-releases/live_transcription # AGPL-3.0 (Org-License; Layers-Un
 ghcr.io/nextcloud-releases/notify_push # AGPL-3.0 (Layers-Unchecked) | https://github.com/nextcloud/notify_push/blob/HEAD/LICENSE
 ghcr.io/nextcloud-releases/whiteboard # AGPL-3.0 (Layers-Unchecked) | https://github.com/nextcloud/whiteboard/blob/HEAD/LICENSE
 ghcr.io/nicholas-fedor/watchtower # Apache-2.0 | https://github.com/nicholas-fedor/watchtower/blob/HEAD/LICENSE.md
+ghcr.io/nvidia/nvsentinel/csp-health-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/event-exporter # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/fault-quarantine # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/fault-remediation # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/file-server-cleanup # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/gpu-reset # Apache-2.0 / NVIDIA-CUDA (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/health-events-analyzer # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/janitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/janitor-provider # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/kubernetes-object-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/labeler # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/lifecycle-manager # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/log-collector # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/maintenance-notifier # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/metadata-collector # Apache-2.0 / NVIDIA-CUDA (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/nic-health-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/node-drainer # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/nvcre-certification-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/platform-connectors # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/preflight # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/slurm-drain-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
+ghcr.io/nvidia/nvsentinel/syslog-health-monitor # Apache-2.0 (Layers-Unchecked) | https://github.com/NVIDIA/NVSentinel/blob/HEAD/LICENSE
 ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector # Apache-2.0 / Windows (Layers-Unchecked) | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
 ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib # Apache-2.0 / Windows (Layers-Unchecked) | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
 ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-ebpf-profiler # Apache-2.0 / Windows (Layers-Unchecked) | https://github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/LICENSE
