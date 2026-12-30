@@ -172,6 +172,7 @@
 | `Open-Terminal` | 仅限 `-slim`、`-alpine` 标签 | [原文](https://github.com/open-webui/open-terminal/blob/HEAD/LICENSE) |
 | `Open-WebUI-Pipelines` | 不含 `-cuda` 标签 | [原文](https://github.com/open-webui/pipelines/blob/HEAD/LICENSE) |
 | `OpenClaw` | 不含 `-browser` 标签，其 amd64 版内置 Google-Chrome | [原文](https://github.com/openclaw/openclaw/blob/HEAD/LICENSE) |
+| `OpenInsight-Demo` | 不含 `frontend-tests` 标签，其内置 Google-Chrome 和 Microsoft Edge | [原文1](https://github.com/openinsight-proj/opentelemetry-demo/blob/HEAD/LICENSE)、[原文2](https://github.com/openinsight-proj/opentelemetry-demo/blob/HEAD/src/frontend/Dockerfile.cypress) |
 | `OpenTelemetry-Demo-Elastic` | 不含 frontend-tests 标签 | [原文](https://github.com/elastic/opentelemetry-demo/blob/HEAD/LICENSE) |
 | `PCL-env` | 仅限 Ubuntu 标签 | [原文](https://github.com/PointCloudLibrary/pcl/blob/HEAD/LICENSE.txt) |
 | `Playwright` | 仅限 1.56 及更早；1.57 起内置 Google-Chrome | [原文](https://github.com/microsoft/playwright/blob/HEAD/LICENSE) |

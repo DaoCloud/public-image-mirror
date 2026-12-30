@@ -9843,6 +9843,10 @@ ghcr.io/huggingface/text-embeddings-inference # Apache-2.0 / NVIDIA-CUDA (Layers
 ghcr.io/huggingface/text-generation-inference # Apache-2.0 / NVIDIA-CUDA (Layers-Unchecked) | https://github.com/huggingface/text-generation-inference/blob/HEAD/LICENSE
 ghcr.io/hwameistor/admission # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/apiserver # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/auditor # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/dataload-init # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/datastore/blob/HEAD/LICENSE
+ghcr.io/hwameistor/dataload-manager # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/datastore/blob/HEAD/LICENSE
+ghcr.io/hwameistor/dataset-manager # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/datastore/blob/HEAD/LICENSE
 ghcr.io/hwameistor/drbd-installer # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/drbd-installer/blob/HEAD/LICENSE
 ghcr.io/hwameistor/drbd-reactor # Apache-2.0 (Layers-Unchecked) | https://github.com/LINBIT/drbd-reactor/blob/HEAD/COPYING
 ghcr.io/hwameistor/drbd9-bionic # GPL-2.0 (Layers-Unchecked) | https://github.com/LINBIT/drbd/blob/HEAD/COPYING
@@ -9855,12 +9859,14 @@ ghcr.io/hwameistor/drbd9-rhel9 # GPL-2.0 (Layers-Unchecked) | https://github.com
 ghcr.io/hwameistor/drbd9-shipper # GPL-2.0 (Layers-Unchecked) | https://github.com/LINBIT/drbd/blob/HEAD/COPYING
 ghcr.io/hwameistor/evictor # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/exporter # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/failover-assistant # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/hwameistor-juicesync # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/hwameistor-ui # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor-ui/blob/HEAD/LICENSE
 ghcr.io/hwameistor/local-disk-action-controller # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/local-disk-manager # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/local-storage # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/operator # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor-operator/blob/HEAD/LICENSE
+ghcr.io/hwameistor/pvc-autoresizer # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/hwameistor/scheduler # Apache-2.0 (Layers-Unchecked) | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
 ghcr.io/iflytek/astron-agent/** # Apache-2.0 (Layers-Unchecked) | https://github.com/iflytek/astron-agent/blob/HEAD/LICENSE
 ghcr.io/iflytek/astron-rpa/** # Apache-2.0 (Layers-Unchecked) | https://github.com/iflytek/astron-rpa/blob/HEAD/LICENSE
@@ -10020,6 +10026,7 @@ ghcr.io/kube-vip/kube-vip-cloud-provider # Apache-2.0 (Layers-Unchecked) | https
 ghcr.io/kube-vip/kube-vip-iptables # Apache-2.0 (Layers-Unchecked) | https://github.com/kube-vip/kube-vip/blob/HEAD/LICENSE
 ghcr.io/kube-vip/kube-vip-multi-cluster # Apache-2.0 (Layers-Unchecked) | https://github.com/kube-vip/kube-vip-multi-cluster/blob/HEAD/LICENSE
 ghcr.io/kubean-io/airgap-patch # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/kubean-io/kubean/blob/HEAD/LICENSE
+ghcr.io/kubean-io/kubean-admission # Apache-2.0 (Layers-Unchecked) | https://github.com/kubean-io/kubean/blob/HEAD/LICENSE
 ghcr.io/kubean-io/kubean-operator # Apache-2.0 (Layers-Unchecked) | https://github.com/kubean-io/kubean/blob/HEAD/LICENSE
 ghcr.io/kubean-io/kubean/** # Apache-2.0 (Layers-Unchecked) | https://github.com/kubean-io/kubean/blob/HEAD/LICENSE
 ghcr.io/kubean-io/kubespray # Apache-2.0 (Layers-Unchecked) | https://github.com/kubean-io/kubespray/blob/HEAD/LICENSE
@@ -10264,10 +10271,16 @@ ghcr.io/openfaas/classic-watchdog # MIT | https://github.com/openfaas/classic-wa
 ghcr.io/openfaas/faas-cli # MIT | https://github.com/openfaas/faas-cli/blob/master/LICENSE
 ghcr.io/openfaas/of-watchdog # MIT | https://github.com/openfaas/of-watchdog/blob/master/LICENSE
 ghcr.io/openhands/openhands # MIT | https://github.com/OpenHands/OpenHands/blob/f4bfa7f9498110d3f193d9eea4f954305fdc70ac/LICENSE
+ghcr.io/openinsight-proj/autoinstrumentation-java # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/opentelemetry-java-instrumentation-extensions/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/dashboard-discover # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/demo # Apache-2.0 / OpenInsight-Demo (Layers-Unchecked) | https://github.com/openinsight-proj/opentelemetry-demo/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/elastic-alert # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/elastic-alert/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/fluent-bit # Apache-2.0 (Build-Script-Unlicensed; Layers-Unchecked) | https://github.com/fluent/fluent-bit/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/grafana_plugins_init # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/jaeger # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/jaeger/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/openinsight # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/opentelemetry-collector-contrib # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/tailing-sidecar # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/tailing-sidecar/blob/HEAD/LICENSE
 ghcr.io/openlistteam/openlist-git # AGPL-3.0 | https://github.com/OpenListTeam/OpenList/blob/HEAD/LICENSE
 ghcr.io/ot-container-kit/charts/redis # Apache-2.0 | https://github.com/orgs/ot-container-kit/packages
 ghcr.io/ot-container-kit/charts/redis-cluster # Apache-2.0 | https://github.com/orgs/ot-container-kit/packages
