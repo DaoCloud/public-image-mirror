@@ -1,633 +1,633 @@
-container-registry.oracle.com/** # 含 Oracle 标准条款下的商业镜像，禁止向第三方分发（其中核实过的仓库仍在 allows.txt） | https://www.oracle.com/downloads/licenses/standard-license.html
-cr.weaviate.io/** # 含 CC BY-NC 模型权重和企业许可代码（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/facebookresearch/ImageBind/main/README.md
-dhi.io/antigravity # 禁止：内含厂商专有 CLI 无再分发授权 | https://antigravity.google/terms
-dhi.io/antigravity-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://antigravity.google/terms
-dhi.io/azure-functions-node # 禁止：内含 msodbcsql18 与 mssql-tools18 微软条款禁止发布供他人复制 | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
-dhi.io/azure-functions-python # 禁止：内含 msodbcsql18 与 mssql-tools18 微软条款禁止发布供他人复制 | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
-dhi.io/build # 找不到源码仓库或许可证：内含 frontend 与 cli-plugins 私有仓库代码 许可无法查看 | https://github.com/docker-hardened-images/catalog/blob/main/package/main/build/alpine-3.23/2.yaml
-dhi.io/claude # 禁止：内含 Claude Code 专有二进制 版权保留且无再分发授权 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
-dhi.io/claude-acp # 禁止：只删除了平台子包 仍打包专有的 claude-agent-sdk 主包 | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
-dhi.io/claude-mixin # 禁止：内含 Claude Code 专有二进制 版权保留且无再分发授权 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
-dhi.io/copilot # 禁止：Copilot CLI 许可禁止单独分发或作为主要产品分发 | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
-dhi.io/copilot-mixin # 禁止：Copilot CLI 许可禁止单独分发或作为主要产品分发 | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
-dhi.io/cursor # 禁止：内含厂商专有 CLI 无再分发授权 | https://cursor.com/terms-of-service
-dhi.io/cursor-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cursor.com/terms-of-service
-dhi.io/datadog-agent # 禁止：内含 msodbcsql18 无可分发清单 微软条款禁止分发该软件 | https://packages.microsoft.com/debian/13/prod/pool/main/m/msodbcsql18/msodbcsql18_18.7.1.1-1_amd64.deb
-dhi.io/dcgm-exporter # 禁止：内含 datacenter-gpu-manager-4-proprietary 其许可禁止分发 | https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/datacenter-gpu-manager-4-proprietary_4.8.0-2_amd64.deb
-dhi.io/devin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cognition.ai/terms-of-service
-dhi.io/devin-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://cognition.ai/terms-of-service
-dhi.io/docker # 未确认：所有变体内含 scout-cli 其许可未能确认 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
-dhi.io/droid # 禁止：内含厂商专有 CLI 无再分发授权 | https://factory.ai/legal/terms-of-service
-dhi.io/droid-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://factory.ai/legal/terms-of-service
-dhi.io/kiro # 禁止：内含厂商专有 CLI 无再分发授权 | https://kiro.dev/license/
-dhi.io/kiro-mixin # 禁止：内含厂商专有 CLI 无再分发授权 | https://kiro.dev/license/
-dhi.io/langfuse # 禁止：构建未剔除 ee 目录 EE 许可禁止复制和分发 | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
-dhi.io/langfuse-worker # 禁止：构建未剔除 ee 目录 EE 许可禁止复制和分发 | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
-dhi.io/litellm # 禁止：含 litellm-enterprise 企业代码 其许可禁止复制和分发 | https://pypi.org/project/litellm-enterprise/0.1.97/
-dhi.io/litellm-database # 禁止：含 litellm-enterprise 企业代码 其许可禁止复制和分发 | https://pypi.org/project/litellm-enterprise/0.1.97/
-dhi.io/minio # 未确认：目录只有说明文件 没有镜像定义 无法核对内容 | https://github.com/docker-hardened-images/catalog/blob/main/image/minio/info.yaml
-dhi.io/nvidia-cuda # 禁止：纯 CUDA 与 cuDNN 基础镜像 EULA 禁止单独分发 SDK | https://docs.nvidia.com/cuda/eula/index.html
-dhi.io/offload-mixin # 禁止：内含 docker-offload 专有插件 受 Docker 订阅协议约束 无再分发授权 | https://github.com/docker-hardened-images/catalog/blob/main/image/offload-mixin/debian-13/offload-mixin.yaml
-dhi.io/sbx-templates # 禁止：标签含 copilot cursor droid kiro 等专有 CLI | https://github.com/docker-hardened-images/catalog/blob/main/package/main/sbx-templates/debian-13/1.yaml
-dhi.io/scout-cli # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
-dhi.io/scout-cli-mixin # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
-dhi.io/scout-sbom-indexer # 找不到源码仓库或许可证：DHI 定义标 Apache-2.0 但源码仓库不公开 Docker 公开的 Scout 许可为订阅协议 | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
-docker.elastic.co/** # 旧版默认镜像为 Elastic License 1.0，禁止向第三方分发（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
-docker.getcollate.io/openmetadata/* # ingestion 含 msodbcsql18 和 Oracle Instant Client | https://www.chainguard.dev/legal/software-license-agreement-msodbc
-docker.getcollate.io/openmetadata/postgresql # 构建来源或许可未能确认 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/LICENSE
-docker.getcollate.io/openmetadata/server # 含专有或非开源许可组件 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/openmetadata-ui/LICENSE
-docker.io/1activegeek/airconnect # 未确认：打包仓库无 LICENSE（内含的 AirConnect 二进制为 MIT） | https://github.com/1activegeek/docker-airconnect
-docker.io/1dev/* # 禁止：1dev/claudecode 内置 Claude Code 二进制，其许可为 © Anthropic PBC. All rights reserved；1dev/cursor 同样内置 cursor-agent（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
-docker.io/4pdosc/k8s-vdevice # 找不到源码仓库或许可证：基于 NVIDIA CUDA 镜像（NGC 许可限制单独分发），并含无许可声明的寒武纪 libcndev.so 与 cntopo | https://github.com/4paradigm/k8s-vgpu-scheduler/blob/HEAD/LICENSE
-docker.io/569107519/alertsnitch-mysql # 找不到源码仓库或许可证：个人镜像无源码链接；分层显示为 MySQL 5.7 社区版加两个初始化脚本，脚本来源无法确认 | https://hub.docker.com/r/569107519/alertsnitch-mysql
-docker.io/adriansegura99/** # 部分仓库不合规或未核实：inference-tools、simulator 打包的第三方算法未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/AdrianSeguraOrtiz/GENECI/blob/HEAD/LICENSE
-docker.io/agentaai/* # 找不到源码仓库或许可证：找不到源码仓库与许可证 | https://hub.docker.com/r/agentaai/templates
-docker.io/alexzhc/* # 找不到源码仓库或许可证：个人镜像无源码；alexzhc/packages 打包的内容不明 | https://hub.docker.com/r/alexzhc/packages
-docker.io/allfunc/speedtest # 未确认：仓库 allfunc/docker-speedtest 无 LICENSE；安装的 speedtest 2.1.3 推断为 Apache-2.0 的 speedtest-cli | https://github.com/allfunc/docker-speedtest
-docker.io/altinity/* # 部分仓库不合规或未核实：altinity-connector、cloud-*、edge-proxy 等云组件没有公开许可（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/altinity/altinity-connector
-docker.io/amambadev/* # 找不到源码仓库或许可证：无公开源码与许可证 | https://hub.docker.com/r/amambadev/jenkins-agent-base
-docker.io/amazon/* # 禁止：amazon/dynamodb-local 的 LICENSE.txt 写明 You may not ... sell, rent, lease, lend, loan, distribute ... the Software（其中核实过的仓库仍在 allows.txt） | https://d1ni2b6xgvw0s0.cloudfront.net/v2.x/dynamodb_local_latest.tar.gz
-docker.io/amd64/* # 禁止：含 amd64/websphere-liberty 与 amd64/ibmjava（IBM ILAN，除协议明示外不得分发）（其中核实过的仓库仍在 allows.txt） | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
-docker.io/amd64/clearlinux # 未确认：官方许可清单页 download.clearlinux.org/current/licenses 本次无法打开, 源仓库无 LICENSE | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
-docker.io/amir20/* # 部分仓库不合规或未核实：个人项目镜像未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/amir20/dozzle/blob/HEAD/LICENSE
-docker.io/andrejorsula/space_robotics_bench # 禁止：镜像内构建并包含 Isaac Sim 及 Omniverse Kit；附加许可禁止 Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
-docker.io/andywuwu/coze2openai # 找不到源码仓库或许可证：找不到对应源码仓库与许可证 | https://hub.docker.com/r/andywuwu/coze2openai
-docker.io/apache/* # 部分仓库不合规或未核实：airflow 2.1 起装有微软 ODBC 驱动；测试镜像、Windows 镜像和零拉取的占位仓库未列入（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/apache/singa/tags
-docker.io/apecloud/* # 部分仓库不合规或未核实：apemind-enterprise*、openconsole、kb-cloud-*、cubetran-front 等未找到许可（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/apecloud/openconsole
-docker.io/appsmith/appsmith-ee # 未确认：企业版镜像，未能取得其分发许可文本 | https://hub.docker.com/r/appsmith/appsmith-ee
-docker.io/aquasec/* # 部分仓库不合规或未核实：aqua-scanner、scanner、codesec-*（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/aquasec/scanner
-docker.io/arexadmin01/* # 找不到源码仓库或许可证：找不到许可证文件 | https://hub.docker.com/r/arexadmin01/arex
-docker.io/arey/musicbrainz-database # 未确认：个人演示镜像，未能逐一核实来源 | https://hub.docker.com/r/arey/mysql-client
-docker.io/arey/mysql-client # 未确认：个人演示镜像，未能逐一核实来源 | https://hub.docker.com/r/arey/mysql-client
-docker.io/arey/springboot-petclinic # 未确认：个人演示镜像，未能逐一核实来源 | https://hub.docker.com/r/arey/mysql-client
-docker.io/arigaio/* # 部分仓库不合规或未核实：atlas 默认标签（Atlas EULA，未取得原文）、atlas-agent（其中核实过的仓库仍在 allows.txt） | https://atlasgo.io/community-edition
-docker.io/arm64v8/* # 禁止：含 arm64v8/websphere-liberty（IBM ILAN，除协议明示外不得分发）（其中核实过的仓库仍在 allows.txt） | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
-docker.io/ascendai/* # 部分仓库不合规或未核实：mindie 等为华为闭源产品，其余 CANN 应用镜像未核实（其中核实过的仓库仍在 allows.txt） | https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/cann # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/llamafactory # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/hiyouga/LLaMA-Factory/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/manylinux # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/ms-swift # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/modelscope/ms-swift/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/python # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/torch-npu # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/pytorch/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/triton # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/triton-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/verl # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/verl-project/verl/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/vllm-ascend # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascendai/vllm-omni # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-omni/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-docker.io/ascentstream/* # 找不到源码仓库或许可证：asp-console 社区版无公开源码与许可证 | https://hub.docker.com/r/ascentstream/asp-console-server-community-edition
-docker.io/atlassian/* # 禁止：Jira、Confluence 等为商业软件；协议写明 you will not ... rent, lease, distribute, sell, sublicense, transfer, or provide access to the Software to a third party（其中核实过的仓库仍在 allows.txt） | https://www.atlassian.com/legal/archives/software-license-agreement/software-license-agreement08012023
-docker.io/automatischio/automatisch # 禁止：镜像 COPY 全仓库，含 .ee. 企业版文件；其许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/automatisch/automatisch/blob/HEAD/LICENSE.enterprise
-docker.io/autumn27/scopesentry-scan # 禁止：镜像 COPY msyh.ttc（微软雅黑）；微软 FAQ 称 redistribution of fonts supplied with Windows is generally not allowed | https://learn.microsoft.com/en-us/typography/fonts/font-faq
-docker.io/basecamp/backend # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/basecamp/console # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/basecamp/frontend # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/basecamp/mock-server # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/basecamp/mysql # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/basecamp/once-installer # 未确认：kamal-proxy 为 MIT，ree 等其余镜像未核实 | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
-docker.io/baserow/baserow # 禁止：镜像含 premium 与 enterprise 目录；PE 许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/baserow/baserow/blob/HEAD/premium/LICENSE
-docker.io/boredazfcuk/icloudpd # 未确认：打包仓库无 LICENSE（icloudpd 本体为 MIT） | https://github.com/boredazfcuk/docker-icloudpd
-docker.io/browserless/* # 禁止：chrome 和 base 的全部标签都由安装微软核心字体（msttcorefonts）的 base 镜像构建，字体 EULA 不允许这样再分发，chrome-stable 标签另含 Google Chrome；slim 未能确认 | https://github.com/browserless/browserless/blob/v1.61.1/base/Dockerfile ; https://policies.google.com/terms?hl=en-US
-docker.io/budibase/budibase # 禁止：镜像内置 Structured Query Server；其许可 shall not permit sub-licensing, resale or transfer of the Product to third parties | https://github.com/Budibase/budibase/blob/HEAD/SQS_LICENSE
-docker.io/budtmo/docker-android # 禁止：emulator 镜像内置 Android SDK 与系统镜像；条款 you may not copy ... redistribute ... the SDK or any part of the SDK | https://developer.android.com/studio/terms
-docker.io/buutuu/scrcpy-over-webrtc # 找不到源码仓库或许可证：仓库无 LICENSE | https://github.com/hqw700/ScrcpyOverWebRTC
-docker.io/bytebase/bytebase # 禁止：二进制编入 backend/enterprise 代码；企业许可 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/bytebase/bytebase/blob/HEAD/LICENSE.enterprise
-docker.io/bytelang/kplayer # 未确认：kplayer-go 为 Apache-2.0，但静态链接的 libkplayer 及其编解码库许可未能确认 | https://github.com/bytelang/kplayer-go/blob/HEAD/LICENSE
-docker.io/calico/* # 禁止：calico/cni-windows、node-windows、windows 含 Windows 基础镜像层，微软补充许可仅允许 distribute the Container Image only as part of your Consolidated Image，不授权第三方原样再分发；Linux 组件为 Apache-2.0（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-docker.io/canal/canal-server # 禁止：镜像内置 Oracle JDK 8u361（构建历史 COPY jdk-8u361-linux-x64.rpm），OTN 许可不授权第三方再分发 | https://github.com/alibaba/canal/blob/HEAD/docker/base/amd64/Dockerfile
-docker.io/casdoor/* # 失效：Docker Hub 上该命名空间没有任何仓库 | https://hub.docker.com/u/casdoor
-docker.io/chrstnhntschl/gpu_burn # 禁止：镜像含完整 CUDA 8.0 工具包（配置 CUDA_VERSION=8.0），CUDA EULA 规定 you may not distribute or sublicense the SDK as a stand-alone product | https://docs.nvidia.com/cuda/eula/index.html
-docker.io/claraverse/clara-ollama # 找不到源码仓库或许可证：Docker Hub 无说明无源码链接（镜像是 nginx 静态站点），无法确认内容来源和许可 | https://hub.docker.com/r/claraverse/clara-ollama
-docker.io/clickhouse/* # 禁止：clickhouse/pvs-test 安装了专有商业软件 PVS-Studio（需 LICENCE_KEY 的 pvs-studio deb 包），无再分发授权（其中核实过的仓库仍在 allows.txt） | https://github.com/ClickHouse/ClickHouse/blob/v21.8.15.7-lts/docker/test/pvs/Dockerfile
-docker.io/cloudflare/* # 禁止：cloudflare/mesh 是运行专有 Cloudflare One Client 的节点镜像，应用条款仅授予 personal, revocable, non-transferable license（其中核实过的仓库仍在 allows.txt） | https://www.cloudflare.com/application/terms/
-docker.io/cloudnas/clouddrive2-unstable # 禁止：闭源软件，EULA 规定 The user shall not ... copy, or distribute CloudDrive in any way | https://www.clouddrive2.com/eula.html
-docker.io/conduktor/* # 禁止：conduktor-console、conduktor-gateway 为商业软件，EULA 规定不得 sublicense, sell, distribute | https://www.conduktor.io/legal/eula
-docker.io/confluentinc/* # 禁止：cp-server、cp-enterprise-* 为商业组件，Confluent 许可协议仅授予 non-sublicensable, non-transferable 的使用权，未授予分发权；社区版镜像可以（其中核实过的仓库仍在 allows.txt） | https://www.confluent.io/legal/confluent-license-agreement/
-docker.io/csiplugin/csi-neonsan-ubuntu # 未确认：csi-neonsan 系列安装了 QingCloud 的 pitrix-dep-qbd-util deb 包，找不到任何许可 | https://hub.docker.com/r/csiplugin/csi-neonsan-qbd2.4.2-amd64
-docker.io/csiplugin/fio-test # 未确认：csi-neonsan 系列安装了 QingCloud 的 pitrix-dep-qbd-util deb 包，找不到任何许可 | https://hub.docker.com/r/csiplugin/csi-neonsan-qbd2.4.2-amd64
-docker.io/cubejs/* # 禁止：cubejs/mongobi 内置 MongoDB BI Connector，其 Technology Evaluation Agreement 仅授予 personal, non-transferable 的评估许可 | https://github.com/cube-js/cube/blob/HEAD/packages/cubejs-mongobi-driver/test/Dockerfile
-docker.io/dadoum/anisette-v3-server # 找不到源码仓库或许可证：源码仓库没有 LICENSE 文件，未授予再分发权 | https://github.com/Dadoum/anisette-v3-server
-docker.io/dani-garcia/vaultwarden # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/dani-garcia/vaultwarden/
-docker.io/daprio/* # 禁止：daprio/windows-base 及 daprd、dashboard 等多架构标签含 Windows 基础层，微软许可不授权第三方原样再分发；仅 linux 平台内容为 Apache-2.0（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-docker.io/dataease/sqlbot # 未确认：主程序可再分发，但镜像另含专有 xpack 许可校验器、sqlbot-xpack 和达梦客户端，找不到它们的再分发许可 | https://github.com/dataease/SQLBot/blob/HEAD/Dockerfile-base
-docker.io/dataiku/dss # 禁止：商业软件，许可条款禁止 provide access to, distribute, sell or sublicense the Software to a third party | https://downloads.dataiku.com/publicdocs/Dataiku_License_Terms.pdf
-docker.io/datastax/* # 禁止：dse-server、dse-studio、dse-opscenter 许可写明 without the right to re-distribute to any third party（其中核实过的仓库仍在 allows.txt） | https://github.com/datastax/docker-images/blob/HEAD/LICENSE
-docker.io/daytonaio/sandbox # 禁止：latest 等标签 npm 安装了 @anthropic-ai/claude-code，其许可为 All rights reserved，受 Anthropic 条款约束 | https://unpkg.com/@anthropic-ai/claude-code@2.1.310/LICENSE.md
-docker.io/determinedai/* # 禁止：pytorch-ngc、tensorflow-ngc、environments 基于 NVIDIA NGC/CUDA 镜像，NGC 许可规定 may not distribute or sublicense the CONTAINER as a stand-alone product（其中核实过的仓库仍在 allows.txt） | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
-docker.io/diygod/* # 部分仓库不合规或未核实：download-webhook、fava、dplayer-nodejs（其中核实过的仓库仍在 allows.txt） | https://github.com/DIYgod/RSSHub/blob/HEAD/LICENSE
-docker.io/docker/* # 禁止：含 Windows 基础镜像,如 docker/ucp-agent-win:3.3.1.win2019;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-docker.io/dokploy/* # 禁止：dokploy/dokploy 含 proprietary 目录代码,其许可写明 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell | https://github.com/Dokploy/dokploy/blob/HEAD/LICENSE_PROPRIETARY.md
-docker.io/dorowu/ubuntu-desktop-lxde-vnc # 禁止：镜像层安装 google-chrome-stable;Google 条款:You may not copy, modify, distribute, sell, or lease any part of our services or software | https://hub.docker.com/v2/repositories/dorowu/ubuntu-desktop-lxde-vnc/tags/latest/images
-docker.io/dpanel/base-image # 找不到源码仓库或许可证：源仓库 donknap/dpanel-base-image 未见 LICENSE 文件 | https://github.com/donknap/dpanel-base-image
-docker.io/dpanel/dpanel # 禁止：自定义协议:未获商业授权之前,不得将本软件用于商业用途,且未授予再分发权 | https://github.com/donknap/dpanel/blob/HEAD/LICENSE
-docker.io/dragonflydb/dragonfly # 禁止：Dragonfly 源码可得许可:只能作为自有应用的一部分分发,且不得作为独立数据库分发(not distributed or made available as a standalone database) | https://github.com/dragonflydb/dragonfly/blob/HEAD/LICENSE.md
-docker.io/dreamacro/clash # 找不到源码仓库或许可证：源仓库 Dreamacro/clash 已无法访问,未能打开 LICENSE | https://hub.docker.com/v2/repositories/dreamacro/clash/
-docker.io/drone/drone-runner-docker # 禁止：许可为 PolyForm Small Business 或 Free Trial,仅限小企业或试用目的,不允许一般第三方再分发 | https://github.com/drone-runners/drone-runner-docker/blob/HEAD/LICENSE.md
-docker.io/dustynv/* # 禁止：dustynv/cuda:12.2-r36.2.0 是独立的 cuda-toolkit 全量安装;CUDA EULA:you may not distribute or sublicense the SDK as a stand-alone product | https://docs.nvidia.com/cuda/eula/index.html
-docker.io/dxflrs/* # 部分仓库不合规或未核实：guichet、cryptpad、synapse 等未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/deuxfleurs-org/garage/blob/HEAD/LICENSE
-docker.io/edoburu/* # 部分仓库不合规或未核实：gitlab-kubernetes-client 找不到源码仓库（其中核实过的仓库仍在 allows.txt） | https://github.com/edoburu/docker-pgbouncer/blob/HEAD/LICENSE
-docker.io/eloqdata/eloqkv_full # 未确认：eloqkv 已核实;大量构建与 CI 镜像、eloqdoc 等内容许可未核实 | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
-docker.io/eloqdata/ubuntu-dev # 未确认：eloqkv 已核实;大量构建与 CI 镜像、eloqdoc 等内容许可未核实 | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
-docker.io/emby/* # 禁止：Emby Server 为专有软件;条款:you may not ... copy, modify, distribute, sell, or lease any part of the Software | https://emby.media/terms.html
-docker.io/emqx/* # 禁止：emqx/emqx-ee:4.4.39 下载并安装 Microsoft ODBC Driver 17,其许可仅允许安装使用,分发限 REDIST 清单代码且须用于自己开发的应用（其中核实过的仓库仍在 allows.txt） | https://aka.ms/odbc17eula
-docker.io/enable/nessus # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/enable/nessus/
-docker.io/envoyproxy/* # 禁止：envoyproxy/envoy-windows 基于 Windows Server Core;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-docker.io/exadel/compreface-core # 禁止：arcface-r100 与 mobilenet 类标签内置 InsightFace 预训练模型:available for non-commercial research purposes only | https://github.com/deepinsight/insightface/blob/HEAD/README.md
-docker.io/f5networks/bifrost # 未确认：smartnic-orchestrator 打包 F5 固件与管理应用,未能取得其许可;两个控制器已核实 | https://github.com/F5Networks/k8s-bigip-ctlr/blob/HEAD/LICENSE
-docker.io/f5networks/woe-internal-ui-helm # 未确认：smartnic-orchestrator 打包 F5 固件与管理应用,未能取得其许可;两个控制器已核实 | https://github.com/F5Networks/k8s-bigip-ctlr/blob/HEAD/LICENSE
-docker.io/ffdfgdfg/npc # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/npc/
-docker.io/ffdfgdfg/nps # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/ffdfgdfg/nps/
-docker.io/fffaraz/fakessh # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/fffaraz/fakessh/
-docker.io/flashcatcloud/* # 禁止：含专有软件:atrust、corplink、securelink 镜像安装 Google Chrome 与专有 VPN 客户端,dm8 打包达梦数据库;Google 条款禁止 distribute | https://hub.docker.com/v2/repositories/flashcatcloud/atrust/tags/v2.4.10.50/images
-docker.io/flowiseai/flowise # 禁止：镜像整库构建,含 enterprise 目录;其商业许可:it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell | https://github.com/FlowiseAI/Flowise/blob/HEAD/packages/server/src/enterprise/LICENSE.md
-docker.io/fluent/* # 禁止：fluent/fluent-bit 的 windows 标签与 fluent/fluentd 的 windows 标签含 Windows 基础层;微软条款仅允许 distribute the Container Image only as part of your Consolidated Image(非 Windows 标签为 Apache-2.0)（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-docker.io/fosrl/* # 禁止：fosrl/pangolin 的 ee 标签为 Fossorial Commercial 构建;商业许可文件:Unauthorized use, copying, modification, or distribution is strictly prohibited（其中核实过的仓库仍在 allows.txt） | https://github.com/fosrl/pangolin/blob/HEAD/LICENSE
-docker.io/foxdalas/* # 找不到源码仓库或许可证：74 个个人仓库,未能找到对应源码与许可证 | https://hub.docker.com/v2/repositories/foxdalas/?page_size=100
-docker.io/funcman/115pc # 禁止：镜像安装 115 官方专有客户端;115 协议:仅可为非商业目的使用,未经书面许可任何人不得分发、复制 | https://115.com/agreement.html
-docker.io/fuqingxu/hmp # 找不到源码仓库或许可证：Docker Hub 无描述与源码链接,无法确认内容与许可 | https://hub.docker.com/v2/repositories/fuqingxu/hmp/
-docker.io/gaecfovdocker/pulsar-console # 找不到源码仓库或许可证：Hub 页面无描述和源码链接,无法确认镜像内容和许可证 | https://hub.docker.com/r/gaecfovdocker/pulsar-console
-docker.io/gitea/* # 禁止：gitea/runner-images 的 full 标签基于 GitHub runner 快照,内含 Android SDK(条款 3.4: you may not copy, modify, adapt, redistribute the SDK)和 Google Chrome | https://developer.android.com/studio/terms
-docker.io/gitlab/* # 禁止：gitlab/gitlab-ee 为企业版,EE License: it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://gitlab.com/gitlab-org/gitlab/-/raw/master/ee/LICENSE
-docker.io/goharbor/* # 禁止：goharbor/harbor-e2e-engine 的 ui 标签安装了 google-chrome-stable;Google 条款: You may not copy, modify, distribute, sell, or lease any part of our services or software（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/goharbor/harbor/HEAD/tests/test-engine-image/Dockerfile.ui_test
-docker.io/google/* # 禁止：google/alloydbomni 条款 3.2: you will not sell, resell, sublicense, transfer, or distribute any or all of the Software（其中核实过的仓库仍在 allows.txt） | https://cloud.google.com/terms/alloydb-omni-marketplace-terms
-docker.io/gpustack/runner # 未确认：含 Huawei CANN 和 MindIE 等厂商 SDK(Dockerfile.mindie 下载 MindIE run 包),未能取得其允许再分发的条款 | https://raw.githubusercontent.com/gpustack/runner/HEAD/pack/cann/Dockerfile.mindie
-docker.io/grafana/* # 禁止：grafana/grafana-enterprise 适用 Grafana Labs License,1.2 禁止 transfer, sell, rent, lease, distribute, sublicense（其中核实过的仓库仍在 allows.txt） | https://grafana.com/legal/grafana-labs-license/
-docker.io/greptime/* # 部分仓库不合规或未核实：greptime-ent-cloud-dev、enterprise-dashboard（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/GreptimeTeam/greptimedb/HEAD/README.md
-docker.io/guiji2025/* # 禁止：duix.avatar 等按 DUIX 社区许可: 月活超过 1 千须另行申请商业授权, you are not authorized to exercise any of the rights under this Agreement;fish-speech 另限非商业用途 | https://raw.githubusercontent.com/duixcom/Duix-Avatar/HEAD/LICENSE
-docker.io/hagb/docker-easyconnect # 禁止：镜像内置深信服非自由的 EasyConnect 或 aTrust 客户端(README: 让深信服开发的非自由的 VPN 软件),WTFPL 只覆盖脚本,无再分发授权 | https://raw.githubusercontent.com/Hagb/docker-easyconnect/HEAD/README.md
-docker.io/hakuyyf/tensorrtx # 未确认：Hub 描述只指向 wang-xinyu/tensorrtx,没有镜像 Dockerfile,无法确认内含的 CUDA 和 TensorRT 组件 | https://hub.docker.com/r/hakuyyf/tensorrtx
-docker.io/harness/* # 禁止：含 *-signed 自托管专有服务镜像(订阅条款 1.3: will not resell or sublicense)及基于 Oracle Server JRE 的 java-docker-base(BCL 仅允许与自有程序捆绑分发)（其中核实过的仓库仍在 allows.txt） | https://www.harness.io/legal/subscription-terms
-docker.io/hashicorp/* # 禁止：vault-enterprise consul-enterprise 等企业版;评估条款: not sublicense, sell, rent, lease, transfer, assign, or distribute the Software to third parties（其中核实过的仓库仍在 allows.txt） | https://hashicorp.com/en/terms-of-evaluation
-docker.io/hectorqin/reader # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/hectorqin/reader/
-docker.io/hewenyulucky/* # 找不到源码仓库或许可证：个人命名空间,含 clash chromium esim 等多个无源码链接的镜像,无法逐一确认 | https://hub.docker.com/r/hewenyulucky/new-api
-docker.io/hivemq/* # 禁止：hivemq4 为专有企业版;订阅协议 5.3: Customer may only access, use, download and make copies in accordance with this Agreement and an Order | https://www.hivemq.com/static/legal/2w3VvUUbs2/enterprise-subscription-agreement-inc.pdf
-docker.io/homeassistant/* # 部分仓库不合规或未核实：snips 等历史 add-on 含第三方专有组件（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/home-assistant/core/HEAD/LICENSE.md
-docker.io/hslr/sun-panel # 找不到源码仓库或许可证：开源版停在 v1.3.0,之后版本闭源,闭源镜像没有找到许可证 | https://raw.githubusercontent.com/hslr-s/sun-panel/HEAD/README.md
-docker.io/huadream/* # 禁止：task-handoff-controlled-ai 内置 Claude Code(pins 指向 @anthropic-ai/claude-code);其许可: All rights reserved, 受 Anthropic 商业条款约束 | https://raw.githubusercontent.com/anthropics/claude-code/HEAD/LICENSE.md
-docker.io/huggingface/* # 部分仓库不合规或未核实：hf-billing 等无源码，其余 CI 镜像未逐一核实（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/huggingface/transformers/HEAD/LICENSE
-docker.io/hystax/error_pages_base # 找不到源码仓库或许可证：Hub 页面无描述和源码链接,未找到该基础镜像的 Dockerfile | https://hub.docker.com/r/hystax/error_pages_base
-docker.io/ibmcom/* # 禁止：ibmcom/mq 为 IBM MQ Advanced for Developers: license does not permit further distribution | https://www.ibm.com/docs/en/SSFKSJ_9.3.0/container/developers-container-image.html
-docker.io/influxdata/influxdb3-ui # 找不到源码仓库或许可证：InfluxDB 3 Explorer 未公开源码和许可证文件,Hub 页面未给出许可 | https://hub.docker.com/r/influxdata/influxdb3-ui
-docker.io/infmonkeys/* # 找不到源码仓库或许可证：inf-monkeys 源码仓库未找到 LICENSE 文件 | https://hub.docker.com/r/infmonkeys/monkeys
-docker.io/intel/* # 禁止：intel/oneapi-basekit 含 VTune 与 DPC++ 编译器等, Intel 开发工具 EULA 只允许把 Redistributables 作为自有产品的一部分分发 (must only be as part of Your Product), 不允许原样转发整套工具（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/intel/oneapi-containers/HEAD/licensing/basekit-2024.1.0-devel-ubuntu22.04/license.htm
-docker.io/intelanalytics/* # 禁止：intelanalytics/ipex-llm-inference-cpp-xpu 基于 intel/oneapi-basekit (FROM intel/oneapi-basekit), 该 EULA 不允许原样再分发开发工具 | https://raw.githubusercontent.com/intel/ipex-llm/HEAD/docker/llm/inference-cpp/Dockerfile
-docker.io/jetbrains/* # 禁止：jetbrains/teamcity-server 为专有软件, 协议 3(e)(vi) 禁止 resell or otherwise provide TeamCity ... to any third party（其中核实过的仓库仍在 allows.txt） | https://www.jetbrains.com/legal/docs/teamcity/license/
-docker.io/jettech/* # 找不到源码仓库或许可证：alert-trigger-controller 找不到源码和许可证（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/jet/kube-webhook-certgen/HEAD/LICENSE
-docker.io/jimmidyson/* # 找不到源码仓库或许可证：个人命名空间含 ntnx-sim 等来源和许可证不明的镜像（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/jimmidyson/configmap-reload/HEAD/LICENSE.txt
-docker.io/jitsi/* # 禁止：jitsi/jibri 旧标签安装 google-chrome-stable, 适用的 Google 条款写明 You may not copy, modify, distribute ... our services or software（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/stable-5142/jibri/Dockerfile
-docker.io/john119/vlm # 未确认：训练环境镜像, 源仓库无许可证, 所含 conda 与 GPU 组件无法核实 | https://hub.docker.com/r/john119/vlm
-docker.io/joinsunsoft/docker.ui # 找不到源码仓库或许可证：未找到源码仓库和许可证 | https://hub.docker.com/r/joinsunsoft/docker.ui
-docker.io/joplin/server # 禁止：Joplin Server Personal Use License 只授予访问和使用权, 限个人非商业, 禁止为商业目的 copying ... distributing, 未授予再分发权 | https://raw.githubusercontent.com/laurent22/joplin/HEAD/packages/server/LICENSE.md
-docker.io/juicedata/* # 禁止：juicedata/mount 的 ee 标签含 JuiceFS 企业版专有客户端, 服务条款写明不得 reproduce, duplicate, copy, sell, resell any portion of the Service（其中核实过的仓库仍在 allows.txt） | https://juicefs.com/term/service
-docker.io/kasmweb/* # 禁止：kasmweb/chrome 安装 google-chrome-stable, 适用的 Google 条款写明 You may not copy, modify, distribute ... our services or software | https://raw.githubusercontent.com/kasmtech/workspaces-images/develop/dockerfile-kasm-chrome
-docker.io/keking/kkfileview # 禁止：源码内打包 simsun/simhei/simkai 字体 (ofd/css/fonts), 微软字体 FAQ 写明 you may not redistribute the Windows fonts | https://github.com/kekingcn/kkFileView/tree/master/server/src/main/resources/static/ofd/css/fonts
-docker.io/kennethreitz/* # 找不到源码仓库或许可证：ss-speaks 等镜像找不到源码许可证（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/postmanlabs/httpbin/HEAD/LICENSE
-docker.io/kilianhett/chp_seg # 未确认：源仓库 hettk/chp_seg 无 LICENSE, 8GB 镜像内的第三方神经影像组件无法核实 | https://github.com/hettk/chp_seg
-docker.io/kong/* # 禁止：kong/kong-gateway 为 Kong 企业版, 协议 4(v) 禁止 distribute, sell, or license the Software to third parties（其中核实过的仓库仍在 allows.txt） | https://konghq.com/legal/enterprise-software-license
-docker.io/kubeflownotebookswg/* # 部分仓库不合规或未核实：jupyter-pytorch-gaudi* 含 Habana 软件包（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/kubeflow/kubeflow/v1.10.0/components/example-notebook-servers/jupyter-pytorch-gaudi/Dockerfile
-docker.io/kubeshark/bifrost # 未确认：worker 和 hub 镜像没有可访问的源码与许可证, 只核实了主仓库 | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
-docker.io/kubeshark/front # 未确认：worker 和 hub 镜像没有可访问的源码与许可证, 只核实了主仓库 | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
-docker.io/kubeshark/hub # 未确认：worker 和 hub 镜像没有可访问的源码与许可证, 只核实了主仓库 | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
-docker.io/kubeshark/pf-ring-module # 未确认：worker 和 hub 镜像没有可访问的源码与许可证, 只核实了主仓库 | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
-docker.io/kubeshark/worker # 未确认：worker 和 hub 镜像没有可访问的源码与许可证, 只核实了主仓库 | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
-docker.io/kubespheredev/ksv-installer # 找不到源码仓库或许可证：无描述, 未找到源码和许可证 | https://hub.docker.com/r/kubespheredev/ksv-installer
-docker.io/kyantech/* # 找不到源码仓库或许可证：academy/dockit/school 等镜像找不到源码和许可证（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/kyantech/Palmr/HEAD/LICENSE
-docker.io/labring/* # 禁止：labring/mssql-server 集群镜像打包 mcr.microsoft.com/mssql/server, SQL Server 许可禁止 publish the software ... for others to copy（其中核实过的仓库仍在 allows.txt） | https://download.microsoft.com/download/4/F/7/4F7E81B0-7CEB-401D-BCFA-BF8BF73D868C/EULAs/License_Dev_Linux.rtf
-docker.io/lachlanevenson/* # 找不到源码仓库或许可证：个人命名空间镜像繁杂, 源仓库多无许可证（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/lachie83/k8s-kubectl/v1.25.4/Dockerfile
-docker.io/langfuse/* # 禁止：官方镜像由含 web/src/ee, worker/src/ee 的整库构建, ee/LICENSE 写明 it is forbidden to copy, merge, publish, distribute | https://raw.githubusercontent.com/langfuse/langfuse/HEAD/ee/LICENSE
-docker.io/langgenius/* # 禁止：langgenius/dify-ee-api 等为 Dify 企业版, EULA 禁止未经书面同意 lease, license ... sublicense, distribute（其中核实过的仓库仍在 allows.txt） | https://dify.ai/legal/end-user-license-agreement
-docker.io/lblankl/swe-minisandbox # 找不到源码仓库或许可证：源仓库无 LICENSE; 约 180GB 镜像打包了大量第三方项目与数据, 内容许可无法确认 | https://github.com/lblankl/SWE-MiniSandbox
-docker.io/library/clearlinux # 未确认：官方许可清单页 download.clearlinux.org/current/licenses 本次无法打开, 源仓库无 LICENSE | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
-docker.io/library/couchbase # 禁止：latest 与 enterprise 标签为企业版, 协议禁止 transfer, sell, rent, lease, lend, distribute, or sublicense the Software to any third party | https://scancode-licensedb.aboutcode.org/couchbase-enterprise.LICENSE
-docker.io/library/ibmjava # 禁止：IBM SDK 适用 ILAN: Licensee does not use, copy, modify, or distribute the Program except as expressly permitted, 且不得 sublicense | http://www14.software.ibm.com/cgi-bin/weblap/lap.pl?li_formnum=L-SMKR-AVSEUH
-docker.io/library/lightstreamer # 禁止：包内许可协议 2.4: 仅可为备份复制, Licensee shall not make any other copies; 1.5 不可转让或再许可 | https://lightstreamer.com/distros/ls-server/7.4.9/Lightstreamer-7.4.9.tar.gz
-docker.io/library/php-zendserver # 禁止：镜像含完整专有 Zend Server；EULA 仅许可分发的前提是 does not distribute the entire Zend Server Software program | https://www.zend.com/system/files?file=2025-05/zend-eula.pdf
-docker.io/library/rocket.chat # 禁止：官方镜像的发行包含 ee/packages 代码（如 presence）；EE 许可写明 forbidden to copy, merge, publish, distribute | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
-docker.io/library/sl # 找不到源码仓库或许可证：已停止维护，未能打开任何许可证文本（仅知为 RHEL 重建版） | https://github.com/docker-library/docs/tree/master/sl
-docker.io/library/teamspeak # 禁止：专有软件，条款仅授予使用权（free of charge 版 exclusively available to non-commercial groupings and consumers），无任何再分发授权 | https://github.com/TeamSpeak-Systems/teamspeak-linux-docker-images/blob/master/LICENSE
-docker.io/library/websphere-liberty # 禁止：内含专有 WebSphere Liberty（IBM ILAN，见包内 lafiles/LA_en）：仅限被许可人及其员工承包商使用，may not sublicense, assign, or transfer the license | https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.6/wlp-kernel-26.0.0.6.zip
-docker.io/lihualiu/sam-6d # 找不到源码仓库或许可证：源仓库无 LICENSE 文件；镜像为单层无构建历史，内容无法核实 | https://github.com/JiehongLin/SAM-6D
-docker.io/lincolnpark2000/mediasync # 找不到源码仓库或许可证：项目仓库未见 LICENSE 文件，无再分发授权依据 | https://github.com/lincolnpark2000/MediaSync
-docker.io/lindesvard/* # 禁止：openpanel-api 镜像内置 GeoLite2 mmdb 数据库；MaxMind EULA：you will not disclose the Services to any third party ... without prior written consent | https://github.com/Openpanel-dev/openpanel/blob/main/docs/DOCKER_IMAGES.md
-docker.io/linkease/ddnsto # 找不到源码仓库或许可证：闭源二进制，仓库仅用于问题跟踪且无 LICENSE | https://github.com/linkease/ddnsto
-docker.io/linkease/desktop-ubuntu-standard-amd64 # 禁止：构建历史执行 install_chrome.sh 预装 Google Chrome；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
-docker.io/linkease/desktop-ubuntu-standard-arm64 # 找不到源码仓库或许可证：无源码与许可声明；基于 Kasm 脚本装 chromium 等，附带的二进制组件许可无法核实 | https://hub.docker.com/r/linkease/desktop-ubuntu-standard-arm64
-docker.io/linkease/istoreduprk35xx # 找不到源码仓库或许可证：导入整个 rootfs.tar.gz 的 iStoreOS 系统镜像，内含软件清单与许可无法核实 | https://hub.docker.com/r/linkease/istoreduprk35xx
-docker.io/linkease/istoredupx86_64 # 找不到源码仓库或许可证：导入整个 rootfs.tar.gz 的 iStoreOS 系统镜像，内含软件清单与许可无法核实 | https://hub.docker.com/r/linkease/istoredupx86_64
-docker.io/linkease/istorepanel # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/istorepanel
-docker.io/linkease/kspeeder # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/kspeeder
-docker.io/linkease/linkease # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/linkease
-docker.io/linkease/open-webui # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/open-webui
-docker.io/linkease/pve # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/pve
-docker.io/linkease/runmynas # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/runmynas
-docker.io/linkease/webvirtcloud # 找不到源码仓库或许可证：Docker Hub 未给出源码仓库或镜像许可，无法确认再分发权 | https://hub.docker.com/r/linkease/webvirtcloud
-docker.io/linuxserver/* # 禁止：linuxserver/plex 内置 Plex Media Server，条款明文：no right to distribute further the PMS Software；unifi 与 emby 镜像同样内置专有软件（其中核实过的仓库仍在 allows.txt） | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
-docker.io/livekit/* # 禁止：livekit/chrome-installer 与 livekit/egress 内置 google-chrome-stable.deb；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software（其中核实过的仓库仍在 allows.txt） | https://github.com/livekit/egress/blob/HEAD/build/chrome/Dockerfile
-docker.io/lmsysorg/* # 部分仓库不合规或未核实：sglang-npu*、sglang-ppu、sglang-xpu、sglang-tpu 的厂商 SDK 条款（其中核实过的仓库仍在 allows.txt） | https://github.com/sgl-project/sglang/blob/HEAD/docker/npu.Dockerfile
-docker.io/m1k1o/* # 禁止：neko 的 google-chrome 变体安装 google-chrome-stable（另有 edge 等专有浏览器）；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software（其中核实过的仓库仍在 allows.txt） | https://github.com/m1k1o/neko/blob/HEAD/apps/google-chrome/Dockerfile
-docker.io/maptiler/* # 禁止：maptiler/server 与 maptiler/engine 为专有软件；条款：You may not resell or redistribute, rent, lease, lend, sell or sublicense our Products（其中核实过的仓库仍在 allows.txt） | https://www.maptiler.com/terms/
-docker.io/mariadb/* # 禁止：mariadb/mariadb-enterprise-operator-* 镜像：条款禁止 distribute, redistribute, rent, lease, lend or sublicense | https://legal.mariadb.com/agreements/enterprise/MariaDB_Enterprise_Operator_License_Terms_2025-02-13.pdf
-docker.io/mauricenino/dashdot # 禁止：镜像内置 Ookla speedtest CLI；Ookla EULA 禁止 distribute, publish, transfer, or otherwise make available the Software to any third party | https://www.speedtest.net/about/eula
-docker.io/mcp/* # 部分仓库不合规或未核实：pulumi、testkube、box 等上游没有 LICENSE，另有约 30 个找不到源码（其中核实过的仓库仍在 allows.txt） | https://github.com/docker/mcp-registry
-docker.io/meetwq/meme-generator-rs # 禁止：镜像 COPY 了专有字体：consola.ttf 标注 Microsoft Corporation All rights reserved，另含方正、汉仪、Hiragino 字体 | https://github.com/MemeCrafters/meme-generator-rs/tree/HEAD/resources/fonts
-docker.io/messense/cargo-zigbuild # 禁止：镜像内置 MacOSX11.3.sdk；Apple 协议禁止 redistribute or sublicense the Apple Software | https://github.com/rust-cross/cargo-zigbuild/blob/HEAD/Dockerfile
-docker.io/metabase/* # 禁止：metabase/metabase-enterprise 二进制按 Metabase Commercial License 发布（其中核实过的仓库仍在 allows.txt） | https://github.com/metabase/metabase/blob/HEAD/LICENSE.txt
-docker.io/mineru/sglang # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mineru/sglang/
-docker.io/minio/* # 部分仓库不合规或未核实：disco、dmt、bottlenet、confess、vsphere 等无源码（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/minio
-docker.io/mintplexlabs/anythingllm # 未确认：amd64 构建经 puppeteer 下载 Chrome for Testing 打入镜像，其再分发条款未能确认 | https://github.com/Mintplex-Labs/anything-llm/blob/HEAD/docker/Dockerfile
-docker.io/mirantis/* # 禁止：mirantis/ucp 与 dtr 系列为商业版 Docker Enterprise；协议禁止 distribute, license, sublicense, lease, rent, loan, or otherwise transfer the Licensed Software to any third party（其中核实过的仓库仍在 allows.txt） | https://a.storyblok.com/f/189401/x/f949e7cfc0/docker-software-end-user-agreement_april-2019.pdf
-docker.io/mlikiowa/napcat-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/mlikiowa/napcat-docker/
-docker.io/mohsinonxrm/* # 禁止：mohsinonxrm/mongodb-agent 打包 MongoDB Agent；许可禁止在 MongoDB Kubernetes Community Operator 之外 distribute | https://github.com/mohsinonxrm/mongodb-kubernetes-operator/blob/HEAD/scripts/dev/templates/agent/LICENSE
-docker.io/motricseven7/snowluma # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/motricseven7/snowluma/
-docker.io/mtphotos/mt-photos # 禁止：专有软件；用户协议：不得对本软件进行任何形式的复制、出租、出售、分发、再许可 | https://mtmt.tech/docs/guide/user_agreement/
-docker.io/multiarch/* # 禁止：multiarch/crossbuild 内置下载的 MacOSX SDK；Apple 协议禁止 redistribute or sublicense the Apple Software（其中核实过的仓库仍在 allows.txt） | https://github.com/multiarch/crossbuild/blob/HEAD/Dockerfile
-docker.io/myscale/myscaledb # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/myscale/myscaledb/
-docker.io/n8nio/* # 禁止：n8n 含 .ee 企业代码：it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software；其余部分仅限免费非商业分发（其中核实过的仓库仍在 allows.txt） | https://github.com/n8n-io/n8n/blob/HEAD/LICENSE_EE.md
-docker.io/n8nio/base # 镜像安装微软核心字体，字体 EULA 不允许这样再分发 | https://github.com/n8n-io/n8n/blob/HEAD/docker/images/n8n-base/Dockerfile
-docker.io/ncbi/pgap # 禁止：镜像内置 GeneMarkS+；许可规定 Users may not Sublicense or otherwise transfer the Product | https://github.com/ncbi/pgap/blob/HEAD/GeneMarkS_Software_License.txt
-docker.io/netbox-community/netbox # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/netbox-community/netbox/
-docker.io/nginxinc/* # 禁止：nginxinc/ingress-demo 镜像层从 pkgs.nginx.com/plus 安装 nginx-plus; 官方文档写明 Never upload your NGINX Plus images to a public repository such as Docker Hub. Doing so violates your license agreement | https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
-docker.io/nicholas-fedor/watchtower # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/nicholas-fedor/watchtower/
-docker.io/nousresearch/hermes-agent # 禁止：Dockerfile 预装 Chrome for Testing(pm/lock.json 指向 cdn.playwright.dev/builds/cft/.../chrome-linux64.zip), 适用 Google 条款: You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
-docker.io/nvidia/* # 禁止：nvidia/cuda 等适用 NGC DL Container License: you may not distribute or sublicense the CONTAINER as a stand-alone product | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
-docker.io/nyanmisaka/jellyfin # 未确认：作者自建 dev 镜像, 未找到对应 Dockerfile; Jellyfin-FFmpeg 启用 libfdk-aac, 打包内容与许可无法确认 | https://hub.docker.com/r/nyanmisaka/jellyfin
-docker.io/oceanbase/* # 部分仓库不合规或未核实：oceanbase-xe、ocp-ce、oms-ce、odc 等未找到许可（其中核实过的仓库仍在 allows.txt） | https://github.com/oceanbase/oceanbase/blob/HEAD/LICENSE
-docker.io/onlyoffice/* # 禁止：onlyoffice/documentserver-ee 等企业版镜像受 EULA 约束: You shall not copy or reproduce in any other way ONLYOFFICE except for backup or archival purposes（其中核实过的仓库仍在 allows.txt） | https://origin2.cdn.componentsource.com/sites/default/files/resources/onlyoffice/910901/onlyoffice-docs-enterprise-edition-eula.pdf
-docker.io/onlyoffice/documentserver # 镜像安装微软核心字体（msttcorefonts），字体 EULA 不允许这样再分发 | https://github.com/ONLYOFFICE/Docker-DocumentServer/blob/HEAD/Dockerfile
-docker.io/openebs/* # 禁止：openebs/rhel7 是 Red Hat 官方 RHEL 7.5 基础镜像(标签 vendor=Red Hat); Red Hat UBI FAQ: It does not comply with the UBI EULA and is not redistributable（其中核实过的仓库仍在 allows.txt） | https://developers.redhat.com/articles/ubi-faq
-docker.io/openeuler/* # 禁止：openeuler/claude-code 镜像内安装 Claude Code: (c) Anthropic PBC. All rights reserved. Use is subject to Anthropic Commercial Terms of Service（其中核实过的仓库仍在 allows.txt） | https://github.com/anthropics/claude-code/blob/HEAD/LICENSE.md
-docker.io/openeuler/grafana # 安装的是 grafana-enterprise 专有版 | https://github.com/openeuler-mirror/openeuler-docker-images/tree/HEAD/Cloud/grafana
-docker.io/openkruise/* # 禁止：openkruise/minecraft-demo 内置官方 minecraft_server.jar; Mojang EULA: you must not distribute anything we have made unless we specifically agree to it（其中核实过的仓库仍在 allows.txt） | https://www.minecraft.net/en-us/eula
-docker.io/opensandbox/** # 禁止：opensandbox/playwright 执行 playwright install chromium, amd64 下载 Chrome for Testing; Google 条款: You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
-docker.io/openvino/* # 部分仓库不合规或未核实：windows20h2_runtime 基于 Windows 基础层（其中核实过的仓库仍在 allows.txt） | https://software.intel.com/content/dam/develop/external/us/en/documents/intel-openvino-license-agreements.pdf
-docker.io/openvpn/openvpn # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/openvpn/openvpn/
-docker.io/penpotapp/* # 部分仓库不合规或未核实：admin-console 的 nitrate 代码不公开（其中核实过的仓库仍在 allows.txt） | https://github.com/penpot/penpot/blob/HEAD/LICENSE
-docker.io/pingcap/* # 禁止：pingcap/tidb-enterprise 等企业版镜像; 订阅条款禁止 providing Subscription services (in whole or in part) to third parties 及 any redistribution of software（其中核实过的仓库仍在 allows.txt） | https://www.pingcap.com/legal/online-transactional-pingcap-master-agreement-schedule-a-tidb-enterprise-subscription/
-docker.io/plexinc/pms-docker # 禁止：Plex Media Server 为专有软件: there is no right to distribute further the PMS Software to the public | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
-docker.io/podwide/cosyvoice # 未确认：发布者无源码链接；镜像内含 CUDA 和 ModelScope 下载的模型及闭源 ttsfrd wheel，其中 CosyVoice-ttsfrd 未声明许可证 | https://hub.docker.com/v2/repositories/podwide/cosyvoice/tags/v2.0.0/images
-docker.io/portainer/* # 禁止：portainer/portainer-ee 为商业版，EULA 禁止 market, sell, resell, rent, distribute or lease the Products（其中核实过的仓库仍在 allows.txt） | https://www.portainer.io/legal/business-edition-end-user-license-agreement
-docker.io/pragkent/alidns-webhook # 找不到源码仓库或许可证：源码仓库 pragkent/alidns-webhook 没有 LICENSE 文件，无法确认授权 | https://github.com/pragkent/alidns-webhook
-docker.io/projecthami/* # 禁止：projecthami/hami 打包了 datacenter-gpu-manager-4-proprietary；其许可写明 you may not sell, rent, sublicense, transfer or distribute the SOFTWARE（其中核实过的仓库仍在 allows.txt） | https://github.com/Project-HAMi/HAMi/blob/HEAD/docker/Dockerfile
-docker.io/prom/* # 禁止：prom/golang-builder 用 osxcross 打入 MacOSX10.11 SDK；Apple 协议写明 not to sell, redistribute, or sublicense the Apple Software（其中核实过的仓库仍在 allows.txt） | https://github.com/prometheus/golang-builder/blob/ddc50777c7732e1b1c7216e01bb22a4868f61d59/1.6/main/Dockerfile
-docker.io/prometheuscommunity/* # 部分仓库不合规或未核实：windows-exporter 是 Windows 镜像；带架构后缀的单架构镜像未列入（其中核实过的仓库仍在 allows.txt） | https://github.com/prometheus-community/windows_exporter/blob/HEAD/LICENSE
-docker.io/pytorch/* # 禁止：pytorch/manylinux2_28-builder 装有完整 CUDA Toolkit；EULA 写明 you may not copy, sell, rent, sublicense, transfer, distribute 任何 SDK 部分，只有嵌入应用的可分发部分例外（其中核实过的仓库仍在 allows.txt） | https://docs.nvidia.com/cuda/eula/index.html
-docker.io/qemux/qemu-docker # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/qemux/qemu-docker/
-docker.io/radondb/chronus-metrics-operator # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/chronus-operator # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/mongodb # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/percona # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/pgpool # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/postgresql-repmgr # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/radondb/zookeeper # 未确认：dmp、dmp-frontend 等镜像找不到源码和许可证，仓库众多无法逐一确认 | https://hub.docker.com/r/radondb/dmp
-docker.io/ramonvc/freegpt-webui # 找不到源码仓库或许可证：源码仓库 Ramon-VC/freegpt-webui 无法访问，读不到许可证 | https://hub.docker.com/r/ramonvc/freegpt-webui
-docker.io/rancher/* # 禁止：rancher/vm-rhel 内含 rhel-7.6-x86_64.qcow2；RHEL EULA 不允许带 Red Hat 商标再分发，商业再分发须另签协议（其中核实过的仓库仍在 allows.txt） | https://www.redhat.com/licenses/Red_Hat_GPLv2-Based_EULA_20191118.pdf
-docker.io/rclone/* # 禁止：rclone/xgo-cgofuse 基于 karalabe/xgo-latest，内含 MacOSX10.11 SDK；Apple 协议禁止 sell, redistribute, or sublicense | https://github.com/karalabe/xgo/blob/HEAD/docker/base/Dockerfile
-docker.io/redash/* # 禁止：redash/redash 和 preview 装有 msodbcsql18；其许可写明不得 share, publish, distribute, or lend the software（可分发代码除外，驱动不在其列）（其中核实过的仓库仍在 allows.txt） | https://github.com/getredash/redash/blob/HEAD/Dockerfile
-docker.io/redis/* # 禁止：redis/rdi-* 按 Redis Software 协议授权，禁止 sell, sublicense, rent, lease, distribute（其中核实过的仓库仍在 allows.txt） | https://redis.io/legal/software-agreement/
-docker.io/redislabs/* # 禁止：redislabs/redis 为 Redis Enterprise，协议禁止 sell, sublicense, rent, lease, distribute（其中核实过的仓库仍在 allows.txt） | https://redis.io/legal/software-agreement/
-docker.io/redpandadata/redpanda # 禁止：现行社区版协议写明 You will not distribute ... or otherwise make the Software available to any person outside Your Legal Entity | https://www.redpanda.com/legal/redpanda-community-edition-license
-docker.io/redpandadata/redpanda-operator # 未确认：源码仓库和 LICENSE 读取失败，Hub 页面未声明许可证 | https://hub.docker.com/r/redpandadata/redpanda-operator
-docker.io/redroid/redroid # 未确认：Android 系统镜像，仓库 remote-android/redroid-doc 没有 LICENSE 文件，内含厂商二进制无法核实 | https://github.com/remote-android/redroid-doc
-docker.io/rocm/* # 部分仓库不合规或未核实：MLPerf、CI、训练类镜像和部分专有包无法核实（其中核实过的仓库仍在 allows.txt） | https://github.com/ROCm/ROCm/blob/HEAD/docs/about/license.md
-docker.io/romancin/tinymediamanager # 禁止：v4 标签打包了 tinyMediaManager 4.x，EULA 写明 not to lease, rent, loan, redistribute, sublease, sublicense the Software | https://www.tinymediamanager.org/eula/
-docker.io/rustdesk/rustdesk-server-pro # 禁止：专有软件，条款写明 You are not allowed to rent, lease, lend, sell, redistribute, or sublicense the Software | https://rustdesk.com/terms
-docker.io/rzuo/pose # 未确认：无源码和说明；镜像含 CUDA、MLNX_OFED、模型等，无法确认 | https://hub.docker.com/v2/repositories/rzuo/pose/tags/sing_ISLR_smplx/images
-docker.io/sameersbn/** # 禁止：sameersbn/browser-box 装有 google-chrome-stable 和 nvidia-346；Google 条款写明 You may not copy, modify, distribute, sell, or lease any part of our services or software（其中核实过的仓库仍在 allows.txt） | https://policies.google.com/terms
-docker.io/savatar101/omniparse # 禁止：镜像装有 google-chrome-stable；Google 条款写明 You may not copy, modify, distribute, sell, or lease 其软件 | https://github.com/adithya-s-k/omniparse/blob/HEAD/Dockerfile
-docker.io/secoresearch/rsync # 找不到源码仓库或许可证：镜像内自带脚本，找不到源码仓库和许可证 | https://hub.docker.com/r/secoresearch/rsync
-docker.io/selectdb/alpine # 未确认：selectdb-manager、studio 等为厂商自有组件，找不到许可条款 | https://hub.docker.com/r/selectdb/selectdb-manager
-docker.io/selenium/* # 禁止：selenium/node-chrome 装有 google-chrome-stable；Google 条款写明 You may not copy, modify, distribute, sell, or lease 其软件（其中核实过的仓库仍在 allows.txt） | https://policies.google.com/terms
-docker.io/semitechnologies/* # 禁止：semitechnologies/weaviate 新版把 wl 目录企业代码编入服务端; 许可原文 all rights reserved, only available under a separate enterprise license（其中核实过的仓库仍在 allows.txt） | https://github.com/weaviate/weaviate/blob/HEAD/wl/LICENSE-WEAVIATE
-docker.io/shingarey/foundationpose_custom_cuda121 # 未确认：第三方自建 FoundationPose 环境镜像, 无 Dockerfile; 上游 FoundationPose 仅限非商业, CUDA 等内容无法核实 | https://hub.docker.com/r/shingarey/foundationpose_custom_cuda121
-docker.io/sickcodes/docker-osx # 禁止：auto 标签内置预装 macOS 磁盘 (下载 images.sick.codes/mac_hdd_ng_auto.img), 属 Apple 专有系统, 不可再分发 | https://github.com/sickcodes/Docker-OSX/blob/HEAD/Dockerfile.auto
-docker.io/signoz/signoz # 禁止：Makefile 指定 signoz/signoz 为企业版构建; ee 许可原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/SigNoz/signoz/blob/HEAD/ee/LICENSE
-docker.io/solace/solace-pubsub-standard # 禁止：专有软件; 原文 Licensee will not: assign, sublicense, sell, rent, lease or distribute the Software | https://solace.com/wp-content/uploads/2025/08/Solace-Non-Production-Software-License-v1.0-21Aug2025.pdf
-docker.io/sonatype/* # 禁止：nexus3 为 Community Edition, 受专有 EULA 约束: non-sublicensable, 且不得 market, sell, resell, rent, sublicense, distribute or lease the Product（其中核实过的仓库仍在 allows.txt） | https://www.sonatype.com/dnt/usage/community-edition-eula
-docker.io/sonicorg/sonic-client-web-base # 找不到源码仓库或许可证：基础镜像自身没有公开的 Dockerfile 或许可声明 | https://github.com/SonicCloudOrg/sonic-client-web/blob/HEAD/Dockerfile
-docker.io/sourcegraph/* # 禁止：sourcegraph/server 等含企业版代码; 原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software（其中核实过的仓库仍在 allows.txt） | https://github.com/sourcegraph/sourcegraph-public-snapshot/blob/HEAD/LICENSE.enterprise
-docker.io/stanfordvl/behavior # 禁止：镜像构建时安装 NVIDIA Isaac Sim; 许可原文 You may not: Sell, rent, sublicense, transfer, distribute or otherwise make available to others | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
-docker.io/starrocks/* # 部分仓库不合规或未核实：starlet-artifacts-*、starlet-dev-env-*（其中核实过的仓库仍在 allows.txt） | https://github.com/StarRocks/starrocks/blob/HEAD/LICENSE.txt
-docker.io/steamcmd/* # 禁止：steamcmd/steamcmd 内含 Valve SteamCMD; 协议原文 you may not, in whole or in part, copy, photocopy, reproduce, publish, distribute ... Content and Services（其中核实过的仓库仍在 allows.txt） | https://store.steampowered.com/subscriber_agreement/
-docker.io/streamnative/* # 禁止：sn-platform 与 StreamNative operator 镜像为商业产品; 原文 will require a valid StreamNative subscription（其中核实过的仓库仍在 allows.txt） | https://hub.docker.com/r/streamnative/sn-platform
-docker.io/sulinggg/openwrt # 未确认：每日编译的固件打包大量第三方软件包, 仓库 MIT 只覆盖构建脚本, 内容无法核实 | https://github.com/SuLingGG/OpenWrt-Docker/blob/HEAD/README.md
-docker.io/superbench/superbench # 未确认：含 NVIDIA CUDA 基础镜像, Intel MLC, AMD AOCC, MLNX_OFED 等厂商组件, 各自再分发条款未能核实 | https://github.com/microsoft/superbenchmark/blob/HEAD/dockerfile/cuda12.4.dockerfile
-docker.io/supermanito/arcadia # 未确认：源码 MIT, 但仓库无 Dockerfile, 镜像内置内容无法核实 | https://github.com/SuperManito/Arcadia/blob/HEAD/LICENSE
-docker.io/superng6/aria2 # 未确认：打包仓库没有 LICENSE, 镜像内自带脚本的授权无法确认 | https://github.com/SuperNG6/Docker-Aria2/blob/HEAD/Dockerfile
-docker.io/superng6/qbittorrentee # 未确认：打包仓库没有 LICENSE, 镜像内自带脚本的授权无法确认 | https://github.com/SuperNG6/docker-qbittorrent/blob/HEAD/Dockerfile
-docker.io/surrealdb/* # 部分仓库不合规或未核实：surrealdb-enterprise（其中核实过的仓库仍在 allows.txt） | https://github.com/surrealdb/surrealdb/blob/HEAD/LICENSE
-docker.io/tabbyml/tabby # 禁止：默认 feature 含 ee (tabby-webserver); 原文 it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software | https://github.com/TabbyML/tabby/blob/HEAD/ee/LICENSE
-docker.io/tdengine/* # 禁止：idmp-ee 与 tsdb-ee 等为企业版; 原文 TDengine IDMP Enterprise Edition is proprietary software | https://hub.docker.com/r/tdengine/idmp-ee
-docker.io/temporalio/* # 部分仓库不合规或未核实：cloud-ui、cloud-operator（其中核实过的仓库仍在 allows.txt） | https://github.com/temporalio/temporal/blob/HEAD/LICENSE
-docker.io/tensorfusion/tensor-fusion-client # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/tensorfusion/tensor-fusion-hypervisor # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/tensorfusion/tensor-fusion-node-discovery # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/tensorfusion/tensor-fusion-worker # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/tensorfusion/vgpu-provider-ascend # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/tensorfusion/vgpu-provider-musa # 未确认：README 称 GPU-over-IP 等高级功能未完全开源, 相关镜像的再分发条款未找到 | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
-docker.io/thomassong/gpu-admission # 找不到源码仓库或许可证：个人镜像, 无源码链接; 疑似 tkestack/gpu-admission 构建但无法确认 | https://hub.docker.com/r/thomassong/gpu-admission
-docker.io/tinymediamanager/tinymediamanager # 禁止：专有软件; EULA 原文 not to lease, rent, loan, redistribute, sublease, sublicense the Software | https://www.tinymediamanager.org/eula/
-docker.io/tomkellygenetics/universc # 未确认：内含基于 cellranger_clean 编译的 Cell Ranger 3.0.2，上游称其源码开源(MIT 或 AGPL 说法不一)，当前 10x 许可禁止再分发，无法取得该版本源码许可核实 | https://github.com/minoda-lab/universc/blob/HEAD/Dockerfile
-docker.io/tryretool/backend # 禁止：Retool 专有软件；客户条款仅授予 non-sublicensable, non-transferable 许可且 solely as necessary to use the Retool Platform | https://docs.retool.com/legal/customer-terms-of-service
-docker.io/tugraph/tugraph-bdci-finbench # 未确认：llam_infer_service、geaflow 系列等镜像无对应 Dockerfile 可核实内含组件 | https://github.com/TuGraph-family/tugraph-db/blob/HEAD/LICENSE
-docker.io/tugraph/tugraph-bdci-tugraphdb # 未确认：llam_infer_service、geaflow 系列等镜像无对应 Dockerfile 可核实内含组件 | https://github.com/TuGraph-family/tugraph-db/blob/HEAD/LICENSE
-docker.io/tutelgroup/* # 部分仓库不合规或未核实：镜像没有公开 Dockerfile，无法确认内含的厂商组件 | https://github.com/microsoft/Tutel/blob/HEAD/LICENSE
-docker.io/ubuntu/* # 禁止：ubuntu/authentik-server 打包了整个 authentik/ 目录含 enterprise 代码；其 EE 许可写明 it is forbidden to copy, merge, publish, distribute（其中核实过的仓库仍在 allows.txt） | https://github.com/goauthentik/authentik/blob/HEAD/authentik/enterprise/LICENSE
-docker.io/ultralytics/* # 部分仓库不合规或未核实：coco、xview、mnist 可能内含限制性数据集（其中核实过的仓库仍在 allows.txt） | https://github.com/ultralytics/ultralytics/blob/HEAD/LICENSE
-docker.io/unityci/editor # 禁止：镜像内是专有的 Unity Editor；条款授权 non-sublicensable 且仅限 Authorized Users，You may not make available all or any part of the Unity Editor to End Users | https://unity.com/legal/editor-terms-of-service/software
-docker.io/vdsm/virtual-dsm # 失效：Docker Hub 上不存在该仓库，无法匿名拉取 | https://hub.docker.com/v2/repositories/vdsm/virtual-dsm/
-docker.io/vernemq/* # 禁止：vernemq/vernemq 官方二进制镜像受 EULA 约束：You must not ... distribute, publish, transfer, or otherwise make available the Software to any Third Party（其中核实过的仓库仍在 allows.txt） | https://vernemq.com/end-user-license-agreement
-docker.io/victoriametrics/* # 禁止：vmanomaly、vmgateway、vmbackupmanager 及各仓库 -enterprise 标签为企业版；ESA 仅允许订阅客户为使用功能而分发（其中核实过的仓库仍在 allows.txt） | https://victoriametrics.com/legal/esa/
-docker.io/vllm/* # 禁止：vllm/vllm-tpu 内含 libtpu(PyPI 标注 Google Cloud Platform Terms of Service)；其软件条款仅授予 non-sublicensable, non-transferable 的 reproduce and use 许可（其中核实过的仓库仍在 allows.txt） | https://cloud.google.com/terms/service-terms
-docker.io/wandb/* # 禁止：wandb/local 等为 W&B 专有服务端；条款禁止 resell, distribute, sub-license or rent the W&B Assets | https://site.wandb.ai/terms/
-docker.io/weaveworks/* # 部分仓库不合规或未核实：launcher-agent、kubernetes-anywhere、java 等旧镜像无源码（其中核实过的仓库仍在 allows.txt） | https://github.com/weaveworks/weave/blob/HEAD/LICENSE
-docker.io/webdevops/* # 部分仓库不合规或未核实：php-dev、php-apache-dev、php-nginx-dev 内置专有的 Blackfire 和 Tideways（其中核实过的仓库仍在 allows.txt） | https://github.com/webdevops/Dockerfile/blob/HEAD/docker/php-dev/8.3/Dockerfile
-docker.io/wechatopenai/* # 禁止：weknora-sandbox 的 desktop 标签安装 google-chrome-stable；Google 条款：You may not copy, modify, distribute, sell, or lease any part of our services or software | https://policies.google.com/terms
-docker.io/wiznote/wizserver # 找不到源码仓库或许可证：专有服务端，未找到源码许可或再分发条款 | https://hub.docker.com/r/wiznote/wizserver
-docker.io/wjie520/vllm_kunlun # 未确认：无描述无源码链接，内含昆仑芯 XPU SDK 的分发条款无法确认 | https://hub.docker.com/r/wjie520/vllm_kunlun
-docker.io/woodpeckerci/* # 部分仓库不合规或未核实：多数 plugin-* 的源码未能核实（其中核实过的仓库仍在 allows.txt） | https://github.com/woodpecker-ci/woodpecker/blob/HEAD/LICENSE
-docker.io/xhongc/music_tag_web # 禁止：README 附加协议：禁止任何形式的商业用途，不得使用本代码进行任何形式的牟利/贩卖/传播，且声明与 GPL 冲突时以附加协议为准 | https://github.com/xhongc/music-tag-web/blob/HEAD/README.md
-docker.io/xiaoyaliu/alist # 找不到源码仓库或许可证：无源码与许可声明，内嵌他人网盘内容数据 | https://hub.docker.com/r/xiaoyaliu/alist
-docker.io/xixihahaliu01/qanything-linux # 未确认：代码为 AGPL-3.0，但此环境镜像无 Dockerfile，无法确认内含模型与 CUDA 等组件的许可 | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
-docker.io/xixihahaliu01/qanything-mac # 未确认：代码为 AGPL-3.0，但此环境镜像无 Dockerfile，无法确认内含模型与 CUDA 等组件的许可 | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
-docker.io/xixihahaliu01/qanything-win # 未确认：代码为 AGPL-3.0，但此环境镜像无 Dockerfile，无法确认内含模型与 CUDA 等组件的许可 | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
-docker.io/ypptec/nascab # 找不到源码仓库或许可证：专有软件，未找到许可或再分发条款 | https://hub.docker.com/r/ypptec/nascab
-docker.io/yyhuni/lunafox-agent # 禁止：闭源 Agent；声明不授予 public/third-party redistribution, external registry forwarding | https://github.com/yyhuni/lunafox/blob/HEAD/NOTICE-CLOSED-ARTIFACTS.md
-docker.io/zabbix/* # 禁止：zabbix/zabbix-bridge-adapter 为专有软件；EULA：you shall not copy, reproduce, distribute, sell, lease, rent, sublicense（其中核实过的仓库仍在 allows.txt） | https://www.zabbix.com/mobile_app_eula
-docker.io/zhaojun1998/zfile-pro # 未确认：收费专业版(开源版 MIT 不覆盖)，未找到其再分发条款 | https://hub.docker.com/r/zhaojun1998/zfile-pro
-docker.io/zilliz/* # 禁止：zilliz/attu 2.6.0 起为专有许可，仅允许 Use the official binaries，未授予再分发（其中核实过的仓库仍在 allows.txt） | https://github.com/zilliztech/attu/blob/HEAD/LICENSE
-docker.osgeo.org/** # 整站通配，仓库内项目无法列全，许可证各不相同（其中核实过的仓库仍在 allows.txt） | https://github.com/geoserver/geoserver/blob/HEAD/LICENSE.md ; https://github.com/libgeos/geos/blob/HEAD/COPYING ; https://github.com/postgis/postgis/blob/HEAD/COPYING
-gcr.io/** # 无法判断：多租户仓库，任何 GCP 项目都可发布，无法枚举（已改为下方白名单中的具体仓库）（其中核实过的仓库仍在 allows.txt） | https://gcr.io/v2/deeplearning-platform-release/tags/list
-gcr.io/kaniko-project/* # 构建来源或许可未能确认（其中核实过的仓库仍在 allows.txt） | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
-ghcr.io/666ghj/bettafish # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/666ghj/packages/container/package/bettafish
-ghcr.io/agent-infra/** # 部分仓库不合规或未核实：sandbox 的 Dockerfile 未公开，内置浏览器来源不明 | https://ghcr.io/v2/agent-infra/sandbox/tags/list
-ghcr.io/ai-dock/comfyui # 禁止：分发镜像需作者明确授权 | https://github.com/ai-dock/comfyui/blob/main/LICENSE.md
-ghcr.io/ai-dynamo/** # 部分镜像基于 NVIDIA 容器，禁止单独分发（其中核实过的仓库仍在 allows.txt） | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
-ghcr.io/ai-dynamo/grove/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
-ghcr.io/analogj/scrutiny # 无法判断：Web 界面基于专有的 Envato 模板，第三方再分发权无法确认 | https://github.com/AnalogJ/scrutiny/blob/HEAD/webapp/frontend/LICENSE.md
-ghcr.io/ansible/** # 部分仓库不合规或未核实：含内置模型的镜像（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/ansible/packages?visibility=public
-ghcr.io/apache/** # airflow 镜像含 msodbcsql18（其中核实过的仓库仍在 allows.txt） | https://www.chainguard.dev/legal/software-license-agreement-msodbc
-ghcr.io/apache/skywalking/* # 子通配的包列表无法枚举，可按具体仓库核实后加回（其中核实过的仓库仍在 allows.txt） | https://github.com/apache/skywalking/blob/HEAD/LICENSE
-ghcr.io/aquasecurity/** # 部分仓库不合规或未核实：trivy-test-images 转存第三方镜像（其中核实过的仓库仍在 allows.txt） | https://github.com/aquasecurity/trivy-test-images
-ghcr.io/armbian/apt-cacher-ng # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/builder # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/cache-kernel # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/git_cdn # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/kernel # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/kernel-meson64-current # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/kernel-rk35xx-vendor # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/kernel-rockchip64-current # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/kernel-rockchip64-edge # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/rootfs # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/rootfs-arm64-trixie-cli # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/uboot-lubancat2-current # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/os/uboot-nanopi-r6s-current # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/repository-update # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/shallow/kernel-git-shallow # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/armbian/website # 未确认：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
-ghcr.io/axoflow/axoflow-otel-collector # 未确认：部分镜像来自非公开仓库 | https://github.com/orgs/axoflow/packages?visibility=public
-ghcr.io/baizeai/** # 部分仓库不合规或未核实：kcover-agent-metax 含无许可说明的厂商工具（其中核实过的仓库仍在 allows.txt） | https://github.com/baizeai/kcover
-ghcr.io/berriai/litellm # 禁止：镜像含企业版代码 | https://github.com/BerriAI/litellm/blob/main/litellm/enterprise/LICENSE.md
-ghcr.io/binary-husky/gpt_academic_with_latex # 禁止：内置微软 Windows 字体和方正字体 | https://ghcr.io/binary-husky/gpt_academic_with_latex:master ; https://learn.microsoft.com/en-us/typography/fonts/font-faq
-ghcr.io/blakeblackshear/** # frigate -rk tag 含 Rockchip 运行库，仅有限授权（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
-ghcr.io/browserless/chromium # 无法判断：内置 Google Chrome for Testing，未找到再分发授权 | https://github.com/browserless/browserless/blob/HEAD/docker/chromium/Dockerfile ; https://unpkg.com/playwright-core@1.66.1/browsers.json
-ghcr.io/canner/* # 部分仓库不合规或未核实：部分镜像无源码或许可（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/canner/packages?visibility=public
-ghcr.io/cdelivery-dev/* # 部分仓库不合规或未核实：除 cdelivery 外的包无法列出（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/cdelivery-dev/packages?visibility=public
-ghcr.io/chaosblade-io/chaosblade-agent # 未确认：部分镜像无源码或许可 | https://github.com/orgs/chaosblade-io/packages?visibility=public
-ghcr.io/chaosblade-io/chaosblade-space-exploration/svc-topo # 未确认：部分镜像无源码或许可 | https://github.com/orgs/chaosblade-io/packages?visibility=public
-ghcr.io/cirruslabs/** # 含 macOS 与 Android SDK 镜像，许可禁止再分发（其中核实过的仓库仍在 allows.txt） | https://www.apple.com/legal/sla/docs/macOSSequoia.pdf ; https://developer.android.com/studio/terms
-ghcr.io/coder/** # 部分仓库不合规或未核实：agent-relay 等找不到源码（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/coder/packages?visibility=public
-ghcr.io/containerd/** # 含裸 Windows 基础镜像（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
-ghcr.io/containerd/nri/plugins/* # 子通配的包列表无法枚举，可按具体仓库核实后加回（其中核实过的仓库仍在 allows.txt） | https://github.com/containerd/nri/blob/HEAD/LICENSE
-ghcr.io/cross-rs/** # Solaris 镜像含 Oracle 头文件和 libc（推断，未确认是同一份协议）（其中核实过的仓库仍在 allows.txt） | https://www.oracle.com/contracts/docs/terms_oracle_solaris_170415.pdf
-ghcr.io/deepflowio/rust-build # 禁止：内含 Android NDK，SDK 许可禁止再分发 | https://developer.android.com/ndk/downloads ; https://ghcr.io/v2/deepflowio/rust-build/manifests/latest (config history)
-ghcr.io/devmachine-fr/cert-manager-alidns-webhook # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/devmachine-fr/packages/container/package/cert-manager-alidns-webhook
-ghcr.io/dynamia-ai/ascend/charts/npu-exporter # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/charts/hami-enterprise-crds # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/enpu-runtime # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hami-cli # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hami-commercial/hami # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hami-enterprise # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/charts/hcu-exporter-charts # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin-hami # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin-mig # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/hcu-device-plugin # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/hygon/hcu-exporter # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/iluvatar/charts/ix-device-plugin # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/kantaloupe/kantaloupe-chart # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/kube-image-watch # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/vendor/charts # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/dynamia-ai/vendor/main # 未确认：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
-ghcr.io/elf-io/* # 部分仓库不合规或未核实：GitHub 组织无法访问，包列表无法读取 | https://github.com/elf-io?tab=packages
-ghcr.io/fish2018/pansou-web # 无法判断：前端仓库没有许可证 | https://github.com/fish2018/pansou-web ; https://ghcr.io/v2/fish2018/pansou-web/manifests/latest
-ghcr.io/freecodecamp/devdocs # 打包了非开源许可的文档（如 Tailwind CSS） | https://github.com/tailwindlabs/tailwindcss.com#license ; https://github.com/freeCodeCamp/devdocs/blob/HEAD/Dockerfile ; https://devdocs.io/docs/docs.json
-ghcr.io/getpaseo/* # 内置 Anthropic claude-agent-sdk（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
-ghcr.io/getsentry/* # unity-docker 含 Unity Editor 和 Android SDK（其中核实过的仓库仍在 allows.txt） | https://unity.com/legal/editor-terms-of-service/software
-ghcr.io/gnzsnz/ib-gateway # 内含 IB Gateway；依据 IB 客户协议（安装时的 EULA 未取到） | https://www.lynxbroker.com/media/doc/ib_clientagreement.pdf
-ghcr.io/goauthentik/** # server 镜像含企业版代码（其中核实过的仓库仍在 allows.txt） | https://github.com/goauthentik/authentik/blob/main/authentik/enterprise/LICENSE
-ghcr.io/google/** # xnnpack/android 含 Android NDK（其中核实过的仓库仍在 allows.txt） | https://developer.android.com/studio/terms
-ghcr.io/grafana/* # 部分仓库不合规或未核实：部分包找不到源码，包列表无法完整读取（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/grafana/packages?visibility=public
-ghcr.io/hassio-addons/** # 含 unifi、plex 专有软件（其中核实过的仓库仍在 allows.txt） | https://www.ui.com/eula/ ; https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
-ghcr.io/home-operations/* # 含 plex、emby 专有软件（其中核实过的仓库仍在 allows.txt） | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://emby.media/terms.html
-ghcr.io/huaweiclouddeveloper/cluster-api-huawei-controller # 未确认：无法枚举 | https://github.com/huaweiclouddeveloper?tab=packages
-ghcr.io/huggingface/* # 部分仓库不合规或未核实：tgi-gaudi、tei-gaudi 含厂商 SDK，其余包无法完整列出（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/huggingface/packages?visibility=public
-ghcr.io/hwameistor/** # 部分仓库不合规或未核实：部分包没有关联源码（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/hwameistor/packages?visibility=public
-ghcr.io/immich-app/** # -rknn tag 含 Rockchip 运行库（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
-ghcr.io/infrastructure-io/tools # 未确认：topohub 无许可证 | https://github.com/infrastructure-io/topohub
-ghcr.io/infrastructure-io/topohub-tools # 未确认：topohub 无许可证 | https://github.com/infrastructure-io/topohub
-ghcr.io/jd-opensource/** # 内置专有的 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
-ghcr.io/kagent-dev/** # claude-harness 内置 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
-ghcr.io/kagent-dev/khook/** # 子通配的包列表无法枚举，可按具体仓库核实后加回（其中核实过的仓库仍在 allows.txt） | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
-ghcr.io/kagent-dev/kmcp/** # 子通配的包列表无法枚举，可按具体仓库核实后加回（其中核实过的仓库仍在 allows.txt） | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
-ghcr.io/kagenti/agent-examples/weather_service # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/agent-examples/weather_tool # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/bundle-service # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/charts/mcp-gateway # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/client-registration # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/code-review # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/cost-opt # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/humr/humr-base # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/incident # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/k8s-readonly-mcp-server # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-agent # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-backend # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-controller # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/authbridge # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/authbridge-envoy # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/client-registration # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/envoy-with-processor # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/kagenti-webhook # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-extensions/proxy-init # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-operator # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-operator/kagenti-operator # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-operator/kagenti-operator-chart # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-operator/platform-operator # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti-ui-v2 # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti/agents/research-agent # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti/backend # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti/kagenti-deps # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti/ui # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/kagenti/ui-oauth-secret # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/mcp-echo-server # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/mcp-gateway # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/research-agent # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/sec-scan # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/slack-researcher # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/test-agent # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kagenti/weather-service # 未确认：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
-ghcr.io/kedacore/* # 部分仓库不合规或未核实：tests-ibmmq 含 IBM MQ 客户端，其余测试镜像未核实（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/kedacore/test-tools/HEAD/e2e/images/ibmmq/Dockerfile
-ghcr.io/koodo-reader/koodo-reader # 无法判断：含无许可头、无源码的压缩代码 | https://github.com/koodo-reader/koodo-reader/blob/HEAD/LICENSE ; https://github.com/koodo-reader/koodo-reader/blob/HEAD/.gitignore ; https://github.com/koodo-reader/koodo-reader/tree/HEAD/src/assets/lib
-ghcr.io/ksmartdata/** # 含专有的 MongoDB Agent（其中核实过的仓库仍在 allows.txt） | https://github.com/mongodb/mongodb-kubernetes-operator/blob/master/scripts/dev/templates/agent/LICENSE
-ghcr.io/kubeflow/** # 部分仓库不合规或未核实：jupyter-pytorch-gaudi 含 Habana 专有软件包，docs-rag-ingest 等未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/kubeflow/packages?page=4
-ghcr.io/kubeflow/katib/* # 附条件通配：*-gpu 镜像含 NVIDIA CUDA 库，须按 CUDA EULA 分发（其中核实过的仓库仍在 allows.txt） | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
-ghcr.io/kubeflow/trainer/* # 附条件通配：deepspeed、torchtune 等运行时镜像含 NVIDIA CUDA 库，须按 CUDA EULA 分发（其中核实过的仓库仍在 allows.txt） | https://github.com/kubeflow/trainer/blob/HEAD/LICENSE
-ghcr.io/labring/calico # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/labring/packages/container/package/calico
-ghcr.io/lemker/unifi-os-server # 内含 Ubiquiti 专有软件 | https://www.ui.com/eula/
-ghcr.io/llm-d/** # 部分仓库不合规或未核实：llm-d-xpu 含厂商 SDK（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/llm-d/packages?page=2
-ghcr.io/lunatechlab/moontv # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/lunatechlab/packages/container/package/moontv
-ghcr.io/macbre/nginx-http3 # 无法判断：打包仓库没有许可证 | https://github.com/macbre/docker-nginx-http3 ; https://github.com/macbre/docker-nginx-http3/blob/HEAD/Dockerfile
-ghcr.io/megacloudcontainer/gvirtus/client # 未确认：部分镜像无源码或许可 | https://github.com/orgs/megacloudcontainer/packages
-ghcr.io/megacloudcontainer/gvirtus/server # 未确认：部分镜像无源码或许可 | https://github.com/orgs/megacloudcontainer/packages
-ghcr.io/mellanox/** # 部分仓库不合规或未核实：基于 NVIDIA DOCA 的镜像和无法列出的包未核实（其中核实过的仓库仍在 allows.txt） | https://www.nvidia.com/en-us/drivers/nvidia-license/networking.md
-ghcr.io/mendableai/firecrawl # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/mendableai/packages/container/package/firecrawl
-ghcr.io/metalbear-co/** # 含闭源的 operator，条款禁止分发（其中核实过的仓库仍在 allows.txt） | https://metalbear.com/legal/terms/
-ghcr.io/microsoft/** # 部分仓库不合规或未核实：garnet-nanoserver 等 Windows 镜像，另有大量示例包未逐一核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/microsoft/packages
-ghcr.io/microsoft/retina/* # 附条件通配：含 Windows 标签，只有 Linux 标签可分发（其中核实过的仓库仍在 allows.txt） | https://github.com/microsoft/retina/blob/HEAD/LICENSE
-ghcr.io/music-assistant/server # 内置 Widevine CDM 密钥，未找到分发授权 | https://github.com/music-assistant/server/blob/HEAD/Dockerfile.base ; https://github.com/music-assistant/server/blob/HEAD/.github/workflows/build-base-image.yml
-ghcr.io/nextcloud-releases/* # 部分仓库不合规或未核实：aio-onlyoffice、aio-eurooffice、office-documentserver 基于 ONLYOFFICE 文档服务（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/nextcloud-releases/packages
-ghcr.io/nousresearch/* # 部分仓库不合规或未核实：包列表无法读取，代码里引用到的镜像都不能匿名拉取 | https://github.com/orgs/NousResearch/packages
-ghcr.io/nvidia-ai-iot/vllm # 有条件：NVIDIA 容器许可禁止单独分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://ghcr.io/v2/nvidia-ai-iot/vllm/manifests/latest-jetson-thor
-ghcr.io/nvidia/** # 无法判断：含 NVIDIA 专有许可的驱动和 CUDA 镜像，未能全部核实 | https://www.nvidia.com/en-us/drivers/nvidia-license/
-ghcr.io/nvidia/gpu-operator # 含 NVIDIA CUDA 组件，不允许单独分发 | https://ghcr.io/v2/nvidia/gpu-operator (config history)
-ghcr.io/nvidia/k8s-device-plugin # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
-ghcr.io/nvidia/k8s-nim-operator # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
-ghcr.io/nvidia/kai-scheduler/* # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://github.com/orgs/NVIDIA/packages?q=kai-scheduler%2F
-ghcr.io/open-telemetry/** # 含基于 IBM WebSphere 的测试镜像（其中核实过的仓库仍在 allows.txt） | https://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/licenses/WSFPInstall/en.html
-ghcr.io/open-telemetry/opentelemetry-collector-releases/* # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发（其中核实过的仓库仍在 allows.txt） | https://ghcr.io/v2/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib/manifests/latest-windows-2022-amd64
-ghcr.io/open-webui/** # terminals 使用企业许可，禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/open-webui/terminals/blob/HEAD/LICENSE
-ghcr.io/openfaas/** # OpenFaaS CE EULA 禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/openfaas/faas/blob/master/EULA.md
-ghcr.io/openhands/agent-canvas # 禁止：内置 Anthropic 专有二进制 | https://ghcr.io/v2/openhands/agent-canvas/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
-ghcr.io/openinsight-proj/** # 部分仓库不合规或未核实：demo、autoinstrumentation-java 等未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/openinsight-proj/packages
-ghcr.io/phioranex/openclaw-docker # 禁止：内置 Anthropic claude 二进制和 Chrome | https://ghcr.io/v2/phioranex/openclaw-docker/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
-ghcr.io/presenton/presenton # 无法判断：内置组件没有许可证 | https://github.com/presenton/presenton/blob/HEAD/Dockerfile ; https://github.com/presenton/presenton-export
-ghcr.io/project-hami/** # 部分仓库不合规或未核实：vllm-metax 没有源码（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/project-hami/packages
-ghcr.io/project-zot/** # 部分仓库不合规或未核实：test-images、ci-images 转存第三方软件（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/project-zot/packages?page=2
-ghcr.io/projecthami/** # 无法判断：没有找到任何包 | https://github.com/orgs/projecthami/packages
-ghcr.io/ptbsare/home-assistant-addons/aarch64-addon-sherpa-onnx-tts-stt # 无法判断：仓库无许可证，内置模型的数据集仅限非商业 | https://huggingface.co/csukuangfj/matcha-icefall-zh-baker/blob/main/README.md ; https://github.com/ptbsare/home-assistant-addons
-ghcr.io/pterodactyl/* # 部分仓库不合规或未核实：部分镜像无源码（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/pterodactyl/packages
-ghcr.io/puppeteer/puppeteer # 内置 Google Chrome | https://policies.google.com/terms
-ghcr.io/rancher/** # 部分仓库不合规或未核实：github-sync、ui-extension 等未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/rancher/packages
-ghcr.io/run-ai/** # 部分仓库不合规或未核实：devcontainer 含 CUDA 头文件，chat-ui-db 未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/run-ai/packages
-ghcr.io/scaleapi/drugdiscoverybench # 禁止：内置专有的 Claude Code | https://ghcr.io/v2/scaleapi/drugdiscoverybench/manifests/1.0.2-lightweight ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
-ghcr.io/siderolabs/* # 部分仓库不合规或未核实：nonfree-kmod-nvidia*、nvidia-container-toolkit*、nvidia-fabricmanager* 含 NVIDIA 专有组件，hailort、rockchip-rknn、qaic 含专有固件或运行库（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/siderolabs/packages?q=nvidia
-ghcr.io/siemens/** # developer-portal-partners 限定用途（其中核实过的仓库仍在 allows.txt） | https://github.com/siemens/developer-portal-partners/blob/HEAD/LICENSE.md
-ghcr.io/spidernet-io/** # rdma-tools 含 NVIDIA HPC-X，仅限内部分发（其中核实过的仓库仍在 allows.txt） | https://developer.nvidia.com/networking/hpc-x/eula
-ghcr.io/timeplus-io/** # 构建镜像内含 Apple macOS SDK（其中核实过的仓库仍在 allows.txt） | https://www.apple.com/legal/sla/docs/xcode.pdf
-ghcr.io/toeverything/affine-graphql # 失效：匿名拉取被拒，不存在或未公开 | https://github.com/orgs/toeverything/packages/container/package/affine-graphql
-ghcr.io/vllm-project/** # 部分仓库不合规或未核实：其余含厂商 SDK 的镜像未核实（其中核实过的仓库仍在 allows.txt） | https://github.com/orgs/vllm-project/packages
-ghcr.io/vllm-project/semantic-router/* # 附条件通配：部分镜像含 CUDA 或 ROCm 库，须按对应厂商条款分发（其中核实过的仓库仍在 allows.txt） | https://github.com/vllm-project/semantic-router/blob/HEAD/LICENSE
-ghcr.io/vllm-project/vllm-ascend # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-k8s.gcr.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
-lscr.io/linuxserver/** # 内含 plex、emby、unifi、chrome、vscode 等禁止再分发的专有软件（其中核实过的仓库仍在 allows.txt） | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
-mcr.microsoft.com/aks/** # 禁止：含 Windows GPU 驱动等 Windows 及 GPU 专有内容 | https://mcr.microsoft.com/v2/aks/aks-windows-gpu-device-plugin/tags/list
-mcr.microsoft.com/azure-powershell # 未确认：仓库根 LICENSE.txt 为微软软件许可条款 与镜像内模块许可关系未核实 | https://raw.githubusercontent.com/Azure/azure-powershell/HEAD/LICENSE.txt
-mcr.microsoft.com/devcontainers/anaconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/devcontainers/anaconda/tags/list
-mcr.microsoft.com/devcontainers/miniconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/devcontainers/miniconda/tags/list
-mcr.microsoft.com/devcontainers/universal # 未确认：大杂烩镜像含 conda 等多种组件 未逐一核实 | https://mcr.microsoft.com/v2/devcontainers/universal/tags/list
-mcr.microsoft.com/dotnet/framework/aspnet # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/aspnet/tags/list
-mcr.microsoft.com/dotnet/framework/runtime # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/runtime/tags/list
-mcr.microsoft.com/dotnet/framework/samples # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/samples/tags/list
-mcr.microsoft.com/dotnet/framework/sdk # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/sdk/tags/list
-mcr.microsoft.com/dotnet/framework/wcf # 禁止：基于 Windows Server Core 且含专有 .NET Framework | https://mcr.microsoft.com/v2/dotnet/framework/wcf/tags/list
-mcr.microsoft.com/msedge/** # 禁止：Edge 浏览器专有 | https://mcr.microsoft.com/v2/_catalog
-mcr.microsoft.com/mssql/** # 禁止：SQL Server 专有软件 | https://mcr.microsoft.com/v2/_catalog
-mcr.microsoft.com/oss/** # 禁止：含 Windows 基础层仓库及未核实内容 不可整体放行（其中核实过的仓库仍在 allows.txt） | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
-mcr.microsoft.com/oss/appscode/haproxy # 未确认：打包来源与许可未核实 | https://mcr.microsoft.com/v2/oss/appscode/haproxy/tags/list
-mcr.microsoft.com/oss/appscode/voyager # 未确认：AppsCode 后续版本改用非开源许可 未核实 | https://mcr.microsoft.com/v2/oss/appscode/voyager/tags/list
-mcr.microsoft.com/oss/azcu/go-dev # 找不到源码仓库或许可证：内部开发镜像 内容未知 | https://mcr.microsoft.com/v2/oss/azcu/go-dev/tags/list
-mcr.microsoft.com/oss/azure/secrets-store/canary/preview/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/canary/preview/provider-azure-arc/tags/list
-mcr.microsoft.com/oss/azure/secrets-store/preview/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/preview/provider-azure-arc/tags/list
-mcr.microsoft.com/oss/azure/secrets-store/stable/provider-azure-arc # 未确认：未对应到已核实的开源上游 | https://mcr.microsoft.com/v2/oss/azure/secrets-store/stable/provider-azure-arc/tags/list
-mcr.microsoft.com/oss/azure/throttled # 找不到源码仓库或许可证：未找到公开源码 | https://mcr.microsoft.com/v2/oss/azure/throttled/tags/list
-mcr.microsoft.com/oss/grafana/grafana-image-renderer # 未确认：内含下载的浏览器内核 来源未核实 | https://mcr.microsoft.com/v2/oss/grafana/grafana-image-renderer/tags/list
-mcr.microsoft.com/oss/intel/intel-vpu-plugin # 未确认：可能内含 Movidius 固件或专有库 未核实 | https://mcr.microsoft.com/v2/oss/intel/intel-vpu-plugin/tags/list
-mcr.microsoft.com/oss/kubernetes/windows-host-process-containers-base-image # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/windows-host-process-containers-base-image/tags/list
-mcr.microsoft.com/oss/kubernetes/windows-pause-image-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/kubernetes/windows-pause-image-base/tags/list
-mcr.microsoft.com/oss/nvidia/dcgm-exporter # 未确认：内含 NVIDIA DCGM 二进制 分发许可未核实 | https://mcr.microsoft.com/v2/oss/nvidia/dcgm-exporter/tags/list
-mcr.microsoft.com/oss/prometheus/windows-exporter # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/prometheus/windows-exporter/tags/list
-mcr.microsoft.com/oss/tutum/curl # 未确认：上游已停更 打包许可未核实 | https://mcr.microsoft.com/v2/oss/tutum/curl/tags/list
-mcr.microsoft.com/oss/v2/calico/cni-windows # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/cni-windows/tags/list
-mcr.microsoft.com/oss/v2/calico/node-windows # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/calico/node-windows/tags/list
-mcr.microsoft.com/oss/v2/kubernetes/windows-pause-image-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/kubernetes/windows-pause-image-base/tags/list
-mcr.microsoft.com/oss/v2/nvidia/compute-domain-controller # 未确认：compute domain 可能内含 NVIDIA IMEX 专有组件 未核实 | https://mcr.microsoft.com/v2/oss/v2/nvidia/compute-domain-controller/tags/list
-mcr.microsoft.com/oss/v2/nvidia/dcgm-exporter # 未确认：内含 NVIDIA DCGM 库及 profiling 组件 二进制分发许可未核实 | https://mcr.microsoft.com/v2/oss/v2/nvidia/dcgm-exporter/tags/list
-mcr.microsoft.com/oss/v2/nvidia/dra-driver-nvidia-gpu # 未确认：可能内含 NVIDIA 专有组件 未核实 | https://mcr.microsoft.com/v2/oss/v2/nvidia/dra-driver-nvidia-gpu/tags/list
-mcr.microsoft.com/oss/v2/project-dalec/dalec/sles15/worker # 未确认：SUSE 基础层条款未核实 | https://mcr.microsoft.com/v2/oss/v2/project-dalec/dalec/sles15/worker/tags/list
-mcr.microsoft.com/oss/v2/project-dalec/dalec/windowscross/worker # 未确认：Windows 交叉编译工具链内容未核实 | https://mcr.microsoft.com/v2/oss/v2/project-dalec/dalec/windowscross/worker/tags/list
-mcr.microsoft.com/oss/v2/prometheus-community/windows-exporter # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/prometheus-community/windows-exporter/tags/list
-mcr.microsoft.com/oss/v2/rocm/device-metrics-exporter # 未确认：内含 AMD GPU agent 库 许可未核实 | https://mcr.microsoft.com/v2/oss/v2/rocm/device-metrics-exporter/tags/list
-mcr.microsoft.com/oss/v2/windows/nanoserver-base # 禁止：含 Windows 基础层标签或清单 | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
-mcr.microsoft.com/playwright/mcp # 禁止：1.57 起内置 Google Chrome for Testing 专有浏览器 | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
-mcr.microsoft.com/vscode/devcontainers/anaconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/vscode/devcontainers/anaconda/tags/list
-mcr.microsoft.com/vscode/devcontainers/miniconda # 未确认：内含 Anaconda 发行版或 conda 软件源包 其再分发条款受限或未核实 | https://mcr.microsoft.com/v2/vscode/devcontainers/miniconda/tags/list
-mcr.microsoft.com/vscode/devcontainers/repos/microsoft/vscode # 未确认：大杂烩镜像含 conda 等多种组件 未逐一核实 | https://mcr.microsoft.com/v2/vscode/devcontainers/repos/microsoft/vscode/tags/list
-mcr.microsoft.com/vscode/devcontainers/universal # 未确认：大杂烩镜像含 conda 等多种组件 未逐一核实 | https://mcr.microsoft.com/v2/vscode/devcontainers/universal/tags/list
-mcr.microsoft.com/windows/** # 禁止：Windows 基础镜像 | https://mcr.microsoft.com/v2/_catalog
-nvcr.io/** # NVIDIA 软件许可未明示授权不得分发 | https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/
-ollama.ai/** # 含非商业许可模型（如 command-r）（其中核实过的仓库仍在 allows.txt） | https://registry.ollama.ai/v2/library/command-r/blobs/sha256:945eaa8b14280408800a409b7db5d18dbb266a21610d85cb8eb32c93c3243f90
-public.ecr.aws/bitnami/* # 无法判断：目录下没有任何仓库 | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
-public.ecr.aws/datadog/** # 部分镜像受 Datadog EULA 限制，禁止分发 | https://datadoghq.com/legal/eula
-public.ecr.aws/datadog/agent # 未确认：DHI 的同类镜像含 msodbcsql18，此官方镜像未核对 | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
-public.ecr.aws/docker/** # 含 couchbase 企业版、websphere-liberty（其中核实过的仓库仍在 allows.txt） | https://scancode-licensedb.aboutcode.org/couchbase-enterprise.LICENSE
-public.ecr.aws/docker/library/clearlinux # 未确认：官方许可清单页 download.clearlinux.org/current/licenses 本次无法打开, 源仓库无 LICENSE | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
-public.ecr.aws/dynatrace/** # Dynatrace 订阅条款禁止分发 | https://assets.dynatrace.com/global/legal/Online-SA-April-2023-English.pdf
-public.ecr.aws/dynatrace/dynatrace-bindplane-otel-collector # 仓库没有任何 tag，无法核实 | https://public.ecr.aws/v2/dynatrace/dynatrace-bindplane-otel-collector/tags/list
-public.ecr.aws/lambda/** # 深度学习镜像含 CUDA 工具包（其中核实过的仓库仍在 allows.txt） | https://docs.nvidia.com/cuda/eula/index.html
-public.ecr.aws/ubuntu/** # authentik-server 含企业版代码（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/goauthentik/authentik/version/2026.5.8/authentik/enterprise/LICENSE
-quay.io/ascend/* # 部分仓库不合规或未核实：需要登录才能列出，其余仓库未核实（其中核实过的仓库仍在 allows.txt） | https://www.hiascend.com/en/legal/softlicense
-quay.io/ascend/cann # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/llamafactory # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/hiyouga/LLaMA-Factory/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/manylinux # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/ms-swift # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/modelscope/ms-swift/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/sglang # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/sgl-project/sglang/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/torch-npu # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/pytorch/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/triton # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/Ascend/triton-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/verl # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/verl-project/verl/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/vllm-ascend # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/ascend/vllm-omni # 未确认：内含昇腾 CANN 工具包，再分发条款未能取得 | https://github.com/vllm-project/vllm-omni/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
-quay.io/brancz/* # 无法判断：个人测试仓库，许可未确认（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=brancz&public=true
-quay.io/coreos/* # 部分仓库不合规或未核实：含 Tectonic 商业产品镜像，其余旧镜像未找到许可（其中核实过的仓库仍在 allows.txt） | https://quay.io/api/v1/repository?namespace=coreos&public=true
-quay.io/kubespray/* # 含 RHEL 虚拟机磁盘，再分发须移除红帽商标（其中核实过的仓库仍在 allows.txt） | https://www.redhat.com/licenses/Red-Hat-EndUserLicenseAgreement_Global-English_202611.pdf
-quay.io/kubespray/cephfs-provisioner # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/cephfs-provisioner
-quay.io/kubespray/e2e-conformance # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/e2e-conformance
-quay.io/kubespray/flannel # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel
-quay.io/kubespray/flannel-cni-plugin # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel-cni-plugin
-quay.io/kubespray/gitlab-kubevirt # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/gitlab-kubevirt
-quay.io/kubespray/haproxy # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/haproxy
-quay.io/kubespray/hello-world # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/hello-world
-quay.io/kubespray/k8s-netchecker-agent # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-agent
-quay.io/kubespray/k8s-netchecker-server # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-server
-quay.io/kubespray/kpm # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm
-quay.io/kubespray/kpm-api # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-api
-quay.io/kubespray/kpm-backend # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-backend
-quay.io/kubespray/kpm-ui # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-ui
-quay.io/kubespray/kubectl # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/kubectl
-quay.io/kubespray/kubernetes-dashboard # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/kubernetes-dashboard
-quay.io/kubespray/nginx # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/nginx
-quay.io/minio/* # aistor 为商业软件，禁止再分发（其中核实过的仓库仍在 allows.txt） | https://www.min.io/legal/aistor-free-agreement
-quay.io/mongodb/* # mongodb-enterprise* 的客户协议禁止分发（其中核实过的仓库仍在 allows.txt） | https://downloads.mongodb.com/linux/mongodb-linux-x86_64-enterprise-ubuntu2204-9.0.9.tgz
-quay.io/nuclio/* # cuda-python 为 CUDA 开发工具包（其中核实过的仓库仍在 allows.txt） | https://docs.nvidia.com/cuda/eula/index.html
-quay.io/nuclio/prebaked-registry-nuclio # 转存或重打包的第三方镜像，条款不明 | https://github.com/nuclio/prebaked-registry/blob/HEAD/build.sh
-quay.io/opstree/* # 部分仓库不合规或未核实：内部和测试镜像未核实（其中核实过的仓库仍在 allows.txt） | https://quay.io/api/v1/repository?namespace=opstree&public=true
-quay.io/redhat-developer/* # 部分仓库不合规或未核实：部分镜像基于非 UBI 的红帽基础镜像（其中核实过的仓库仍在 allows.txt） | https://quay.io/v2/redhat-developer/kam/manifests/latest
-quay.io/tigera/* # calico-enterprise 为商业软件，禁止分发（其中核实过的仓库仍在 allows.txt） | https://www.tigera.io/legal/subscription-agreement/
-registry.gitlab.com/gitlab-org/** # 含 EE 镜像，EE 许可禁止分发（其中核实过的仓库仍在 allows.txt） | https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/LICENSE
-registry.jujucharms.com/** # 无法判断：需认证无法枚举，任意发布者可发布 | https://registry.jujucharms.com/v2/_catalog
-registry.k8s.io/** # 整站通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
-registry.librechat.ai/** # 会跳转到 ghcr.io 并可拉取任意仓库（其中核实过的仓库仍在 allows.txt） | https://registry.librechat.ai/v2/_catalog
-registry.rocket.chat/** # 含企业版代码，EE 许可禁止分发 | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
-registry.supertokens.io/** # 镜像含 ee/ 代码，EE 许可禁止分发 | https://github.com/supertokens/supertokens-core/blob/master/ee/LICENSE.md
-rocks.canonical.com/** # 无法判断：需认证无法核实，且据查已停用 | https://rocks.canonical.com/v2/
-us-central1-docker.pkg.dev/k8s-staging-images/** # 附条件通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
-us-central1-docker.pkg.dev/keephq/keep/keep-api # 禁止：含 ee/ 代码，EE 许可禁止分发 | https://github.com/keephq/keep/blob/HEAD/ee/LICENSE
-us.gcr.io/k8s-artifacts-prod/** # 附条件通配：可能包含 Windows 镜像，且 cuda-vector-add、dra-driver-nvidia-gpu 含 NVIDIA 组件（其中核实过的仓库仍在 allows.txt） | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+container-registry.oracle.com/** # Oracle-Proprietary | https://www.oracle.com/downloads/licenses/standard-license.html
+cr.weaviate.io/** # NonCommercial-Model / Weaviate-Enterprise | https://raw.githubusercontent.com/facebookresearch/ImageBind/main/README.md
+dhi.io/antigravity # Proprietary-AI-CLI | https://antigravity.google/terms
+dhi.io/antigravity-mixin # Proprietary-AI-CLI | https://antigravity.google/terms
+dhi.io/azure-functions-node # Microsoft-ODBC | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
+dhi.io/azure-functions-python # Microsoft-ODBC | https://packages.microsoft.com/debian/13/prod/pool/main/m/mssql-tools18/mssql-tools18_18.7.1.1-1_amd64.deb
+dhi.io/build # No-License-Found | https://github.com/docker-hardened-images/catalog/blob/main/package/main/build/alpine-3.23/2.yaml
+dhi.io/claude # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+dhi.io/claude-acp # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
+dhi.io/claude-mixin # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+dhi.io/copilot # Proprietary-AI-CLI | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
+dhi.io/copilot-mixin # Proprietary-AI-CLI | https://raw.githubusercontent.com/github/copilot-cli/main/LICENSE.md
+dhi.io/cursor # Proprietary-AI-CLI | https://cursor.com/terms-of-service
+dhi.io/cursor-mixin # Proprietary-AI-CLI | https://cursor.com/terms-of-service
+dhi.io/datadog-agent # Microsoft-ODBC | https://packages.microsoft.com/debian/13/prod/pool/main/m/msodbcsql18/msodbcsql18_18.7.1.1-1_amd64.deb
+dhi.io/dcgm-exporter # NVIDIA-Proprietary | https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/datacenter-gpu-manager-4-proprietary_4.8.0-2_amd64.deb
+dhi.io/devin # Proprietary-AI-CLI | https://cognition.ai/terms-of-service
+dhi.io/devin-mixin # Proprietary-AI-CLI | https://cognition.ai/terms-of-service
+dhi.io/docker # Docker-Scout-Offload / Unverified | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+dhi.io/droid # Proprietary-AI-CLI | https://factory.ai/legal/terms-of-service
+dhi.io/droid-mixin # Proprietary-AI-CLI | https://factory.ai/legal/terms-of-service
+dhi.io/kiro # Proprietary-AI-CLI | https://kiro.dev/license/
+dhi.io/kiro-mixin # Proprietary-AI-CLI | https://kiro.dev/license/
+dhi.io/langfuse # Langfuse-EE | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
+dhi.io/langfuse-worker # Langfuse-EE | https://raw.githubusercontent.com/langfuse/langfuse/main/ee/LICENSE
+dhi.io/litellm # LiteLLM-Enterprise | https://pypi.org/project/litellm-enterprise/0.1.97/
+dhi.io/litellm-database # LiteLLM-Enterprise | https://pypi.org/project/litellm-enterprise/0.1.97/
+dhi.io/minio # Unverified | https://github.com/docker-hardened-images/catalog/blob/main/image/minio/info.yaml
+dhi.io/nvidia-cuda # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+dhi.io/offload-mixin # Docker-Scout-Offload | https://github.com/docker-hardened-images/catalog/blob/main/image/offload-mixin/debian-13/offload-mixin.yaml
+dhi.io/sbx-templates # Proprietary-AI-CLI | https://github.com/docker-hardened-images/catalog/blob/main/package/main/sbx-templates/debian-13/1.yaml
+dhi.io/scout-cli # Docker-Scout-Offload / No-License-Found | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+dhi.io/scout-cli-mixin # Docker-Scout-Offload / No-License-Found | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+dhi.io/scout-sbom-indexer # Docker-Scout-Offload / No-License-Found | https://raw.githubusercontent.com/docker/scout-cli/main/LICENSE
+docker.elastic.co/** # Elastic-1.0 | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.getcollate.io/openmetadata/* # Microsoft-ODBC / Oracle-Instant-Client | https://www.chainguard.dev/legal/software-license-agreement-msodbc
+docker.getcollate.io/openmetadata/postgresql # Unverified | https://github.com/open-metadata/OpenMetadata/blob/HEAD/LICENSE
+docker.getcollate.io/openmetadata/server # Collate-Community-1.0 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/openmetadata-ui/LICENSE
+docker.io/1activegeek/airconnect # No-License-Found | https://github.com/1activegeek/docker-airconnect
+docker.io/1dev/* # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+docker.io/4pdosc/k8s-vdevice # NVIDIA-Container / NVIDIA-CUDA / Other-Accelerator-SDK / No-License-Found | https://github.com/4paradigm/k8s-vgpu-scheduler/blob/HEAD/LICENSE
+docker.io/569107519/alertsnitch-mysql # No-License-Found | https://hub.docker.com/r/569107519/alertsnitch-mysql
+docker.io/adriansegura99/** # Unverified | https://github.com/AdrianSeguraOrtiz/GENECI/blob/HEAD/LICENSE
+docker.io/agentaai/* # No-License-Found | https://hub.docker.com/r/agentaai/templates
+docker.io/alexzhc/* # No-License-Found | https://hub.docker.com/r/alexzhc/packages
+docker.io/allfunc/speedtest # No-License-Found | https://github.com/allfunc/docker-speedtest
+docker.io/altinity/* # No-License-Found | https://hub.docker.com/r/altinity/altinity-connector
+docker.io/amambadev/* # No-License-Found | https://hub.docker.com/r/amambadev/jenkins-agent-base
+docker.io/amazon/* # DynamoDB-Local | https://d1ni2b6xgvw0s0.cloudfront.net/v2.x/dynamodb_local_latest.tar.gz
+docker.io/amd64/* # IBM-Proprietary | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
+docker.io/amd64/clearlinux # No-License-Found | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
+docker.io/amir20/* # Unverified | https://github.com/amir20/dozzle/blob/HEAD/LICENSE
+docker.io/andrejorsula/space_robotics_bench # NVIDIA-Isaac-Sim | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
+docker.io/andywuwu/coze2openai # No-License-Found | https://hub.docker.com/r/andywuwu/coze2openai
+docker.io/apache/* # Windows / Microsoft-ODBC / Unverified | https://hub.docker.com/r/apache/singa/tags
+docker.io/apecloud/* # No-License-Found | https://hub.docker.com/r/apecloud/openconsole
+docker.io/appsmith/appsmith-ee # Appsmith-EE / Unverified | https://hub.docker.com/r/appsmith/appsmith-ee
+docker.io/aquasec/* # Unverified | https://hub.docker.com/r/aquasec/scanner
+docker.io/arexadmin01/* # No-License-Found | https://hub.docker.com/r/arexadmin01/arex
+docker.io/arey/musicbrainz-database # Unverified | https://hub.docker.com/r/arey/mysql-client
+docker.io/arey/mysql-client # Unverified | https://hub.docker.com/r/arey/mysql-client
+docker.io/arey/springboot-petclinic # Unverified | https://hub.docker.com/r/arey/mysql-client
+docker.io/arigaio/* # Atlas-EULA / Unverified | https://atlasgo.io/community-edition
+docker.io/arm64v8/* # IBM-Proprietary | https://github.com/docker-library/docs/blob/master/websphere-liberty/license.md
+docker.io/ascendai/* # Huawei-CANN / Unverified | https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/cann # Huawei-CANN / Unverified | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/llamafactory # Huawei-CANN / Unverified | https://github.com/hiyouga/LLaMA-Factory/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/manylinux # Huawei-CANN / Unverified | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/ms-swift # Huawei-CANN / Unverified | https://github.com/modelscope/ms-swift/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/python # Huawei-CANN / Unverified | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/torch-npu # Huawei-CANN / Unverified | https://github.com/Ascend/pytorch/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/triton # Huawei-CANN / Unverified | https://github.com/Ascend/triton-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/verl # Huawei-CANN / Unverified | https://github.com/verl-project/verl/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/vllm-ascend # Huawei-CANN / Unverified | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascendai/vllm-omni # Huawei-CANN / Unverified | https://github.com/vllm-project/vllm-omni/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+docker.io/ascentstream/* # No-License-Found | https://hub.docker.com/r/ascentstream/asp-console-server-community-edition
+docker.io/atlassian/* # Atlassian | https://www.atlassian.com/legal/archives/software-license-agreement/software-license-agreement08012023
+docker.io/automatischio/automatisch # Automatisch-Enterprise | https://github.com/automatisch/automatisch/blob/HEAD/LICENSE.enterprise
+docker.io/autumn27/scopesentry-scan # Microsoft-Fonts | https://learn.microsoft.com/en-us/typography/fonts/font-faq
+docker.io/basecamp/backend # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/basecamp/console # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/basecamp/frontend # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/basecamp/mock-server # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/basecamp/mysql # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/basecamp/once-installer # Unverified | https://github.com/basecamp/kamal-proxy/blob/HEAD/MIT-LICENSE
+docker.io/baserow/baserow # Baserow-Premium | https://github.com/baserow/baserow/blob/HEAD/premium/LICENSE
+docker.io/boredazfcuk/icloudpd # No-License-Found | https://github.com/boredazfcuk/docker-icloudpd
+docker.io/browserless/* # Google-Chrome / Microsoft-Fonts | https://github.com/browserless/browserless/blob/v1.61.1/base/Dockerfile ; https://policies.google.com/terms?hl=en-US
+docker.io/budibase/budibase # Budibase-SQS | https://github.com/Budibase/budibase/blob/HEAD/SQS_LICENSE
+docker.io/budtmo/docker-android # Android-SDK | https://developer.android.com/studio/terms
+docker.io/buutuu/scrcpy-over-webrtc # No-License-Found | https://github.com/hqw700/ScrcpyOverWebRTC
+docker.io/bytebase/bytebase # Bytebase-Enterprise | https://github.com/bytebase/bytebase/blob/HEAD/LICENSE.enterprise
+docker.io/bytelang/kplayer # Unverified | https://github.com/bytelang/kplayer-go/blob/HEAD/LICENSE
+docker.io/calico/* # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/canal/canal-server # Oracle-JDK | https://github.com/alibaba/canal/blob/HEAD/docker/base/amd64/Dockerfile
+docker.io/casdoor/* # Not-Found | https://hub.docker.com/u/casdoor
+docker.io/chrstnhntschl/gpu_burn # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+docker.io/claraverse/clara-ollama # No-License-Found | https://hub.docker.com/r/claraverse/clara-ollama
+docker.io/clickhouse/* # PVS-Studio | https://github.com/ClickHouse/ClickHouse/blob/v21.8.15.7-lts/docker/test/pvs/Dockerfile
+docker.io/cloudflare/* # Cloudflare-One-Client | https://www.cloudflare.com/application/terms/
+docker.io/cloudnas/clouddrive2-unstable # CloudDrive2 | https://www.clouddrive2.com/eula.html
+docker.io/conduktor/* # Conduktor | https://www.conduktor.io/legal/eula
+docker.io/confluentinc/* # Confluent-Enterprise | https://www.confluent.io/legal/confluent-license-agreement/
+docker.io/csiplugin/csi-neonsan-ubuntu # Unverified | https://hub.docker.com/r/csiplugin/csi-neonsan-qbd2.4.2-amd64
+docker.io/csiplugin/fio-test # Unverified | https://hub.docker.com/r/csiplugin/csi-neonsan-qbd2.4.2-amd64
+docker.io/cubejs/* # MongoDB-Proprietary | https://github.com/cube-js/cube/blob/HEAD/packages/cubejs-mongobi-driver/test/Dockerfile
+docker.io/dadoum/anisette-v3-server # No-License-Found | https://github.com/Dadoum/anisette-v3-server
+docker.io/dani-garcia/vaultwarden # Not-Found | https://hub.docker.com/v2/repositories/dani-garcia/vaultwarden/
+docker.io/daprio/* # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/dataease/sqlbot # DataEase-xpack / Dameng-DM8 / Unverified | https://github.com/dataease/SQLBot/blob/HEAD/Dockerfile-base
+docker.io/dataiku/dss # Dataiku-DSS | https://downloads.dataiku.com/publicdocs/Dataiku_License_Terms.pdf
+docker.io/datastax/* # DataStax-DSE | https://github.com/datastax/docker-images/blob/HEAD/LICENSE
+docker.io/daytonaio/sandbox # Claude-Code | https://unpkg.com/@anthropic-ai/claude-code@2.1.310/LICENSE.md
+docker.io/determinedai/* # NVIDIA-Container / NVIDIA-CUDA | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+docker.io/diygod/* # Unverified | https://github.com/DIYgod/RSSHub/blob/HEAD/LICENSE
+docker.io/docker/* # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/dokploy/* # Dokploy-Proprietary | https://github.com/Dokploy/dokploy/blob/HEAD/LICENSE_PROPRIETARY.md
+docker.io/dorowu/ubuntu-desktop-lxde-vnc # Google-Chrome | https://hub.docker.com/v2/repositories/dorowu/ubuntu-desktop-lxde-vnc/tags/latest/images
+docker.io/dpanel/base-image # No-License-Found | https://github.com/donknap/dpanel-base-image
+docker.io/dpanel/dpanel # DPanel | https://github.com/donknap/dpanel/blob/HEAD/LICENSE
+docker.io/dragonflydb/dragonfly # Dragonfly | https://github.com/dragonflydb/dragonfly/blob/HEAD/LICENSE.md
+docker.io/dreamacro/clash # No-License-Found | https://hub.docker.com/v2/repositories/dreamacro/clash/
+docker.io/drone/drone-runner-docker # PolyForm-Small-Business | https://github.com/drone-runners/drone-runner-docker/blob/HEAD/LICENSE.md
+docker.io/dustynv/* # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+docker.io/dxflrs/* # Unverified | https://github.com/deuxfleurs-org/garage/blob/HEAD/LICENSE
+docker.io/edoburu/* # No-License-Found | https://github.com/edoburu/docker-pgbouncer/blob/HEAD/LICENSE
+docker.io/eloqdata/eloqkv_full # Unverified | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
+docker.io/eloqdata/ubuntu-dev # Unverified | https://github.com/eloqdata/eloqkv/blob/HEAD/LICENSE
+docker.io/emby/* # Emby | https://emby.media/terms.html
+docker.io/emqx/* # Microsoft-ODBC | https://aka.ms/odbc17eula
+docker.io/enable/nessus # Not-Found | https://hub.docker.com/v2/repositories/enable/nessus/
+docker.io/envoyproxy/* # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/exadel/compreface-core # NonCommercial-Model | https://github.com/deepinsight/insightface/blob/HEAD/README.md
+docker.io/f5networks/bifrost # Unverified | https://github.com/F5Networks/k8s-bigip-ctlr/blob/HEAD/LICENSE
+docker.io/f5networks/woe-internal-ui-helm # Unverified | https://github.com/F5Networks/k8s-bigip-ctlr/blob/HEAD/LICENSE
+docker.io/ffdfgdfg/npc # Not-Found | https://hub.docker.com/v2/repositories/ffdfgdfg/npc/
+docker.io/ffdfgdfg/nps # Not-Found | https://hub.docker.com/v2/repositories/ffdfgdfg/nps/
+docker.io/fffaraz/fakessh # Not-Found | https://hub.docker.com/v2/repositories/fffaraz/fakessh/
+docker.io/flashcatcloud/* # Google-Chrome / Enterprise-VPN-Client / Dameng-DM8 | https://hub.docker.com/v2/repositories/flashcatcloud/atrust/tags/v2.4.10.50/images
+docker.io/flowiseai/flowise # Flowise-Enterprise | https://github.com/FlowiseAI/Flowise/blob/HEAD/packages/server/src/enterprise/LICENSE.md
+docker.io/fluent/* # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+docker.io/fosrl/* # Pangolin-EE | https://github.com/fosrl/pangolin/blob/HEAD/LICENSE
+docker.io/foxdalas/* # No-License-Found | https://hub.docker.com/v2/repositories/foxdalas/?page_size=100
+docker.io/funcman/115pc # 115-Client | https://115.com/agreement.html
+docker.io/fuqingxu/hmp # No-License-Found | https://hub.docker.com/v2/repositories/fuqingxu/hmp/
+docker.io/gaecfovdocker/pulsar-console # No-License-Found | https://hub.docker.com/r/gaecfovdocker/pulsar-console
+docker.io/gitea/* # Google-Chrome / Android-SDK | https://developer.android.com/studio/terms
+docker.io/gitlab/* # GitLab-EE | https://gitlab.com/gitlab-org/gitlab/-/raw/master/ee/LICENSE
+docker.io/goharbor/* # Google-Chrome | https://raw.githubusercontent.com/goharbor/harbor/HEAD/tests/test-engine-image/Dockerfile.ui_test
+docker.io/google/* # AlloyDB-Omni | https://cloud.google.com/terms/alloydb-omni-marketplace-terms
+docker.io/gpustack/runner # Huawei-CANN / Other-Accelerator-SDK / Unverified | https://raw.githubusercontent.com/gpustack/runner/HEAD/pack/cann/Dockerfile.mindie
+docker.io/grafana/* # Grafana-Enterprise | https://grafana.com/legal/grafana-labs-license/
+docker.io/greptime/* # GreptimeDB-Enterprise / Unverified | https://raw.githubusercontent.com/GreptimeTeam/greptimedb/HEAD/README.md
+docker.io/guiji2025/* # Duix-Community / NonCommercial-Model | https://raw.githubusercontent.com/duixcom/Duix-Avatar/HEAD/LICENSE
+docker.io/hagb/docker-easyconnect # Enterprise-VPN-Client | https://raw.githubusercontent.com/Hagb/docker-easyconnect/HEAD/README.md
+docker.io/hakuyyf/tensorrtx # NVIDIA-CUDA / Unverified | https://hub.docker.com/r/hakuyyf/tensorrtx
+docker.io/harness/* # Harness-Self-Managed / Oracle-JDK | https://www.harness.io/legal/subscription-terms
+docker.io/hashicorp/* # HashiCorp-Enterprise | https://hashicorp.com/en/terms-of-evaluation
+docker.io/hectorqin/reader # Not-Found | https://hub.docker.com/v2/repositories/hectorqin/reader/
+docker.io/hewenyulucky/* # No-License-Found | https://hub.docker.com/r/hewenyulucky/new-api
+docker.io/hivemq/* # HiveMQ-Enterprise | https://www.hivemq.com/static/legal/2w3VvUUbs2/enterprise-subscription-agreement-inc.pdf
+docker.io/homeassistant/* # Unverified | https://raw.githubusercontent.com/home-assistant/core/HEAD/LICENSE.md
+docker.io/hslr/sun-panel # No-License-Found | https://raw.githubusercontent.com/hslr-s/sun-panel/HEAD/README.md
+docker.io/huadream/* # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/HEAD/LICENSE.md
+docker.io/huggingface/* # No-License-Found | https://raw.githubusercontent.com/huggingface/transformers/HEAD/LICENSE
+docker.io/hystax/error_pages_base # No-License-Found | https://hub.docker.com/r/hystax/error_pages_base
+docker.io/ibmcom/* # IBM-Proprietary | https://www.ibm.com/docs/en/SSFKSJ_9.3.0/container/developers-container-image.html
+docker.io/influxdata/influxdb3-ui # No-License-Found | https://hub.docker.com/r/influxdata/influxdb3-ui
+docker.io/infmonkeys/* # No-License-Found | https://hub.docker.com/r/infmonkeys/monkeys
+docker.io/intel/* # Intel-Proprietary | https://raw.githubusercontent.com/intel/oneapi-containers/HEAD/licensing/basekit-2024.1.0-devel-ubuntu22.04/license.htm
+docker.io/intelanalytics/* # Intel-Proprietary | https://raw.githubusercontent.com/intel/ipex-llm/HEAD/docker/llm/inference-cpp/Dockerfile
+docker.io/jetbrains/* # TeamCity | https://www.jetbrains.com/legal/docs/teamcity/license/
+docker.io/jettech/* # No-License-Found | https://raw.githubusercontent.com/jet/kube-webhook-certgen/HEAD/LICENSE
+docker.io/jimmidyson/* # No-License-Found | https://raw.githubusercontent.com/jimmidyson/configmap-reload/HEAD/LICENSE.txt
+docker.io/jitsi/* # Google-Chrome | https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/stable-5142/jibri/Dockerfile
+docker.io/john119/vlm # NVIDIA-CUDA / Miniconda / No-License-Found | https://hub.docker.com/r/john119/vlm
+docker.io/joinsunsoft/docker.ui # No-License-Found | https://hub.docker.com/r/joinsunsoft/docker.ui
+docker.io/joplin/server # Joplin-Server | https://raw.githubusercontent.com/laurent22/joplin/HEAD/packages/server/LICENSE.md
+docker.io/juicedata/* # JuiceFS-Enterprise | https://juicefs.com/term/service
+docker.io/kasmweb/* # Google-Chrome | https://raw.githubusercontent.com/kasmtech/workspaces-images/develop/dockerfile-kasm-chrome
+docker.io/keking/kkfileview # Microsoft-Fonts | https://github.com/kekingcn/kkFileView/tree/master/server/src/main/resources/static/ofd/css/fonts
+docker.io/kennethreitz/* # No-License-Found | https://raw.githubusercontent.com/postmanlabs/httpbin/HEAD/LICENSE
+docker.io/kilianhett/chp_seg # No-License-Found | https://github.com/hettk/chp_seg
+docker.io/kong/* # Kong-Enterprise | https://konghq.com/legal/enterprise-software-license
+docker.io/kubeflownotebookswg/* # Habana-Gaudi / Unverified | https://raw.githubusercontent.com/kubeflow/kubeflow/v1.10.0/components/example-notebook-servers/jupyter-pytorch-gaudi/Dockerfile
+docker.io/kubeshark/bifrost # No-License-Found | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
+docker.io/kubeshark/front # No-License-Found | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
+docker.io/kubeshark/hub # No-License-Found | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
+docker.io/kubeshark/pf-ring-module # No-License-Found | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
+docker.io/kubeshark/worker # No-License-Found | https://raw.githubusercontent.com/kubeshark/kubeshark/HEAD/LICENSE
+docker.io/kubespheredev/ksv-installer # No-License-Found | https://hub.docker.com/r/kubespheredev/ksv-installer
+docker.io/kyantech/* # No-License-Found | https://raw.githubusercontent.com/kyantech/Palmr/HEAD/LICENSE
+docker.io/labring/* # Microsoft-SQL-Server | https://download.microsoft.com/download/4/F/7/4F7E81B0-7CEB-401D-BCFA-BF8BF73D868C/EULAs/License_Dev_Linux.rtf
+docker.io/lachlanevenson/* # No-License-Found | https://raw.githubusercontent.com/lachie83/k8s-kubectl/v1.25.4/Dockerfile
+docker.io/langfuse/* # Langfuse-EE | https://raw.githubusercontent.com/langfuse/langfuse/HEAD/ee/LICENSE
+docker.io/langgenius/* # Dify-Enterprise | https://dify.ai/legal/end-user-license-agreement
+docker.io/lblankl/swe-minisandbox # No-License-Found | https://github.com/lblankl/SWE-MiniSandbox
+docker.io/library/clearlinux # No-License-Found | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
+docker.io/library/couchbase # Couchbase-Enterprise | https://scancode-licensedb.aboutcode.org/couchbase-enterprise.LICENSE
+docker.io/library/ibmjava # IBM-Proprietary | http://www14.software.ibm.com/cgi-bin/weblap/lap.pl?li_formnum=L-SMKR-AVSEUH
+docker.io/library/lightstreamer # Lightstreamer | https://lightstreamer.com/distros/ls-server/7.4.9/Lightstreamer-7.4.9.tar.gz
+docker.io/library/php-zendserver # Zend-Server | https://www.zend.com/system/files?file=2025-05/zend-eula.pdf
+docker.io/library/rocket.chat # Rocket.Chat-EE | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
+docker.io/library/sl # No-License-Found | https://github.com/docker-library/docs/tree/master/sl
+docker.io/library/teamspeak # TeamSpeak | https://github.com/TeamSpeak-Systems/teamspeak-linux-docker-images/blob/master/LICENSE
+docker.io/library/websphere-liberty # IBM-Proprietary | https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/wasdev/downloads/wlp/26.0.0.6/wlp-kernel-26.0.0.6.zip
+docker.io/lihualiu/sam-6d # No-License-Found | https://github.com/JiehongLin/SAM-6D
+docker.io/lincolnpark2000/mediasync # No-License-Found | https://github.com/lincolnpark2000/MediaSync
+docker.io/lindesvard/* # GeoLite2 | https://github.com/Openpanel-dev/openpanel/blob/main/docs/DOCKER_IMAGES.md
+docker.io/linkease/ddnsto # No-License-Found | https://github.com/linkease/ddnsto
+docker.io/linkease/desktop-ubuntu-standard-amd64 # Google-Chrome | https://policies.google.com/terms
+docker.io/linkease/desktop-ubuntu-standard-arm64 # No-License-Found | https://hub.docker.com/r/linkease/desktop-ubuntu-standard-arm64
+docker.io/linkease/istoreduprk35xx # No-License-Found | https://hub.docker.com/r/linkease/istoreduprk35xx
+docker.io/linkease/istoredupx86_64 # No-License-Found | https://hub.docker.com/r/linkease/istoredupx86_64
+docker.io/linkease/istorepanel # No-License-Found | https://hub.docker.com/r/linkease/istorepanel
+docker.io/linkease/kspeeder # No-License-Found | https://hub.docker.com/r/linkease/kspeeder
+docker.io/linkease/linkease # No-License-Found | https://hub.docker.com/r/linkease/linkease
+docker.io/linkease/open-webui # No-License-Found | https://hub.docker.com/r/linkease/open-webui
+docker.io/linkease/pve # No-License-Found | https://hub.docker.com/r/linkease/pve
+docker.io/linkease/runmynas # No-License-Found | https://hub.docker.com/r/linkease/runmynas
+docker.io/linkease/webvirtcloud # No-License-Found | https://hub.docker.com/r/linkease/webvirtcloud
+docker.io/linuxserver/* # Plex / Emby / UniFi | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+docker.io/livekit/* # Google-Chrome | https://github.com/livekit/egress/blob/HEAD/build/chrome/Dockerfile
+docker.io/lmsysorg/* # Huawei-CANN / Other-Accelerator-SDK / Unverified | https://github.com/sgl-project/sglang/blob/HEAD/docker/npu.Dockerfile
+docker.io/m1k1o/* # Google-Chrome / Microsoft-Edge | https://github.com/m1k1o/neko/blob/HEAD/apps/google-chrome/Dockerfile
+docker.io/maptiler/* # MapTiler | https://www.maptiler.com/terms/
+docker.io/mariadb/* # MariaDB-Enterprise | https://legal.mariadb.com/agreements/enterprise/MariaDB_Enterprise_Operator_License_Terms_2025-02-13.pdf
+docker.io/mauricenino/dashdot # Ookla-Speedtest-CLI | https://www.speedtest.net/about/eula
+docker.io/mcp/* # No-License-Found | https://github.com/docker/mcp-registry
+docker.io/meetwq/meme-generator-rs # Microsoft-Fonts | https://github.com/MemeCrafters/meme-generator-rs/tree/HEAD/resources/fonts
+docker.io/messense/cargo-zigbuild # Apple-SDK | https://github.com/rust-cross/cargo-zigbuild/blob/HEAD/Dockerfile
+docker.io/metabase/* # Metabase-Enterprise | https://github.com/metabase/metabase/blob/HEAD/LICENSE.txt
+docker.io/mineru/sglang # Not-Found | https://hub.docker.com/v2/repositories/mineru/sglang/
+docker.io/minio/* # No-License-Found | https://hub.docker.com/r/minio
+docker.io/mintplexlabs/anythingllm # Google-Chrome / Unverified | https://github.com/Mintplex-Labs/anything-llm/blob/HEAD/docker/Dockerfile
+docker.io/mirantis/* # Mirantis-Docker-Enterprise | https://a.storyblok.com/f/189401/x/f949e7cfc0/docker-software-end-user-agreement_april-2019.pdf
+docker.io/mlikiowa/napcat-docker # Not-Found | https://hub.docker.com/v2/repositories/mlikiowa/napcat-docker/
+docker.io/mohsinonxrm/* # MongoDB-Proprietary | https://github.com/mohsinonxrm/mongodb-kubernetes-operator/blob/HEAD/scripts/dev/templates/agent/LICENSE
+docker.io/motricseven7/snowluma # Not-Found | https://hub.docker.com/v2/repositories/motricseven7/snowluma/
+docker.io/mtphotos/mt-photos # MT-Photos | https://mtmt.tech/docs/guide/user_agreement/
+docker.io/multiarch/* # Apple-SDK | https://github.com/multiarch/crossbuild/blob/HEAD/Dockerfile
+docker.io/myscale/myscaledb # Not-Found | https://hub.docker.com/v2/repositories/myscale/myscaledb/
+docker.io/n8nio/* # n8n-EE / n8n-Sustainable-Use | https://github.com/n8n-io/n8n/blob/HEAD/LICENSE_EE.md
+docker.io/n8nio/base # Microsoft-Fonts | https://github.com/n8n-io/n8n/blob/HEAD/docker/images/n8n-base/Dockerfile
+docker.io/ncbi/pgap # GeneMarkS | https://github.com/ncbi/pgap/blob/HEAD/GeneMarkS_Software_License.txt
+docker.io/netbox-community/netbox # Not-Found | https://hub.docker.com/v2/repositories/netbox-community/netbox/
+docker.io/nginxinc/* # NGINX-Plus | https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
+docker.io/nicholas-fedor/watchtower # Not-Found | https://hub.docker.com/v2/repositories/nicholas-fedor/watchtower/
+docker.io/nousresearch/hermes-agent # Google-Chrome | https://policies.google.com/terms
+docker.io/nvidia/* # NVIDIA-Container / NVIDIA-CUDA | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+docker.io/nyanmisaka/jellyfin # FFmpeg-nonfree / Unverified | https://hub.docker.com/r/nyanmisaka/jellyfin
+docker.io/oceanbase/* # No-License-Found | https://github.com/oceanbase/oceanbase/blob/HEAD/LICENSE
+docker.io/onlyoffice/* # ONLYOFFICE-Enterprise | https://origin2.cdn.componentsource.com/sites/default/files/resources/onlyoffice/910901/onlyoffice-docs-enterprise-edition-eula.pdf
+docker.io/onlyoffice/documentserver # Microsoft-Fonts | https://github.com/ONLYOFFICE/Docker-DocumentServer/blob/HEAD/Dockerfile
+docker.io/openebs/* # RHEL | https://developers.redhat.com/articles/ubi-faq
+docker.io/openeuler/* # Claude-Code | https://github.com/anthropics/claude-code/blob/HEAD/LICENSE.md
+docker.io/openeuler/grafana # Grafana-Enterprise | https://github.com/openeuler-mirror/openeuler-docker-images/tree/HEAD/Cloud/grafana
+docker.io/openkruise/* # Minecraft-Server | https://www.minecraft.net/en-us/eula
+docker.io/opensandbox/** # Google-Chrome | https://policies.google.com/terms
+docker.io/openvino/* # Windows / Unverified | https://software.intel.com/content/dam/develop/external/us/en/documents/intel-openvino-license-agreements.pdf
+docker.io/openvpn/openvpn # Not-Found | https://hub.docker.com/v2/repositories/openvpn/openvpn/
+docker.io/penpotapp/* # No-License-Found | https://github.com/penpot/penpot/blob/HEAD/LICENSE
+docker.io/pingcap/* # TiDB-Enterprise | https://www.pingcap.com/legal/online-transactional-pingcap-master-agreement-schedule-a-tidb-enterprise-subscription/
+docker.io/plexinc/pms-docker # Plex | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+docker.io/podwide/cosyvoice # NVIDIA-CUDA / No-License-Found | https://hub.docker.com/v2/repositories/podwide/cosyvoice/tags/v2.0.0/images
+docker.io/portainer/* # Portainer-BE | https://www.portainer.io/legal/business-edition-end-user-license-agreement
+docker.io/pragkent/alidns-webhook # No-License-Found | https://github.com/pragkent/alidns-webhook
+docker.io/projecthami/* # NVIDIA-Proprietary | https://github.com/Project-HAMi/HAMi/blob/HEAD/docker/Dockerfile
+docker.io/prom/* # Apple-SDK | https://github.com/prometheus/golang-builder/blob/ddc50777c7732e1b1c7216e01bb22a4868f61d59/1.6/main/Dockerfile
+docker.io/prometheuscommunity/* # Windows / Unverified | https://github.com/prometheus-community/windows_exporter/blob/HEAD/LICENSE
+docker.io/pytorch/* # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+docker.io/qemux/qemu-docker # Not-Found | https://hub.docker.com/v2/repositories/qemux/qemu-docker/
+docker.io/radondb/chronus-metrics-operator # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/chronus-operator # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/mongodb # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/percona # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/pgpool # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/postgresql-repmgr # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/radondb/zookeeper # No-License-Found | https://hub.docker.com/r/radondb/dmp
+docker.io/ramonvc/freegpt-webui # No-License-Found | https://hub.docker.com/r/ramonvc/freegpt-webui
+docker.io/rancher/* # RHEL | https://www.redhat.com/licenses/Red_Hat_GPLv2-Based_EULA_20191118.pdf
+docker.io/rclone/* # Apple-SDK | https://github.com/karalabe/xgo/blob/HEAD/docker/base/Dockerfile
+docker.io/redash/* # Microsoft-ODBC | https://github.com/getredash/redash/blob/HEAD/Dockerfile
+docker.io/redis/* # Redis-Enterprise | https://redis.io/legal/software-agreement/
+docker.io/redislabs/* # Redis-Enterprise | https://redis.io/legal/software-agreement/
+docker.io/redpandadata/redpanda # Redpanda-Community | https://www.redpanda.com/legal/redpanda-community-edition-license
+docker.io/redpandadata/redpanda-operator # Unverified | https://hub.docker.com/r/redpandadata/redpanda-operator
+docker.io/redroid/redroid # Android-SDK / No-License-Found | https://github.com/remote-android/redroid-doc
+docker.io/rocm/* # AMD-ROCm / Unverified | https://github.com/ROCm/ROCm/blob/HEAD/docs/about/license.md
+docker.io/romancin/tinymediamanager # tinyMediaManager | https://www.tinymediamanager.org/eula/
+docker.io/rustdesk/rustdesk-server-pro # RustDesk-Server-Pro | https://rustdesk.com/terms
+docker.io/rzuo/pose # NVIDIA-Proprietary / NVIDIA-CUDA / No-License-Found | https://hub.docker.com/v2/repositories/rzuo/pose/tags/sing_ISLR_smplx/images
+docker.io/sameersbn/** # NVIDIA-Proprietary / Google-Chrome | https://policies.google.com/terms
+docker.io/savatar101/omniparse # Google-Chrome | https://github.com/adithya-s-k/omniparse/blob/HEAD/Dockerfile
+docker.io/secoresearch/rsync # No-License-Found | https://hub.docker.com/r/secoresearch/rsync
+docker.io/selectdb/alpine # No-License-Found | https://hub.docker.com/r/selectdb/selectdb-manager
+docker.io/selenium/* # Google-Chrome | https://policies.google.com/terms
+docker.io/semitechnologies/* # Weaviate-Enterprise | https://github.com/weaviate/weaviate/blob/HEAD/wl/LICENSE-WEAVIATE
+docker.io/shingarey/foundationpose_custom_cuda121 # NonCommercial-Model / NVIDIA-CUDA / Unverified | https://hub.docker.com/r/shingarey/foundationpose_custom_cuda121
+docker.io/sickcodes/docker-osx # Apple-SDK | https://github.com/sickcodes/Docker-OSX/blob/HEAD/Dockerfile.auto
+docker.io/signoz/signoz # SigNoz-EE | https://github.com/SigNoz/signoz/blob/HEAD/ee/LICENSE
+docker.io/solace/solace-pubsub-standard # Solace-PubSub | https://solace.com/wp-content/uploads/2025/08/Solace-Non-Production-Software-License-v1.0-21Aug2025.pdf
+docker.io/sonatype/* # Nexus-Community-Edition | https://www.sonatype.com/dnt/usage/community-edition-eula
+docker.io/sonicorg/sonic-client-web-base # No-License-Found | https://github.com/SonicCloudOrg/sonic-client-web/blob/HEAD/Dockerfile
+docker.io/sourcegraph/* # Sourcegraph-Enterprise | https://github.com/sourcegraph/sourcegraph-public-snapshot/blob/HEAD/LICENSE.enterprise
+docker.io/stanfordvl/behavior # NVIDIA-Isaac-Sim | https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/
+docker.io/starrocks/* # Unverified | https://github.com/StarRocks/starrocks/blob/HEAD/LICENSE.txt
+docker.io/steamcmd/* # SteamCMD | https://store.steampowered.com/subscriber_agreement/
+docker.io/streamnative/* # StreamNative | https://hub.docker.com/r/streamnative/sn-platform
+docker.io/sulinggg/openwrt # Unverified | https://github.com/SuLingGG/OpenWrt-Docker/blob/HEAD/README.md
+docker.io/superbench/superbench # NVIDIA-Proprietary / NVIDIA-CUDA / AMD-ROCm / Intel-Proprietary / Unverified | https://github.com/microsoft/superbenchmark/blob/HEAD/dockerfile/cuda12.4.dockerfile
+docker.io/supermanito/arcadia # Unverified | https://github.com/SuperManito/Arcadia/blob/HEAD/LICENSE
+docker.io/superng6/aria2 # No-License-Found | https://github.com/SuperNG6/Docker-Aria2/blob/HEAD/Dockerfile
+docker.io/superng6/qbittorrentee # No-License-Found | https://github.com/SuperNG6/docker-qbittorrent/blob/HEAD/Dockerfile
+docker.io/surrealdb/* # SurrealDB-Enterprise / Unverified | https://github.com/surrealdb/surrealdb/blob/HEAD/LICENSE
+docker.io/tabbyml/tabby # Tabby-EE | https://github.com/TabbyML/tabby/blob/HEAD/ee/LICENSE
+docker.io/tdengine/* # TDengine-Enterprise | https://hub.docker.com/r/tdengine/idmp-ee
+docker.io/temporalio/* # Unverified | https://github.com/temporalio/temporal/blob/HEAD/LICENSE
+docker.io/tensorfusion/tensor-fusion-client # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/tensorfusion/tensor-fusion-hypervisor # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/tensorfusion/tensor-fusion-node-discovery # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/tensorfusion/tensor-fusion-worker # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/tensorfusion/vgpu-provider-ascend # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/tensorfusion/vgpu-provider-musa # Unverified | https://github.com/NexusGPU/tensor-fusion/blob/HEAD/README.md
+docker.io/thomassong/gpu-admission # No-License-Found | https://hub.docker.com/r/thomassong/gpu-admission
+docker.io/tinymediamanager/tinymediamanager # tinyMediaManager | https://www.tinymediamanager.org/eula/
+docker.io/tomkellygenetics/universc # Unverified | https://github.com/minoda-lab/universc/blob/HEAD/Dockerfile
+docker.io/tryretool/backend # Retool | https://docs.retool.com/legal/customer-terms-of-service
+docker.io/tugraph/tugraph-bdci-finbench # Unverified | https://github.com/TuGraph-family/tugraph-db/blob/HEAD/LICENSE
+docker.io/tugraph/tugraph-bdci-tugraphdb # Unverified | https://github.com/TuGraph-family/tugraph-db/blob/HEAD/LICENSE
+docker.io/tutelgroup/* # Unverified | https://github.com/microsoft/Tutel/blob/HEAD/LICENSE
+docker.io/ubuntu/* # authentik-Enterprise | https://github.com/goauthentik/authentik/blob/HEAD/authentik/enterprise/LICENSE
+docker.io/ultralytics/* # NonCommercial-Model / Unverified | https://github.com/ultralytics/ultralytics/blob/HEAD/LICENSE
+docker.io/unityci/editor # Unity-Editor | https://unity.com/legal/editor-terms-of-service/software
+docker.io/vdsm/virtual-dsm # Not-Found | https://hub.docker.com/v2/repositories/vdsm/virtual-dsm/
+docker.io/vernemq/* # VerneMQ | https://vernemq.com/end-user-license-agreement
+docker.io/victoriametrics/* # VictoriaMetrics-Enterprise | https://victoriametrics.com/legal/esa/
+docker.io/vllm/* # Google-libtpu | https://cloud.google.com/terms/service-terms
+docker.io/wandb/* # WandB-Server | https://site.wandb.ai/terms/
+docker.io/weaveworks/* # No-License-Found | https://github.com/weaveworks/weave/blob/HEAD/LICENSE
+docker.io/webdevops/* # Blackfire-Tideways / Unverified | https://github.com/webdevops/Dockerfile/blob/HEAD/docker/php-dev/8.3/Dockerfile
+docker.io/wechatopenai/* # Google-Chrome | https://policies.google.com/terms
+docker.io/wiznote/wizserver # No-License-Found | https://hub.docker.com/r/wiznote/wizserver
+docker.io/wjie520/vllm_kunlun # Other-Accelerator-SDK / No-License-Found | https://hub.docker.com/r/wjie520/vllm_kunlun
+docker.io/woodpeckerci/* # Unverified | https://github.com/woodpecker-ci/woodpecker/blob/HEAD/LICENSE
+docker.io/xhongc/music_tag_web # Music-Tag-Web | https://github.com/xhongc/music-tag-web/blob/HEAD/README.md
+docker.io/xiaoyaliu/alist # No-License-Found | https://hub.docker.com/r/xiaoyaliu/alist
+docker.io/xixihahaliu01/qanything-linux # NVIDIA-CUDA / Unverified | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
+docker.io/xixihahaliu01/qanything-mac # NVIDIA-CUDA / Unverified | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
+docker.io/xixihahaliu01/qanything-win # NVIDIA-CUDA / Unverified | https://github.com/netease-youdao/QAnything/blob/HEAD/LICENSE
+docker.io/ypptec/nascab # No-License-Found | https://hub.docker.com/r/ypptec/nascab
+docker.io/yyhuni/lunafox-agent # LunaFox-Agent | https://github.com/yyhuni/lunafox/blob/HEAD/NOTICE-CLOSED-ARTIFACTS.md
+docker.io/zabbix/* # Zabbix-Bridge-Adapter | https://www.zabbix.com/mobile_app_eula
+docker.io/zhaojun1998/zfile-pro # ZFile-Pro / Unverified | https://hub.docker.com/r/zhaojun1998/zfile-pro
+docker.io/zilliz/* # Attu | https://github.com/zilliztech/attu/blob/HEAD/LICENSE
+docker.osgeo.org/** # Not-Enumerable | https://github.com/geoserver/geoserver/blob/HEAD/LICENSE.md ; https://github.com/libgeos/geos/blob/HEAD/COPYING ; https://github.com/postgis/postgis/blob/HEAD/COPYING
+gcr.io/** # Not-Enumerable / Unverified | https://gcr.io/v2/deeplearning-platform-release/tags/list
+gcr.io/kaniko-project/* # Unverified | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
+ghcr.io/666ghj/bettafish # Not-Found | https://github.com/orgs/666ghj/packages/container/package/bettafish
+ghcr.io/agent-infra/** # No-License-Found | https://ghcr.io/v2/agent-infra/sandbox/tags/list
+ghcr.io/ai-dock/comfyui # AI-Dock | https://github.com/ai-dock/comfyui/blob/main/LICENSE.md
+ghcr.io/ai-dynamo/** # NVIDIA-Container | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+ghcr.io/ai-dynamo/grove/* # Not-Enumerable | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
+ghcr.io/analogj/scrutiny # Envato-Template / Unverified | https://github.com/AnalogJ/scrutiny/blob/HEAD/webapp/frontend/LICENSE.md
+ghcr.io/ansible/** # Unverified | https://github.com/orgs/ansible/packages?visibility=public
+ghcr.io/apache/** # Microsoft-ODBC | https://www.chainguard.dev/legal/software-license-agreement-msodbc
+ghcr.io/apache/skywalking/* # Not-Enumerable | https://github.com/apache/skywalking/blob/HEAD/LICENSE
+ghcr.io/aquasecurity/** # Third-Party-Repack / Unverified | https://github.com/aquasecurity/trivy-test-images
+ghcr.io/armbian/apt-cacher-ng # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/builder # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/cache-kernel # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/git_cdn # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/kernel # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/kernel-meson64-current # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/kernel-rk35xx-vendor # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/kernel-rockchip64-current # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/kernel-rockchip64-edge # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/rootfs # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/rootfs-arm64-trixie-cli # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/uboot-lubancat2-current # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/os/uboot-nanopi-r6s-current # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/repository-update # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/shallow/kernel-git-shallow # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/armbian/website # Not-Enumerable / Unverified | https://github.com/orgs/armbian/packages?visibility=public
+ghcr.io/axoflow/axoflow-otel-collector # No-License-Found | https://github.com/orgs/axoflow/packages?visibility=public
+ghcr.io/baizeai/** # Other-Accelerator-SDK / No-License-Found | https://github.com/baizeai/kcover
+ghcr.io/berriai/litellm # LiteLLM-Enterprise | https://github.com/BerriAI/litellm/blob/main/litellm/enterprise/LICENSE.md
+ghcr.io/binary-husky/gpt_academic_with_latex # Microsoft-Fonts | https://ghcr.io/binary-husky/gpt_academic_with_latex:master ; https://learn.microsoft.com/en-us/typography/fonts/font-faq
+ghcr.io/blakeblackshear/** # Rockchip | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
+ghcr.io/browserless/chromium # Google-Chrome / Unverified | https://github.com/browserless/browserless/blob/HEAD/docker/chromium/Dockerfile ; https://unpkg.com/playwright-core@1.66.1/browsers.json
+ghcr.io/canner/* # No-License-Found | https://github.com/orgs/canner/packages?visibility=public
+ghcr.io/cdelivery-dev/* # Not-Enumerable / Unverified | https://github.com/orgs/cdelivery-dev/packages?visibility=public
+ghcr.io/chaosblade-io/chaosblade-agent # No-License-Found | https://github.com/orgs/chaosblade-io/packages?visibility=public
+ghcr.io/chaosblade-io/chaosblade-space-exploration/svc-topo # No-License-Found | https://github.com/orgs/chaosblade-io/packages?visibility=public
+ghcr.io/cirruslabs/** # Apple-SDK / Android-SDK | https://www.apple.com/legal/sla/docs/macOSSequoia.pdf ; https://developer.android.com/studio/terms
+ghcr.io/coder/** # No-License-Found | https://github.com/orgs/coder/packages?visibility=public
+ghcr.io/containerd/** # Windows | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+ghcr.io/containerd/nri/plugins/* # Not-Enumerable | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/cross-rs/** # Oracle-Proprietary / Unverified | https://www.oracle.com/contracts/docs/terms_oracle_solaris_170415.pdf
+ghcr.io/deepflowio/rust-build # Android-SDK | https://developer.android.com/ndk/downloads ; https://ghcr.io/v2/deepflowio/rust-build/manifests/latest (config history)
+ghcr.io/devmachine-fr/cert-manager-alidns-webhook # Not-Found | https://github.com/orgs/devmachine-fr/packages/container/package/cert-manager-alidns-webhook
+ghcr.io/dynamia-ai/ascend/charts/npu-exporter # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/charts/hami-enterprise-crds # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/enpu-runtime # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hami-cli # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hami-commercial/hami # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hami-enterprise # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/charts/hcu-exporter-charts # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin-hami # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/charts/k8s-hcu-plugin-mig # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/hcu-device-plugin # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/hygon/hcu-exporter # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/iluvatar/charts/ix-device-plugin # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/kantaloupe/kantaloupe-chart # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/kube-image-watch # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/vendor/charts # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/dynamia-ai/vendor/main # No-License-Found | https://github.com/orgs/dynamia-ai/packages?visibility=public
+ghcr.io/elf-io/* # Not-Enumerable / Unverified | https://github.com/elf-io?tab=packages
+ghcr.io/fish2018/pansou-web # No-License-Found | https://github.com/fish2018/pansou-web ; https://ghcr.io/v2/fish2018/pansou-web/manifests/latest
+ghcr.io/freecodecamp/devdocs # DevDocs | https://github.com/tailwindlabs/tailwindcss.com#license ; https://github.com/freeCodeCamp/devdocs/blob/HEAD/Dockerfile ; https://devdocs.io/docs/docs.json
+ghcr.io/getpaseo/* # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
+ghcr.io/getsentry/* # Android-SDK / Unity-Editor | https://unity.com/legal/editor-terms-of-service/software
+ghcr.io/gnzsnz/ib-gateway # IB-Gateway / Unverified | https://www.lynxbroker.com/media/doc/ib_clientagreement.pdf
+ghcr.io/goauthentik/** # authentik-Enterprise | https://github.com/goauthentik/authentik/blob/main/authentik/enterprise/LICENSE
+ghcr.io/google/** # Android-SDK | https://developer.android.com/studio/terms
+ghcr.io/grafana/* # No-License-Found / Not-Enumerable | https://github.com/orgs/grafana/packages?visibility=public
+ghcr.io/hassio-addons/** # Plex / UniFi | https://www.ui.com/eula/ ; https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+ghcr.io/home-operations/* # Plex / Emby | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://emby.media/terms.html
+ghcr.io/huaweiclouddeveloper/cluster-api-huawei-controller # Not-Enumerable / Unverified | https://github.com/huaweiclouddeveloper?tab=packages
+ghcr.io/huggingface/* # Habana-Gaudi / Other-Accelerator-SDK / Not-Enumerable / Unverified | https://github.com/orgs/huggingface/packages?visibility=public
+ghcr.io/hwameistor/** # No-License-Found | https://github.com/orgs/hwameistor/packages?visibility=public
+ghcr.io/immich-app/** # Rockchip | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
+ghcr.io/infrastructure-io/tools # No-License-Found | https://github.com/infrastructure-io/topohub
+ghcr.io/infrastructure-io/topohub-tools # No-License-Found | https://github.com/infrastructure-io/topohub
+ghcr.io/jd-opensource/** # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/** # Claude-Code | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/khook/** # Not-Enumerable | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kmcp/** # Not-Enumerable | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
+ghcr.io/kagenti/agent-examples/weather_service # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/agent-examples/weather_tool # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/bundle-service # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/charts/mcp-gateway # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/client-registration # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/code-review # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/cost-opt # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/humr/humr-base # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/incident # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/k8s-readonly-mcp-server # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-agent # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-backend # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-controller # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/authbridge # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/authbridge-envoy # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/client-registration # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/envoy-with-processor # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/kagenti-webhook # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-extensions/proxy-init # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-operator # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-operator/kagenti-operator # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-operator/kagenti-operator-chart # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-operator/platform-operator # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti-ui-v2 # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti/agents/research-agent # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti/backend # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti/kagenti-deps # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti/ui # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/kagenti/ui-oauth-secret # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/mcp-echo-server # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/mcp-gateway # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/research-agent # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/sec-scan # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/slack-researcher # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/test-agent # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kagenti/weather-service # Not-Enumerable / Unverified | https://github.com/orgs/kagenti/packages?visibility=public
+ghcr.io/kedacore/* # IBM-Proprietary / Unverified | https://raw.githubusercontent.com/kedacore/test-tools/HEAD/e2e/images/ibmmq/Dockerfile
+ghcr.io/koodo-reader/koodo-reader # No-License-Found | https://github.com/koodo-reader/koodo-reader/blob/HEAD/LICENSE ; https://github.com/koodo-reader/koodo-reader/blob/HEAD/.gitignore ; https://github.com/koodo-reader/koodo-reader/tree/HEAD/src/assets/lib
+ghcr.io/ksmartdata/** # MongoDB-Proprietary | https://github.com/mongodb/mongodb-kubernetes-operator/blob/master/scripts/dev/templates/agent/LICENSE
+ghcr.io/kubeflow/** # Habana-Gaudi / Unverified | https://github.com/orgs/kubeflow/packages?page=4
+ghcr.io/kubeflow/katib/* # NVIDIA-CUDA | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
+ghcr.io/kubeflow/trainer/* # NVIDIA-CUDA | https://github.com/kubeflow/trainer/blob/HEAD/LICENSE
+ghcr.io/labring/calico # Not-Found | https://github.com/orgs/labring/packages/container/package/calico
+ghcr.io/lemker/unifi-os-server # UniFi | https://www.ui.com/eula/
+ghcr.io/llm-d/** # Intel-Proprietary / Other-Accelerator-SDK / Unverified | https://github.com/orgs/llm-d/packages?page=2
+ghcr.io/lunatechlab/moontv # Not-Found | https://github.com/orgs/lunatechlab/packages/container/package/moontv
+ghcr.io/macbre/nginx-http3 # No-License-Found | https://github.com/macbre/docker-nginx-http3 ; https://github.com/macbre/docker-nginx-http3/blob/HEAD/Dockerfile
+ghcr.io/megacloudcontainer/gvirtus/client # No-License-Found | https://github.com/orgs/megacloudcontainer/packages
+ghcr.io/megacloudcontainer/gvirtus/server # No-License-Found | https://github.com/orgs/megacloudcontainer/packages
+ghcr.io/mellanox/** # NVIDIA-Container / NVIDIA-Proprietary / Not-Enumerable / Unverified | https://www.nvidia.com/en-us/drivers/nvidia-license/networking.md
+ghcr.io/mendableai/firecrawl # Not-Found | https://github.com/orgs/mendableai/packages/container/package/firecrawl
+ghcr.io/metalbear-co/** # mirrord-Operator | https://metalbear.com/legal/terms/
+ghcr.io/microsoft/** # Windows / Unverified | https://github.com/orgs/microsoft/packages
+ghcr.io/microsoft/retina/* # Windows | https://github.com/microsoft/retina/blob/HEAD/LICENSE
+ghcr.io/music-assistant/server # Widevine-CDM / Unverified | https://github.com/music-assistant/server/blob/HEAD/Dockerfile.base ; https://github.com/music-assistant/server/blob/HEAD/.github/workflows/build-base-image.yml
+ghcr.io/nextcloud-releases/* # ONLYOFFICE-Enterprise / Unverified | https://github.com/orgs/nextcloud-releases/packages
+ghcr.io/nousresearch/* # Not-Enumerable / Unverified | https://github.com/orgs/NousResearch/packages
+ghcr.io/nvidia-ai-iot/vllm # NVIDIA-Container | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://ghcr.io/v2/nvidia-ai-iot/vllm/manifests/latest-jetson-thor
+ghcr.io/nvidia/** # NVIDIA-Container / NVIDIA-Proprietary / NVIDIA-CUDA / Unverified | https://www.nvidia.com/en-us/drivers/nvidia-license/
+ghcr.io/nvidia/gpu-operator # NVIDIA-CUDA | https://ghcr.io/v2/nvidia/gpu-operator (config history)
+ghcr.io/nvidia/k8s-device-plugin # NVIDIA-Container / Unverified | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
+ghcr.io/nvidia/k8s-nim-operator # NVIDIA-Container / Unverified | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
+ghcr.io/nvidia/kai-scheduler/* # NVIDIA-Container / Unverified | https://github.com/orgs/NVIDIA/packages?q=kai-scheduler%2F
+ghcr.io/open-telemetry/** # IBM-Proprietary | https://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/licenses/WSFPInstall/en.html
+ghcr.io/open-telemetry/opentelemetry-collector-releases/* # Windows | https://ghcr.io/v2/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib/manifests/latest-windows-2022-amd64
+ghcr.io/open-webui/** # Open-WebUI-Terminals | https://github.com/open-webui/terminals/blob/HEAD/LICENSE
+ghcr.io/openfaas/** # OpenFaaS-CE | https://github.com/openfaas/faas/blob/master/EULA.md
+ghcr.io/openhands/agent-canvas # Claude-Code | https://ghcr.io/v2/openhands/agent-canvas/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/openinsight-proj/** # Unverified | https://github.com/orgs/openinsight-proj/packages
+ghcr.io/phioranex/openclaw-docker # Google-Chrome / Claude-Code | https://ghcr.io/v2/phioranex/openclaw-docker/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/presenton/presenton # No-License-Found | https://github.com/presenton/presenton/blob/HEAD/Dockerfile ; https://github.com/presenton/presenton-export
+ghcr.io/project-hami/** # Other-Accelerator-SDK / No-License-Found | https://github.com/orgs/project-hami/packages
+ghcr.io/project-zot/** # Third-Party-Repack / Unverified | https://github.com/orgs/project-zot/packages?page=2
+ghcr.io/projecthami/** # Not-Found | https://github.com/orgs/projecthami/packages
+ghcr.io/ptbsare/home-assistant-addons/aarch64-addon-sherpa-onnx-tts-stt # NonCommercial-Model / No-License-Found | https://huggingface.co/csukuangfj/matcha-icefall-zh-baker/blob/main/README.md ; https://github.com/ptbsare/home-assistant-addons
+ghcr.io/pterodactyl/* # No-License-Found | https://github.com/orgs/pterodactyl/packages
+ghcr.io/puppeteer/puppeteer # Google-Chrome | https://policies.google.com/terms
+ghcr.io/rancher/** # Unverified | https://github.com/orgs/rancher/packages
+ghcr.io/run-ai/** # NVIDIA-CUDA / Unverified | https://github.com/orgs/run-ai/packages
+ghcr.io/scaleapi/drugdiscoverybench # Claude-Code | https://ghcr.io/v2/scaleapi/drugdiscoverybench/manifests/1.0.2-lightweight ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+ghcr.io/siderolabs/* # NVIDIA-Proprietary / Rockchip / Other-Accelerator-SDK / Unverified | https://github.com/orgs/siderolabs/packages?q=nvidia
+ghcr.io/siemens/** # Siemens-Developer-Portal | https://github.com/siemens/developer-portal-partners/blob/HEAD/LICENSE.md
+ghcr.io/spidernet-io/** # NVIDIA-Proprietary | https://developer.nvidia.com/networking/hpc-x/eula
+ghcr.io/timeplus-io/** # Apple-SDK | https://www.apple.com/legal/sla/docs/xcode.pdf
+ghcr.io/toeverything/affine-graphql # Not-Found | https://github.com/orgs/toeverything/packages/container/package/affine-graphql
+ghcr.io/vllm-project/** # Other-Accelerator-SDK / Unverified | https://github.com/orgs/vllm-project/packages
+ghcr.io/vllm-project/semantic-router/* # NVIDIA-CUDA / AMD-ROCm | https://github.com/vllm-project/semantic-router/blob/HEAD/LICENSE
+ghcr.io/vllm-project/vllm-ascend # Huawei-CANN / Unverified | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+k8s.gcr.io/** # Windows / NVIDIA-Proprietary / NVIDIA-CUDA / Not-Enumerable | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+lscr.io/linuxserver/** # Plex / Emby / UniFi / Google-Chrome / VS-Code | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
+mcr.microsoft.com/aks/** # Windows / NVIDIA-Proprietary | https://mcr.microsoft.com/v2/aks/aks-windows-gpu-device-plugin/tags/list
+mcr.microsoft.com/azure-powershell # Microsoft-Software-License / Unverified | https://raw.githubusercontent.com/Azure/azure-powershell/HEAD/LICENSE.txt
+mcr.microsoft.com/devcontainers/anaconda # Miniconda / Unverified | https://mcr.microsoft.com/v2/devcontainers/anaconda/tags/list
+mcr.microsoft.com/devcontainers/miniconda # Miniconda / Unverified | https://mcr.microsoft.com/v2/devcontainers/miniconda/tags/list
+mcr.microsoft.com/devcontainers/universal # Miniconda / Unverified | https://mcr.microsoft.com/v2/devcontainers/universal/tags/list
+mcr.microsoft.com/dotnet/framework/aspnet # Windows | https://mcr.microsoft.com/v2/dotnet/framework/aspnet/tags/list
+mcr.microsoft.com/dotnet/framework/runtime # Windows | https://mcr.microsoft.com/v2/dotnet/framework/runtime/tags/list
+mcr.microsoft.com/dotnet/framework/samples # Windows | https://mcr.microsoft.com/v2/dotnet/framework/samples/tags/list
+mcr.microsoft.com/dotnet/framework/sdk # Windows | https://mcr.microsoft.com/v2/dotnet/framework/sdk/tags/list
+mcr.microsoft.com/dotnet/framework/wcf # Windows | https://mcr.microsoft.com/v2/dotnet/framework/wcf/tags/list
+mcr.microsoft.com/msedge/** # Microsoft-Edge | https://mcr.microsoft.com/v2/_catalog
+mcr.microsoft.com/mssql/** # Microsoft-SQL-Server | https://mcr.microsoft.com/v2/_catalog
+mcr.microsoft.com/oss/** # Windows | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
+mcr.microsoft.com/oss/appscode/haproxy # Unverified | https://mcr.microsoft.com/v2/oss/appscode/haproxy/tags/list
+mcr.microsoft.com/oss/appscode/voyager # Unverified | https://mcr.microsoft.com/v2/oss/appscode/voyager/tags/list
+mcr.microsoft.com/oss/azcu/go-dev # No-License-Found | https://mcr.microsoft.com/v2/oss/azcu/go-dev/tags/list
+mcr.microsoft.com/oss/azure/secrets-store/canary/preview/provider-azure-arc # Unverified | https://mcr.microsoft.com/v2/oss/azure/secrets-store/canary/preview/provider-azure-arc/tags/list
+mcr.microsoft.com/oss/azure/secrets-store/preview/provider-azure-arc # Unverified | https://mcr.microsoft.com/v2/oss/azure/secrets-store/preview/provider-azure-arc/tags/list
+mcr.microsoft.com/oss/azure/secrets-store/stable/provider-azure-arc # Unverified | https://mcr.microsoft.com/v2/oss/azure/secrets-store/stable/provider-azure-arc/tags/list
+mcr.microsoft.com/oss/azure/throttled # No-License-Found | https://mcr.microsoft.com/v2/oss/azure/throttled/tags/list
+mcr.microsoft.com/oss/grafana/grafana-image-renderer # Unverified | https://mcr.microsoft.com/v2/oss/grafana/grafana-image-renderer/tags/list
+mcr.microsoft.com/oss/intel/intel-vpu-plugin # Intel-Proprietary / Unverified | https://mcr.microsoft.com/v2/oss/intel/intel-vpu-plugin/tags/list
+mcr.microsoft.com/oss/kubernetes/windows-host-process-containers-base-image # Windows | https://mcr.microsoft.com/v2/oss/kubernetes/windows-host-process-containers-base-image/tags/list
+mcr.microsoft.com/oss/kubernetes/windows-pause-image-base # Windows | https://mcr.microsoft.com/v2/oss/kubernetes/windows-pause-image-base/tags/list
+mcr.microsoft.com/oss/nvidia/dcgm-exporter # NVIDIA-Proprietary / Unverified | https://mcr.microsoft.com/v2/oss/nvidia/dcgm-exporter/tags/list
+mcr.microsoft.com/oss/prometheus/windows-exporter # Windows | https://mcr.microsoft.com/v2/oss/prometheus/windows-exporter/tags/list
+mcr.microsoft.com/oss/tutum/curl # Unverified | https://mcr.microsoft.com/v2/oss/tutum/curl/tags/list
+mcr.microsoft.com/oss/v2/calico/cni-windows # Windows | https://mcr.microsoft.com/v2/oss/v2/calico/cni-windows/tags/list
+mcr.microsoft.com/oss/v2/calico/node-windows # Windows | https://mcr.microsoft.com/v2/oss/v2/calico/node-windows/tags/list
+mcr.microsoft.com/oss/v2/kubernetes/windows-pause-image-base # Windows | https://mcr.microsoft.com/v2/oss/v2/kubernetes/windows-pause-image-base/tags/list
+mcr.microsoft.com/oss/v2/nvidia/compute-domain-controller # NVIDIA-Proprietary / Unverified | https://mcr.microsoft.com/v2/oss/v2/nvidia/compute-domain-controller/tags/list
+mcr.microsoft.com/oss/v2/nvidia/dcgm-exporter # NVIDIA-Proprietary / Unverified | https://mcr.microsoft.com/v2/oss/v2/nvidia/dcgm-exporter/tags/list
+mcr.microsoft.com/oss/v2/nvidia/dra-driver-nvidia-gpu # NVIDIA-Proprietary / Unverified | https://mcr.microsoft.com/v2/oss/v2/nvidia/dra-driver-nvidia-gpu/tags/list
+mcr.microsoft.com/oss/v2/project-dalec/dalec/sles15/worker # Unverified | https://mcr.microsoft.com/v2/oss/v2/project-dalec/dalec/sles15/worker/tags/list
+mcr.microsoft.com/oss/v2/project-dalec/dalec/windowscross/worker # Windows / Unverified | https://mcr.microsoft.com/v2/oss/v2/project-dalec/dalec/windowscross/worker/tags/list
+mcr.microsoft.com/oss/v2/prometheus-community/windows-exporter # Windows | https://mcr.microsoft.com/v2/oss/v2/prometheus-community/windows-exporter/tags/list
+mcr.microsoft.com/oss/v2/rocm/device-metrics-exporter # AMD-ROCm / Unverified | https://mcr.microsoft.com/v2/oss/v2/rocm/device-metrics-exporter/tags/list
+mcr.microsoft.com/oss/v2/windows/nanoserver-base # Windows | https://mcr.microsoft.com/v2/oss/v2/windows/nanoserver-base/tags/list
+mcr.microsoft.com/playwright/mcp # Google-Chrome | https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/release-notes-js.md
+mcr.microsoft.com/vscode/devcontainers/anaconda # Miniconda / Unverified | https://mcr.microsoft.com/v2/vscode/devcontainers/anaconda/tags/list
+mcr.microsoft.com/vscode/devcontainers/miniconda # Miniconda / Unverified | https://mcr.microsoft.com/v2/vscode/devcontainers/miniconda/tags/list
+mcr.microsoft.com/vscode/devcontainers/repos/microsoft/vscode # Miniconda / Unverified | https://mcr.microsoft.com/v2/vscode/devcontainers/repos/microsoft/vscode/tags/list
+mcr.microsoft.com/vscode/devcontainers/universal # Miniconda / Unverified | https://mcr.microsoft.com/v2/vscode/devcontainers/universal/tags/list
+mcr.microsoft.com/windows/** # Windows | https://mcr.microsoft.com/v2/_catalog
+nvcr.io/** # NVIDIA-Proprietary | https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/
+ollama.ai/** # NonCommercial-Model | https://registry.ollama.ai/v2/library/command-r/blobs/sha256:945eaa8b14280408800a409b7db5d18dbb266a21610d85cb8eb32c93c3243f90
+public.ecr.aws/bitnami/* # Not-Found | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
+public.ecr.aws/datadog/** # Datadog | https://datadoghq.com/legal/eula
+public.ecr.aws/datadog/agent # Microsoft-ODBC / Unverified | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
+public.ecr.aws/docker/** # Couchbase-Enterprise / IBM-Proprietary | https://scancode-licensedb.aboutcode.org/couchbase-enterprise.LICENSE
+public.ecr.aws/docker/library/clearlinux # No-License-Found | https://raw.githubusercontent.com/clearlinux/docker-brew-clearlinux/base/Dockerfile
+public.ecr.aws/dynatrace/** # Dynatrace | https://assets.dynatrace.com/global/legal/Online-SA-April-2023-English.pdf
+public.ecr.aws/dynatrace/dynatrace-bindplane-otel-collector # Not-Found | https://public.ecr.aws/v2/dynatrace/dynatrace-bindplane-otel-collector/tags/list
+public.ecr.aws/lambda/** # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+public.ecr.aws/ubuntu/** # authentik-Enterprise | https://raw.githubusercontent.com/goauthentik/authentik/version/2026.5.8/authentik/enterprise/LICENSE
+quay.io/ascend/* # Not-Enumerable / Unverified | https://www.hiascend.com/en/legal/softlicense
+quay.io/ascend/cann # Huawei-CANN / Unverified | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/llamafactory # Huawei-CANN / Unverified | https://github.com/hiyouga/LLaMA-Factory/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/manylinux # Huawei-CANN / Unverified | https://github.com/Ascend/cann-container-image/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/ms-swift # Huawei-CANN / Unverified | https://github.com/modelscope/ms-swift/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/sglang # Huawei-CANN / Unverified | https://github.com/sgl-project/sglang/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/torch-npu # Huawei-CANN / Unverified | https://github.com/Ascend/pytorch/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/triton # Huawei-CANN / Unverified | https://github.com/Ascend/triton-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/verl # Huawei-CANN / Unverified | https://github.com/verl-project/verl/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/vllm-ascend # Huawei-CANN / Unverified | https://github.com/vllm-project/vllm-ascend/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/ascend/vllm-omni # Huawei-CANN / Unverified | https://github.com/vllm-project/vllm-omni/blob/HEAD/LICENSE ; https://www.hiascend.com/en/legal/cannua-download
+quay.io/brancz/* # Unverified | https://quay.io/api/v1/repository?namespace=brancz&public=true
+quay.io/coreos/* # Tectonic / No-License-Found | https://quay.io/api/v1/repository?namespace=coreos&public=true
+quay.io/kubespray/* # RHEL | https://www.redhat.com/licenses/Red-Hat-EndUserLicenseAgreement_Global-English_202611.pdf
+quay.io/kubespray/cephfs-provisioner # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/cephfs-provisioner
+quay.io/kubespray/e2e-conformance # Not-Found | https://quay.io/repository/kubespray/e2e-conformance
+quay.io/kubespray/flannel # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/flannel
+quay.io/kubespray/flannel-cni-plugin # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/flannel-cni-plugin
+quay.io/kubespray/gitlab-kubevirt # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/gitlab-kubevirt
+quay.io/kubespray/haproxy # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/haproxy
+quay.io/kubespray/hello-world # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/hello-world
+quay.io/kubespray/k8s-netchecker-agent # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/k8s-netchecker-agent
+quay.io/kubespray/k8s-netchecker-server # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/k8s-netchecker-server
+quay.io/kubespray/kpm # Unverified | https://quay.io/repository/kubespray/kpm
+quay.io/kubespray/kpm-api # Unverified | https://quay.io/repository/kubespray/kpm-api
+quay.io/kubespray/kpm-backend # Unverified | https://quay.io/repository/kubespray/kpm-backend
+quay.io/kubespray/kpm-ui # Unverified | https://quay.io/repository/kubespray/kpm-ui
+quay.io/kubespray/kubectl # Not-Found | https://quay.io/repository/kubespray/kubectl
+quay.io/kubespray/kubernetes-dashboard # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/kubernetes-dashboard
+quay.io/kubespray/nginx # Third-Party-Repack / Unverified | https://quay.io/repository/kubespray/nginx
+quay.io/minio/* # MinIO-AIStor | https://www.min.io/legal/aistor-free-agreement
+quay.io/mongodb/* # MongoDB-Proprietary | https://downloads.mongodb.com/linux/mongodb-linux-x86_64-enterprise-ubuntu2204-9.0.9.tgz
+quay.io/nuclio/* # NVIDIA-CUDA | https://docs.nvidia.com/cuda/eula/index.html
+quay.io/nuclio/prebaked-registry-nuclio # Third-Party-Repack / Unverified | https://github.com/nuclio/prebaked-registry/blob/HEAD/build.sh
+quay.io/opstree/* # Unverified | https://quay.io/api/v1/repository?namespace=opstree&public=true
+quay.io/redhat-developer/* # RHEL / Unverified | https://quay.io/v2/redhat-developer/kam/manifests/latest
+quay.io/tigera/* # Calico-Enterprise | https://www.tigera.io/legal/subscription-agreement/
+registry.gitlab.com/gitlab-org/** # GitLab-EE | https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/LICENSE
+registry.jujucharms.com/** # Not-Enumerable / Unverified | https://registry.jujucharms.com/v2/_catalog
+registry.k8s.io/** # Windows / NVIDIA-Proprietary / NVIDIA-CUDA / Not-Enumerable | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+registry.librechat.ai/** # Not-Enumerable | https://registry.librechat.ai/v2/_catalog
+registry.rocket.chat/** # Rocket.Chat-EE | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
+registry.supertokens.io/** # SuperTokens-EE | https://github.com/supertokens/supertokens-core/blob/master/ee/LICENSE.md
+rocks.canonical.com/** # Unverified | https://rocks.canonical.com/v2/
+us-central1-docker.pkg.dev/k8s-staging-images/** # Windows / NVIDIA-Proprietary / NVIDIA-CUDA | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images
+us-central1-docker.pkg.dev/keephq/keep/keep-api # Keep-EE | https://github.com/keephq/keep/blob/HEAD/ee/LICENSE
+us.gcr.io/k8s-artifacts-prod/** # Windows / NVIDIA-Proprietary / NVIDIA-CUDA | https://github.com/kubernetes/k8s.io/tree/main/registry.k8s.io/images

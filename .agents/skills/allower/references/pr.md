@@ -14,13 +14,13 @@ cd public-image-mirror
 
 ## 编辑 allows.txt
 
-先查看是否有禁止记录。如果该镜像或覆盖它的通配符在结果中，除非能证明记录的原因不适用于该镜像，否则不要提交：
+先查看是否有禁止记录。如果该镜像或覆盖它的通配符在结果中，除非能证明记录的原因不适用于该镜像，否则不要提交（原因是名字，说明见 `restrictions.md`）：
 
 ```bash
 grep -F -e "<镜像地址>" -e "<registry>/<namespace>/*" -e "<registry>/*" blocks.txt
 ```
 
-条目行尾需注明许可证和链接，格式见[许可证要求](license.md#在-allowstxt-中注明)：
+条目行尾需注明许可证（及限制名字）和链接，格式见[许可证要求](license.md#在-allowstxt-中注明)：
 
 ```bash
 git checkout -b allows/<分支名>
@@ -33,7 +33,7 @@ echo "<镜像地址> # <许可证> | <许可证链接>" >> allows.txt
 ## 提交 PR
 
 ```bash
-git add allows.txt && git commit -m "<提交信息>"
+git add allows.txt restrictions.md && git commit -m "<提交信息>"
 git push -u origin allows/<image-name-or-issue-number>
 gh pr create \
   --repo DaoCloud/public-image-mirror \

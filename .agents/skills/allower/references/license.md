@@ -26,21 +26,26 @@
 
 - **读原文**：GitHub 识别结果为 `NOASSERTION`、`Other` 或为空时，必须打开许可证文件阅读
 - **源码许可证不等于镜像许可证**：查看 Dockerfile，确认没有打包禁止再分发的组件，如 Windows 基础镜像、Oracle JDK、Google Chrome、Claude Code 等专有软件
-- **多个标签**：只有部分标签（如 Windows、CUDA、企业版）受限时，注明为“有条件”
+- **多个标签**：只有部分标签（如 Windows、CUDA、企业版）受限时，写上对应的限制名字，见[下文](#在-allowstxt-中注明)
 - **通配符**：`*` 和 `**` 会放行组织下的所有镜像，需全部符合；做不到就只加具体镜像
 - **Badge 不免除**：Verified Publisher / Sponsored OSS / Official Image 同样要符合许可证要求
 
 ## 在 allows.txt 中注明
 
-在条目行尾写明许可证和依据链接，优先使用 [SPDX 标识](https://spdx.org/licenses/)，多个许可证用 ` / ` 分隔：
+在条目行尾写明许可证和依据链接，优先使用 [SPDX 标识](https://spdx.org/licenses/)，多个用 ` / ` 分隔。有条件或受限的许可证、组件和软件只写名字，具体说明统一记录在 `restrictions.md`：
 
 ```text
 <镜像地址> # <许可证> | <许可证链接>
-<镜像地址> # <许可证>（有条件：<限制说明>） | <许可证链接>
+<镜像地址> # <许可证> / <限制名字> | <许可证链接>
 ```
+
+`restrictions.md` 中没有的名字，先在对应的表里加一行，写明名字、条件或限制、依据链接。`blocks.txt` 的格式相同，原因也只写这里的名字。没有逐层检查镜像内容时，在名字后加 ` (Layers-Unchecked)`。
+
+名字使用英文短语，用 `-` 连接。`allows.txt` 和 `blocks.txt` 只能包含 ASCII 字符。
 
 示例：
 
 ```text
 code.forgejo.org/forgejo/runner # GPL-3.0 | https://code.forgejo.org/forgejo/runner/src/branch/main/LICENSE
+docker.io/ollama/ollama # MIT / NVIDIA-CUDA / AMD-ROCm | https://docs.nvidia.com/cuda/eula/index.html
 ```
