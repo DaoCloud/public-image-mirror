@@ -10275,6 +10275,7 @@ ghcr.io/openinsight-proj/autoinstrumentation-java # Apache-2.0 (Layers-Unchecked
 ghcr.io/openinsight-proj/dashboard-discover # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/demo # Apache-2.0 / OpenInsight-Demo (Layers-Unchecked) | https://github.com/openinsight-proj/opentelemetry-demo/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/elastic-alert # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/elastic-alert/blob/HEAD/LICENSE
+ghcr.io/openinsight-proj/etcd-metrics-proxy # MIT (Upstream-Unlicensed; Layers-Unchecked) | https://github.com/openinsight-proj/etcd-metrics-proxy/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/fluent-bit # Apache-2.0 (Build-Script-Unlicensed; Layers-Unchecked) | https://github.com/fluent/fluent-bit/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/grafana_plugins_init # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/openinsight-proj/openinsight/blob/HEAD/LICENSE
 ghcr.io/openinsight-proj/jaeger # Apache-2.0 (Layers-Unchecked) | https://github.com/openinsight-proj/jaeger/blob/HEAD/LICENSE
