@@ -9189,6 +9189,7 @@ ghcr.io/actions/publish-immutable-action # MIT (Layers-Unchecked) | https://gith
 ghcr.io/actions/test-ubuntu-git # MIT (Org-License; Layers-Unchecked) | https://github.com/actions/runner/blob/HEAD/LICENSE
 ghcr.io/advplyr/audiobookshelf # GPL-3.0 | https://github.com/advplyr/audiobookshelf/blob/HEAD/LICENSE
 ghcr.io/agent-substrate/substrate/** # Apache-2.0 (Layers-Unchecked) | https://github.com/agent-substrate/substrate/blob/HEAD/LICENSE
+ghcr.io/agentgateway/agentgateway # Apache-2.0 | https://github.com/agentgateway/agentgateway/blob/HEAD/LICENSE
 ghcr.io/ai-dynamo/grove/grove-initc # Apache-2.0 (Layers-Unchecked) | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
 ghcr.io/ai-dynamo/grove/grove-operator # Apache-2.0 (Layers-Unchecked) | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
 ghcr.io/ajnart/homarr # MIT | https://github.com/ajnart/homarr/blob/v0.16.1/LICENSE
