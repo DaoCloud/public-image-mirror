@@ -6642,6 +6642,8 @@ docker.io/nocodb/nocodb # Sustainable-Use-1.0 | https://github.com/nocodb/nocodb
 docker.io/nodered/node-red # Apache-2.0 | https://github.com/node-red/node-red-docker/blob/HEAD/LICENSE
 docker.io/nriver/trilium-cn # AGPL-3.0 | https://github.com/Nriver/trilium-translation/blob/HEAD/LICENSE
 docker.io/nsqio/nsq # MIT | https://github.com/nsqio/nsq/blob/HEAD/LICENSE
+docker.io/nvidia/cuda # NVIDIA-Container / NVIDIA-CUDA (Layers-Unchecked) | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://docs.nvidia.com/cuda/eula/index.html
+docker.io/nvidia/dcgm-exporter # Apache-2.0 / NVIDIA-Proprietary (Layers-Unchecked) | https://github.com/NVIDIA/dcgm-exporter/blob/4.5.3-4.8.2/LICENSE ; https://developer.download.nvidia.com/compute/DCGM/docs/NVIDIA_DCGM_EULA_Jan_2021.pdf
 docker.io/oamdev/admission # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/oam-dev/kubevela/blob/HEAD/LICENSE
 docker.io/oamdev/alpine-k8s # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/oam-dev/kubevela/blob/HEAD/LICENSE
 docker.io/oamdev/argo-tool # Apache-2.0 (Org-License; Layers-Unchecked) | https://github.com/oam-dev/kubevela/blob/HEAD/LICENSE
